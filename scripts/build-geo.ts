@@ -9,7 +9,7 @@ import {feature} from 'topojson-client'
 import type {Topology, GeometryCollection} from 'topojson-specification'
 import type {MultiPolygon, Polygon} from 'geojson'
 import {
-  buildRegionTopology, checkRegionTopology, dissolveTopologyLayer, encodeRegionTopology, rankRegionTopology, type Region,
+  buildRegionTopology, checkRegionTopology, isEncodingCheckError, dissolveTopologyLayer, encodeRegionTopology, rankRegionTopology, type Region,
   type RegionLayer,
 } from '@dajiaohuang/orbcraft/content'
 import {splitLayerAtAntimeridian} from '@dajiaohuang/orbcraft/content/antimeridian'
@@ -52,7 +52,7 @@ export function countryLayer(): RegionLayer {
   const layer: RegionLayer = {id: 'countries', title: {en: 'Countries (Natural Earth 1:50m)', zh: '国家（Natural Earth 1:50m）'}, frame: 'earth', regions, claims: [NE_CLAIM]}
   // world-atlas joins Russia, Fiji and Antarctica across ±180° (Antarctica as a ring round the pole with the coast as
   // its hole): cut them so the partition is one in plain longitude and latitude too, as d3 reads the rings.
-  return splitLayerAtAntimeridian(layer, {caps: 'd3'})
+  return splitLayerAtAntimeridian(layer, {caps: 'd3', poleSnap: 1e-2})
 }
 
 export function buildGeo(): {bytes: Uint8Array; countries: RegionLayer; problems: string[]; stats: Record<string, number>} {
@@ -76,8 +76,8 @@ export function buildGeo(): {bytes: Uint8Array; countries: RegionLayer; problems
       repair: false, check: layer => checkRegionTopology(layer, {tolerance: 1e-6}).filter(p => p.kind !== 'adjacency'),
     })})
   } catch (error) {
-    const found = (error as {problems?: {kind?: string}[]}).problems
-    if (!found) throw error
+    if (!isEncodingCheckError(error)) throw error
+    const found = error.problems
     const byKind = new Map<string, number>()
     for (const p of found) byKind.set(String(p.kind), (byKind.get(String(p.kind)) ?? 0) + 1)
     for (const [kind, count] of byKind) problems.push(`${count} ${kind}`)

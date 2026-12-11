@@ -16,7 +16,7 @@
     "sources:fetch": "bun scripts/sources/fetch.ts"
   },
   "dependencies": {
-    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.17.0.tgz",
+    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.20.0.tgz",
     "d3-geo": "3.1.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

@@ -1,4 +1,4 @@
-// The site kit's configuration (orbcraft 0.17.0, `@dajiaohuang/orbcraft/site`):
+// The site kit's configuration (orbcraft 0.20.0, `@dajiaohuang/orbcraft/site`):
 //   orbcraft-site vercel [--check]   write vercel.json from this file (or fail when it differs)
 //   orbcraft-site precompress        Brotli 11 copies of /assets and /content, with exactly the extensions vercel.json routes
 //   orbcraft-site check              vercel.json against the build, .vercelignore, docs/licensing.md
@@ -27,6 +27,8 @@ export default defineSite({
     buildCommand: 'bun run build',
     precompressed: ['/assets', { path: '/content', hashed: true }],
     extensions: [...PRECOMPRESS_EXTENSIONS, ...PRECOMPRESS_DATA_EXTENSIONS],
+    // The encoded maps' -identity fallback is stored gzip-9 and sent with Content-Encoding: gzip (0.20.0).
+    gzipFallback: ['bin'],
     data: [],
     spa: PAGES,
     headers: [{ source: '/(.*)', headers: [{ key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }] }],

@@ -62,7 +62,7 @@ const PRECISION_ZH = {site: '地点', city: '城市', county: '县/区', region:
  * How a point was arrived at (orbcraft Placement): every point is the editors' placing of a place a page states; the
  * claim says where and at what precision. Fiction placed on real geography is never `measured`.
  */
-const placementOf = (claim: string): Placement => ({basis: 'stated', claims: [claim]})
+const placementOf = (claim: string, precision?: string | null): Placement => ({basis: 'stated', claims: [claim], ...(precision ? {precision} : {})})
 
 /** The claim that a page states a place, and the place as a pack PlaceRef. */
 function placeClaim(subject: string, place: PlaceNote, id: string): Claim {
@@ -89,8 +89,8 @@ for (const f of facilities) {
   claims.push(placeClaim(ref, f.place, `${ref}#place`)); claimIds.push(`${ref}#place`)
   entities.push({
     id: f.id, ref, type: 'facility', name: f.name, summary: f.summary,
-    ...(f.place.position ? {places: [{kind: 'place', position: f.place.position, label: f.place.label, placement: placementOf(`${ref}#place`), claims: [`${ref}#place`]}]} : {}),
-    attributes: {designation: f.designation, stated: f.place.stated, precision: f.place.precision, country: f.place.country, holds: f.holds ?? []},
+    ...(f.place.position ? {places: [{kind: 'place', position: f.place.position, label: f.place.label, placement: placementOf(`${ref}#place`, f.place.precision), claims: [`${ref}#place`]}]} : {}),
+    attributes: {designation: f.designation, stated: f.place.stated, country: f.place.country, holds: f.holds ?? []},
     claims: claimIds,
   })
 }
@@ -103,7 +103,7 @@ for (const e of entries) {
   const places = (e.places ?? []).map((p, i) => {
     const id = `${ref}#place-${i + 1}`
     claims.push(placeClaim(ref, p, id)); claimIds.push(id)
-    return p.position ? {kind: 'place' as const, position: p.position, label: p.label, placement: placementOf(id), claims: [id]} : null
+    return p.position ? {kind: 'place' as const, position: p.position, label: p.label, placement: placementOf(id, p.precision), claims: [id]} : null
   }).filter(p => p !== null)
   entities.push({
     id: e.id, ref, type, name: e.name, summary: e.summary, body: e.body,
@@ -162,7 +162,7 @@ for (const ev of events) {
   })
   packEvents.push({
     id: ev.id, ref, kind: ev.kind, title: ev.title, summary: ev.summary, time,
-    ...(ev.place?.position ? {footprint: {type: 'Point', coordinates: ev.place.position}, placement: placementOf(`${ref}#place`)} : {}),
+    ...(ev.place?.position ? {footprint: {type: 'Point', coordinates: ev.place.position}, placement: placementOf(`${ref}#place`, ev.place.precision)} : {}),
     participants, claims: claimIds,
   })
 }
@@ -230,7 +230,7 @@ const countryAt = (position: number[]) => regionAt(countriesLayer, position)?.id
 const markers: Marker[] = []
 for (const e of entities) for (const place of e.places ?? []) markers.push({
   id: e.id, ref: e.ref, kind: e.type as Marker['kind'], en: e.name.en, zh: e.name.zh ?? e.name.en,
-  precision: String((e.type === 'facility' ? e.attributes?.precision : null) ?? ''), country: countryAt(place.position), geometry: {type: 'Point', coordinates: place.position},
+  precision: String((e.type === 'facility' ? place.placement?.precision : null) ?? ''), country: countryAt(place.position), geometry: {type: 'Point', coordinates: place.position},
 })
 for (const ev of packEvents) if (ev.footprint?.type === 'Point') markers.push({id: ev.id, ref: ev.ref, kind: 'event', en: ev.title.en, zh: ev.title.zh ?? ev.title.en, precision: null, country: countryAt(ev.footprint.coordinates), geometry: {type: 'Point', coordinates: ev.footprint.coordinates}})
 writeFileSync(join(out, 'markers.bin'), encodeRecords(markers, {digits: 4}))
