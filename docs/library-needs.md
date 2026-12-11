@@ -28,3 +28,7 @@ Last reviewed with 0.17.0 (2026-12-11).
    for clients without Brotli: `dist` grows by the file's full size (here 461 KB, 2.56 → 3.04 MB), which counts
    against host upload limits. Wanted: an option to store the fallback gzip-compressed (served with
    `Content-Encoding: gzip`) or to report the upload size per folder in `orbcraft-site check`.
+
+## Orbcraft 0.20.0 (2026-12-12)
+- Adopted: `Placement.precision` (per place, replacing the facility `precision` attribute), `poleSnap` for Antarctica, `isEncodingCheckError`, `gzipFallback: ['bin']` (upload 2,783 KiB).
+- Still open: the site keeps its own precision wording ("state, province or region", "sea or coast") because `precisionLabel` has shorter built-in labels; a profile-level label override for the built-in precisions would let it drop the table in EntryPage.

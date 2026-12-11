@@ -18,7 +18,6 @@ export const scpProfile: ContentProfile = {
     {id: 'facility', label: L('Facility', '设施'), extends: 'place', attributes: {
       designation: {kind: 'string', required: true, label: L('Designation', '编号')},
       stated: {kind: 'string', label: L('Location as the page states it', '原文所述位置')},
-      precision: {kind: 'enum', values: ['site', 'city', 'county', 'region', 'country', 'sea'], label: L('Placement', '定位精度')},
       country: {kind: 'string'},
       holds: {kind: 'list', label: L('Holds (per the page)', '收容（据原页）')},
       notes: common.notes,

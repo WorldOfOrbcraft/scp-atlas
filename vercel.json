@@ -76,6 +76,15 @@
       ]
     },
     {
+      "source": "/assets/(.+\\.(?:bin))",
+      "headers": [
+        {
+          "key": "Content-Encoding",
+          "value": "gzip"
+        }
+      ]
+    },
+    {
       "source": "/assets/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
@@ -106,6 +115,15 @@
         {
           "key": "Vary",
           "value": "Accept-Encoding"
+        }
+      ]
+    },
+    {
+      "source": "/content/(.+\\.(?:bin))",
+      "headers": [
+        {
+          "key": "Content-Encoding",
+          "value": "gzip"
         }
       ]
     },
