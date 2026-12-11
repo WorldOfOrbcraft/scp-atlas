@@ -111,6 +111,7 @@ export default function MapPage({language}: {language: Language}) {
           groups.push(...ofKind)
         }
         drawn.current = {groups, projection: frame.projection}
+        if (!performance.getEntriesByName('map-drawn').length) performance.mark('map-drawn')
       },
       onPick: pixel => {
         const hit = drawn.current && pickMapPoint(drawn.current.groups, pixel, 10)
