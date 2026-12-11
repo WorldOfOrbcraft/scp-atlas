@@ -16,14 +16,25 @@ SCP Wiki 文本以 CC BY-SA 3.0 授权，允许任何人制作并发布衍生作
 
 ## Sources read / 核对的原文
 
-| Page | URL | Read |
-|---|---|---|
-| Licensing Guide | https://scp-wiki.wikidot.com/licensing-guide | 2026-12-11 |
-| Image Use Policy | https://scp-wiki.wikidot.com/image-use-policy | 2026-12-11 |
-| Site Rules (§ II.7, AI-generated content) | https://scp-wiki.wikidot.com/site-rules (revision 101, last edited 2026-11-24) | 2026-12-11 |
+| Page | URL | Read | robots.txt |
+|---|---|---|---|
+| Licensing Guide | https://scp-wiki.wikidot.com/licensing-guide | 2026-12-11 | allowed |
+| Image Use Policy | https://scp-wiki.wikidot.com/image-use-policy | 2026-12-11 | allowed |
+| Site Rules (§ II.7, AI-generated content) | https://scp-wiki.wikidot.com/site-rules (revision 101, last edited 2026-11-24) | 2026-12-11 | allowed |
 
 `https://scp-wiki.wikidot.com/licensing-master-list` and `https://scp-wiki.wikidot.com/ai-generated-content-policy`
 returned 404 on that day; neither page exists under those names.
+
+## robots.txt / robots.txt 核对
+
+Checked 2026-12-11, before relying on each host; a host that refuses AI agents would not be fetched at all.
+2026-12-11 核对；凡拒绝 AI 代理的来源一律不抓取。
+
+| Host | robots.txt | Result | Use |
+|---|---|---|---|
+| SCP Wiki | https://scp-wiki.wikidot.com/robots.txt | allowed — `User-agent: *` disallows only nested paging paths (`/*/p/*/p/` and the like) and one named crawler (`voltron`); nothing for ClaudeBot, no wildcard AI refusal, no `ai-train=no` | article pages and footers, read one at a time with a pause (`scripts/sources/fetch.ts`) |
+| Crom API | https://api.crom.avn.sh/robots.txt | none — 404 (no robots.txt) | attribution metadata (authors, rewriters, translators) through its GraphQL endpoint |
+| Natural Earth | https://www.naturalearthdata.com/robots.txt | allowed — only `/wp-admin/` disallowed | none fetched from the site: the boundaries come from the `world-atlas` npm package, the Chinese names from the Natural Earth 5.1.2 release files |
 
 ## Key terms (short quotes) / 关键条款（短引）
 

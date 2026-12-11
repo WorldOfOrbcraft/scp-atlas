@@ -1,5 +1,5 @@
 // Loading what scripts/build-data.ts delivers. Content files are content-addressed (their name holds a digest) and
-// fetched once per page view; the two encoded maps are Vite assets, stored gzipped by the build (vite.config.ts).
+// fetched once per page view; the two encoded maps are Vite assets, sent Brotli-compressed by the host (site.config.mjs).
 import {useEffect, useState} from 'react'
 import {fillContentOutline, mergeContentPacks, type ContentPack} from '@dajiaohuang/orbcraft/content'
 import delivery from '../generated/delivery.json'
@@ -20,14 +20,11 @@ async function json<T>(url: string): Promise<T> {
   return response.json() as Promise<T>
 }
 
-/** Bytes of an encoded map, inflated when the build stored it gzipped (the dev server serves it plain). */
+/** Bytes of an encoded map. */
 export async function binary(url: string): Promise<Uint8Array> {
   const response = await fetch(url)
   if (!response.ok) throw Error(`${url}: HTTP ${response.status}`)
-  const bytes = new Uint8Array(await response.arrayBuffer())
-  if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return bytes
-  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
-  return new Uint8Array(await new Response(stream).arrayBuffer())
+  return new Uint8Array(await response.arrayBuffer())
 }
 
 export const loadOutline = () => once('outline', () => json<ContentPack>(delivery.outline))

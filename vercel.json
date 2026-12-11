@@ -3,9 +3,10 @@
   "framework": "vite",
   "installCommand": "bun install --frozen-lockfile",
   "buildCommand": "bun run build",
+  "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/assets/:file(.+\\.(?:js|css|json))",
+      "source": "/assets/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -16,11 +17,11 @@
       "destination": "/assets-br/:file"
     },
     {
-      "source": "/assets/:file(.+\\.(?:js|css|json))",
+      "source": "/assets/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "destination": "/assets-identity/:file"
     },
     {
-      "source": "/content/:file(.+\\.(?:js|css|json))",
+      "source": "/content/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -31,7 +32,7 @@
       "destination": "/content-br/:file"
     },
     {
-      "source": "/content/:file(.+\\.(?:js|css|json))",
+      "source": "/content/:file(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "destination": "/content-identity/:file"
     },
     {
@@ -66,7 +67,7 @@
       ]
     },
     {
-      "source": "/assets/(.+\\.(?:js|css|json))",
+      "source": "/assets/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "headers": [
         {
           "key": "Vary",
@@ -75,7 +76,7 @@
       ]
     },
     {
-      "source": "/assets/(.+\\.(?:js|css|json))",
+      "source": "/assets/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -100,7 +101,7 @@
       ]
     },
     {
-      "source": "/content/(.+\\.(?:js|css|json))",
+      "source": "/content/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "headers": [
         {
           "key": "Vary",
@@ -109,7 +110,7 @@
       ]
     },
     {
-      "source": "/content/(.+\\.(?:js|css|json))",
+      "source": "/content/(.+\\.(?:js|mjs|cjs|css|json|map|svg|txt|xml|wat|bin|pbf|wasm|geojson|topojson))",
       "has": [
         {
           "type": "header",
@@ -125,61 +126,7 @@
       ]
     },
     {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/index.html",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/facilities",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/entries",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/ledger",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/credits",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
-    {
-      "source": "/e/:id",
+      "source": "/((?!assets/|content/).*)",
       "headers": [
         {
           "key": "Cache-Control",
