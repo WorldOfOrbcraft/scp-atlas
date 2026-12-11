@@ -1,0 +1,54 @@
+{
+ "id": "scp-8900-recovery",
+ "kind": "operation",
+ "title": {
+  "en": "Recovery from Hama, Syria",
+  "zh": "从叙利亚哈马回收"
+ },
+ "summary": {
+  "en": "In October 1996 a recovery team collected the skull from a building near Hama and moved it to Site-88b.",
+  "zh": "1996年10月，回收小组从哈马附近的一栋建筑中取回了该颅骨，并将其转运至Site-88b站点。"
+ },
+ "date": {
+  "from": 1996,
+  "to": 1996,
+  "stated": "10-23-1996"
+ },
+ "place": {
+  "stated": "Hama, Syria (rural district)",
+  "label": {
+   "en": "Hama, Syria",
+   "zh": "叙利亚哈马"
+  },
+  "position": [
+   36.65,
+   35.15
+  ],
+  "precision": "region",
+  "country": "Syria",
+  "sources": [
+   "scp-8900"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-8900",
+   "role": "subject"
+  },
+  {
+   "id": "site-88b",
+   "role": "site"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-8900",
+   "says": {
+    "en": "An operation report dated 23 October 1996 records a recovery team leaving Site-88b and returning with the skull from Hama, Syria.",
+    "zh": "一份1996年10月23日的行动报告记载，回收小组从Site-88b出发，自叙利亚哈马取回了该颅骨。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

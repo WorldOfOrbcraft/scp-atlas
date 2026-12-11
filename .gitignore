@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.log
+*.tsbuildinfo
+.vite/
+# Source snapshots fetched from the SCP Wiki, writer drafts and measurement runs stay local.
+.local/
+perf/
+# Build outputs of scripts/build-data.ts.
+src/generated/
+public/content/

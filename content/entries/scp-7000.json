@@ -1,0 +1,97 @@
+{
+ "id": "scp-7000",
+ "type": "anomaly",
+ "designation": "SCP-7000",
+ "name": {
+  "en": "SCP-7000 (\"The Loser\")",
+  "zh": "SCP-7000（“失败者”）"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-7000 is a progressive randomisation of probability on Earth, which has made formerly predictable events unpredictable and weakened the Foundation's secrecy. Its containment has been handed to the Emergent Threat Tactical Response Authority, which is also offering amnesty to staff who declare their anomalous conditions.",
+  "zh": "SCP-7000是地球上概率的逐步随机化，使原本可以预测的事件变得不可预测，并削弱了基金会的保密状态。其收容工作已交由“紧急威胁战术应对局”（ETTRA）负责，该局同时为主动申报异常状况的员工提供赦免。"
+ },
+ "body": {
+  "en": "SCP-7000 is a gradual randomisation of probability factors across Earth, and possibly beyond. It is not total: each factor varies in strength, duration and radius, with no obvious pattern. The cumulative effect is a steady rise in strange outcomes, which is weakening the Veil of Secrecy and making containment harder. The cause is unknown.\n\nContainment is handled by ETTRA. Anyone outside that body must not carry out related containment work, and staff must consult a manual on probability before daily tasks. Tasks with high probability indices are forbidden without direct orders. The page also describes an effect in which an atmospheric noise source began producing ordered numbers, which was reported as an early sign of the probability collapse.\n\nThe entry collects a list of events on the same day, including a cryptocurrency collapse, a geyser's changed eruption timing at Yellowstone, and an insurance group whose investments went through unexplained swings. It also includes an interview and a set of staff stories, in which a Site-43 researcher describes a long run of misfortune. The researcher had been logging his own experiments, and a later interview with a junior colleague shows that the accident logs were incomplete.\n\nThe ETTRA director later argues that the situation is not purely probabilistic. Some effects, such as inheritable traits and genuine rarity of objects, do not fit the model, and the page describes the response as a state of emergency with the O5 Council granting amnesty powers to encourage self-identification. The entry is largely a comedic and satirical piece, and this summary describes its structure rather than its jokes.",
+  "zh": "SCP-7000是地球（甚至可能超出地球）上概率因素的逐步随机化。这种影响并非全面，每个因素的强度、持续时间和作用范围各不相同，也没有明显规律。累积效应是各种离奇结果的持续增加，正在削弱保密帷幕，使收容工作愈加困难。其成因不明。\n\n收容工作由“紧急威胁战术应对局”（ETTRA）负责。非该局人员不得进行相关收容工作，员工在执行日常任务前需参阅一份关于概率的手册。概率指数过高的任务，除非获得直接指令，否则禁止执行。页面还记载了一种现象：大气噪声开始产生有序的数字，被视为概率崩溃的早期迹象。\n\n条目收录了同一日发生的一系列事件，包括加密货币市场崩溃、黄石国家公园间歇泉的喷发时间发生改变，以及一家保险集团的投资出现无法解释的波动。另有访谈和员工经历，其中一名Site-43的研究员描述了一段持续的厄运，他曾记录自己的实验，但后来对一名同事的访谈显示，事故记录并不完整。\n\nETTRA主管之后指出，局面并不完全是概率问题：某些影响，如可遗传的特征和真正稀有的物品，并不符合该模型。页面将应对描述为紧急状态，由监督者议会授予赦免权，以鼓励员工主动申报。本条目带有明显的讽刺与喜剧色彩，此处的概述只描述其结构，并不复述其中的笑点。"
+ },
+ "places": [
+  {
+   "stated": "Old Faithful, Yellowstone National Park",
+   "label": {
+    "en": "Old Faithful, Yellowstone",
+    "zh": "黄石国家公园老忠实间歇泉"
+   },
+   "position": [
+    -110.828,
+    44.46
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "scp-7000"
+   ]
+  },
+  {
+   "stated": "Sloth's Pit, Wisconsin",
+   "label": {
+    "en": "Wisconsin",
+    "zh": "威斯康星州"
+   },
+   "position": [
+    -89.6,
+    44.5
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-7000"
+   ]
+  },
+  {
+   "stated": "South China Sea",
+   "label": {
+    "en": "South China Sea",
+    "zh": "南海"
+   },
+   "position": [
+    113,
+    14
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-7000"
+   ]
+  },
+  {
+   "stated": "Antarctica",
+   "label": {
+    "en": "Antarctica",
+    "zh": "南极洲"
+   },
+   "position": [
+    0,
+    -82
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-7000"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "Sloth's Pit is a fictional town. The page places it in Wisconsin, so it is placed at state level as the page's own location, not at a town. The Yellowstone point is the Old Faithful geyser, and the South China Sea and Antarctica points are central points of those regions.",
+   "zh": "Sloth's Pit为虚构城镇。页面称其位于威斯康星州，故按州级标注，而非城镇。黄石标注点为老忠实间歇泉，南海和南极洲的标注点则为各自区域的中心点。"
+  },
+  {
+   "en": "The page's containment class is Keter and its secondary class is inimical; no separate object class is given, so the containment class is used. Site-43 is a fictional facility and is not placed.",
+   "zh": "页面的收容等级为Keter，次要等级为inimical，未单独给出物件等级，故采用收容等级。Site-43为虚构设施，未予标注。"
+  }
+ ],
+ "sources": [
+  "scp-7000"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-031-pyongyang-loss",
+ "kind": "loss",
+ "title": {
+  "en": "Loss of the Pyongyang containment site",
+  "zh": "平壤收容站点失守"
+ },
+ "summary": {
+  "en": "During the Korean conflict the Foundation's Pyongyang containment site was destroyed, and the anomalies it held were lost. SCP-031 was presumed to be loose in the wild.",
+  "zh": "朝鲜战争期间，基金会位于平壤的收容站点被毁，其中收容的异常物品全部失去下落；SCP-031被推定已流落在外。"
+ },
+ "date": {
+  "from": 1950,
+  "to": 1953,
+  "stated": "1950–1953"
+ },
+ "place": {
+  "stated": "Pyongyang",
+  "label": {
+   "en": "Pyongyang",
+   "zh": "平壤"
+  },
+  "position": [
+   125.763,
+   39.039
+  ],
+  "precision": "city",
+  "country": "North Korea",
+  "sources": [
+   "scp-031"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-031",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-031",
+   "says": {
+    "en": "The file says the Korean Conflict, which began in June 1950, destroyed the Pyongyang site, and that by 1953 every other anomaly held there had been accounted for except SCP-031.",
+    "zh": "档案称，始于1950年6月的朝鲜战争摧毁了平壤站点；到1953年，除SCP-031之外，该处收容的其他异常物品均已找回或确认销毁。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

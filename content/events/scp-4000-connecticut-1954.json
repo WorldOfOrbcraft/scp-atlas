@@ -1,0 +1,50 @@
+{
+ "id": "scp-4000-connecticut-1954",
+ "kind": "breach",
+ "title": {
+  "en": "Nomenclative breach in rural Connecticut",
+  "zh": "康涅狄格州乡村的命名突破事件"
+ },
+ "summary": {
+  "en": "A field team found an abandoned house whose chimney led into the forest, and a breach followed in which several agents were lost and others were physically affected.",
+  "zh": "一支外勤小队发现了一座废弃房屋，其烟囱通往森林。随后发生突破，多名特工失踪，其余人员身体受到影响。"
+ },
+ "date": {
+  "from": 1954,
+  "to": 1954,
+  "stated": "9 June, 1954"
+ },
+ "place": {
+  "stated": "rural Connecticut",
+  "label": {
+   "en": "Connecticut",
+   "zh": "康涅狄格州"
+  },
+  "position": [
+   -72.7,
+   41.6
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-4000"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-4000",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-4000",
+   "says": {
+    "en": "The file dates a breach to 9 June 1954 in an abandoned rural home in Connecticut, where agents were lost and others were affected by a name used in the forest.",
+    "zh": "档案将一次突破记录在 1954 年 6 月 9 日，地点为康涅狄格州一座废弃的乡村住宅，多名特工因此失踪，其他人则受到森林中某个名称的影响。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

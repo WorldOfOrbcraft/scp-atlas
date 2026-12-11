@@ -1,0 +1,53 @@
+{
+ "id": "scp-028",
+ "type": "anomaly",
+ "designation": "SCP-028",
+ "name": {
+  "en": "SCP-028",
+  "zh": "SCP-028"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-028 is an invisible area about two metres across in an abandoned storage yard in northern Michigan. Anyone who enters it receives sudden, random and complete knowledge, which can be harmful to people who are not prepared for it.",
+  "zh": "SCP-028是位于密歇根州北部一处废弃堆场中的不可见区域，直径约两米。进入者会在数秒内获得随机而完整的知识，对缺乏心理准备的人可能造成伤害。"
+ },
+ "body": {
+  "en": "SCP-028 has no physical presence that instruments can detect. Its effect fills a cube of about 2.1 metres around a central point in an abandoned storage yard beside a copper mine in northern Michigan. Moving objects or digging in the area does not change it. Within three to six seconds of entering, a person is given knowledge of some subject, which may go unnoticed for a long time. Repeated entry is possible, but after about two exposures it brings migraines and dizziness.\n\nThe object is held on Site █ in a concrete room six by six by three metres, with a single door and two armed guards. Only authorised personnel may be exposed to it. The object itself is considered harmless, but the knowledge can damage people who receive it without support.\n\nThe entry is told through internal logs. Document EL-028-1114 lists examples of what a subject learned, from city phone listings to an alternative engine design and the history of several SCP objects. Document EL-028-1125 records two personnel who reacted badly: one subject went into distress and died, and an agent who gained classified knowledge later shot several people before being restrained. Document EL-028-1128 records a test subject who taught himself to recycle the carbon dioxide in his body; his skill could not be taught to others, and he was later terminated without any unusual organ findings.\n\nThe object came to the Foundation's attention through news reports about a local miner who filed a cold-fusion reactor design with the patent office after a sudden flash of inspiration. The design was used in the containment of SCP-1995, and later tests of SCP-028 have produced mixed results.",
+  "zh": "SCP-028没有任何仪器可以探测到的物理存在。它的效应覆盖以某一中心点为基准、边长约2.1米的立方体空间，该区域位于密歇根州北部一处铜矿旁的废弃堆场。移动物体或在区域内挖掘都不会改变其范围。进入者会在三至六秒内获得某一主题的知识，这些知识有时要过很久才会被察觉。可以反复进出，但约两次接触之后会引起偏头痛和眩晕。\n\n该物体收容于Site █内一间六乘六乘三米的混凝土房间，房间只有一扇门，门外有两名持枪守卫。只有获得授权的人员才可接触。物体本身被认为是无害的，但所获得的知识可能伤害缺乏支持的接触者。\n\n本条目通过内部记录呈现。EL-028-1114号文档列出了接触者获得的知识示例，从城市电话簿到另一种引擎设计，再到若干SCP物品的历史。EL-028-1125号文档记录了两起反应失控的事件：一名受试者陷入痛苦并死亡，一名接触到机密信息的特工则在被制伏前开枪造成多人受伤。EL-028-1128号文档记录了一名受试者自学了回收体内二氧化碳的技巧，但该技能无法传授给他人，之后该受试者被处理，尸检未发现异常器官。\n\n该物体是因一名当地矿工被基金会注意到的。矿工曾在灵光一现之后，向专利局提交了一份冷聚变反应堆设计，相关设计后来被用于SCP-1995的收容。之后对SCP-028的测试结果好坏参半。"
+ },
+ "places": [
+  {
+   "stated": "abandoned storage yard outside a copper mine in northern Michigan",
+   "label": {
+    "en": "Northern Michigan",
+    "zh": "密歇根州北部"
+   },
+   "position": [
+    -84.5,
+    45
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-028"
+   ]
+  }
+ ],
+ "related": [
+  "scp-1995",
+  "scp-2669"
+ ],
+ "notes": [
+  {
+   "en": "The page names only northern Michigan, so the point is a regional centre and not the storage yard itself. The facility is shown as Site █ (redacted), so no site id is given.",
+   "zh": "页面只提及密歇根州北部，因此标注点为区域中心，而非堆场本身。设施名称为Site █（遮蔽），故未给出站点编号。"
+  },
+  {
+   "en": "Several passages in the logs are expunged, and the page refers to document EL-028-1125 for the full effect.",
+   "zh": "记录中有多处内容被删除，页面指出完整效应见EL-028-1125号文档。"
+  }
+ ],
+ "sources": [
+  "scp-028"
+ ]
+}

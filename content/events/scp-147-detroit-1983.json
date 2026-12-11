@@ -1,0 +1,50 @@
+{
+ "id": "scp-147-detroit-1983",
+ "kind": "discovery",
+ "title": {
+  "en": "Discovery of SCP-147 in Detroit",
+  "zh": "SCP-147 在底特律被发现"
+ },
+ "summary": {
+  "en": "SCP-147 was found in a civilian home in Detroit, Michigan, in 1983.",
+  "zh": "SCP-147 于 1983 年在密歇根州底特律的一处民宅中被发现。"
+ },
+ "date": {
+  "from": 1983,
+  "to": 1983,
+  "stated": "1983"
+ },
+ "place": {
+  "stated": "Detroit, Michigan",
+  "label": {
+   "en": "Detroit, Michigan",
+   "zh": "密歇根州底特律"
+  },
+  "position": [
+   -83.046,
+   42.331
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-147"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-147",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-147",
+   "says": {
+    "en": "The description section states that the set was discovered in 1983 in a civilian home in Detroit.",
+    "zh": "描述部分称，该电视机于 1983 年在底特律一处民宅中被发现。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

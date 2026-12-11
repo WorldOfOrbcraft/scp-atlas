@@ -1,0 +1,19 @@
+{
+ "id": "goi-horizon-initiative",
+ "type": "group",
+ "name": {
+  "en": "The Horizon Initiative",
+  "zh": "地平线倡议"
+ },
+ "summary": {
+  "en": "An organisation set up in the late 1960s by religious sects from the three major Abrahamic faiths to deal with anomalies they saw as threats. It seizes or destroys SCP objects depending on how each fits its doctrine.",
+  "zh": "一个由三大亚伯拉罕宗教中若干教派在1960年代末联合创办的组织，视异常为威胁。它会依据各物品在其教义中的位置，决定夺取或销毁SCP物品。"
+ },
+ "body": {
+  "en": "The Horizon Initiative (GoI-16) was created in the late 1960s by influential sects within the three major Abrahamic faiths, which regarded the rising number of anomalous activities and groups as dangers. It targets SCP objects, aiming either to retrieve or to destroy them, depending on each item's place in its dogma.\n\nLeadership rests with a tribunal of figures from the three largest sects behind the organisation. Internal strife often leaves the official leaders short of full control. Its main combat force, Project Malleus, is generally deployed on anti-cult operations and object retrieval.\n\nRelations with other groups vary. The Initiative is hostile to the Church of the Broken God and the Fifth Church and sometimes fights them openly. Its attitude towards the Foundation and the Global Occult Coalition ranges from open hostility to limited cooperation, depending on the individual member.",
+  "zh": "地平线倡议（GoI-16）成立于1960年代末，由三大亚伯拉罕宗教内具有影响力的教派联合创办。这些教派认为日益增多的异常活动与异常团体构成了威胁。该组织针对SCP物品，依据各物品在其教义中的位置，决定是回收还是销毁。\n\n组织由三大教派领袖组成的委员会领导，但内部斗争频繁，正式领导层往往无法完全掌控组织。其主要武装力量“马勒斯计划”（Project Malleus）通常负责反邪教行动与物品回收任务。\n\n地平线倡议对其他团体的态度并不稳定。它对破碎之神教会和第五教会怀有强烈敌意，有时甚至公开交战；对基金会和全球超自然联盟的态度则从公开敌视到有限合作不等，取决于具体成员的立场。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

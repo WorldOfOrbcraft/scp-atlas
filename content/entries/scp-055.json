@@ -1,0 +1,30 @@
+{
+ "id": "scp-055",
+ "type": "anomaly",
+ "designation": "SCP-055",
+ "name": {
+  "en": "SCP-055",
+  "zh": "SCP-055"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-055 is an anti-meme whose appearance, origin and nature cannot be kept in memory, and it is held in a shielded room at Site 19. People forget what it is and then rediscover that it exists, and the file considers it may be an autonomous agent.",
+  "zh": "SCP-055 是一种反模因，其外观、来源与性质都无法被保留在记忆中，它被收容在 Site 19 的屏蔽房间内。人们会忘记它是什么，又会重新发现它的存在。文件认为它可能是一个自主运行的代理。"
+ },
+ "body": {
+  "en": "SCP-055 is described as a “self-keeping secret”, or anti-meme. Its appearance, origin and purpose are all self-classifying: the knowledge of them fades soon after anyone learns it, and staff who examine it cannot later describe or sketch it. Site 19 personnel deny any knowledge of it when asked, yet its container is easy to reach. People keep rediscovering its existence and then forgetting it, so the matter is usually dropped within minutes. A large body of data has been recorded from it, but nobody can study that data.\n\nThe object is kept in a shielded concrete room behind a heavy door that closes and locks itself. No guards may be posted outside, and other work near it should stay about 50 metres away where practical. Attempts to destroy it or move it failed for reasons that are not known. One document proposes that it is an autonomous or remotely controlled agent placed at Site 19 by an unknown party to watch or interfere with people, other SCP objects and more. The author notes that no countermeasure is suggested, or thought possible.\n\nThe file also describes a method of negation: staff can remember what the object is not, and from those memories repeatedly work out that it exists. A survey team that examined it reported disorientation and psychological strain, which faded over time without lasting harm. The report recommends that each critical site have at least one staff member able to remember the object's existence.",
+  "zh": "SCP-055 被称为“自我保守的秘密”，即反模因。它的外观、来源和用途都属于自我归类的信息：任何人刚得知其中一项，相关认知便会迅速消退。检查过它的人员事后既无法描述，也画不出它的样子。Site 19 的人员在被问及时都否认知道它的存在，但它的收容室并不难接近。人们会不时重新发现它，随后又忘掉，此事通常在几分钟内被搁置。虽然积累了大量数据，却无人能够对其进行研究。\n\n它被收容在混凝土砌成的屏蔽房间中，厚重的门会自动关闭并锁定。门外不得安排保安，在条件允许时，其他工作人员应与房间中心保持约 50 米的距离。此前曾有人尝试销毁或转移它，均因未知原因失败。一份文件提出假设：它是某个不明方放入 Site 19 的自主或遥控代理，用于观察或干预人类、其他 SCP 物件乃至更大范围的事务。作者同时指出，目前既没有建议的应对措施，也无法确定有效的对策。\n\n文件还描述了一种“否定”的记忆方法：人员能够记住它不是什么，并由此反复推断出它的存在。曾检查它的调查小组报告了方向感丧失和心理压力，但这些症状随时间逐渐消退，未留下长期伤害。报告建议，每个关键站点至少安排一名能够记住该物件存在的人员。"
+ },
+ "heldAt": [
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "The object's appearance and origin are unknown or redacted, and the file's claims about memory are self-referential and cannot be checked independently.",
+   "zh": "该物体的外观与来源未知或已被涂黑，文件中关于记忆的说法具有自我指涉性，无法独立核实。"
+  }
+ ],
+ "sources": [
+  "scp-055"
+ ]
+}

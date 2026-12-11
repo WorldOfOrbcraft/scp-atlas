@@ -1,0 +1,50 @@
+{
+ "id": "scp-177-london-199x",
+ "kind": "discovery",
+ "title": {
+  "en": "Acquisition of SCP-177 from a London antique shop",
+  "zh": "从伦敦古董店取得 SCP-177"
+ },
+ "summary": {
+  "en": "During a routine sweep of antique shops around London, the Foundation took custody of SCP-177 from a shop that was otherwise mundane.",
+  "zh": "基金会在伦敦周边古董店的例行排查中取得了 SCP-177，该店其余部分并无异常。"
+ },
+ "date": {
+  "from": 1990,
+  "to": 1999,
+  "stated": "03/██/199█"
+ },
+ "place": {
+  "stated": "London, England",
+  "label": {
+   "en": "London",
+   "zh": "伦敦"
+  },
+  "position": [
+   -0.128,
+   51.507
+  ],
+  "precision": "city",
+  "country": "United Kingdom",
+  "sources": [
+   "scp-177"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-177",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-177",
+   "says": {
+    "en": "The addendum states that the set was brought into custody in March of a year in the 1990s, following a routine sweep of antique stores in the London area.",
+    "zh": "附录称，该物体于 1990 年代某年 3 月在伦敦地区古董店的例行排查后被收押。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

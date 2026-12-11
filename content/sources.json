@@ -1,0 +1,3515 @@
+{
+ "groups-of-interest": {
+  "slug": "groups-of-interest",
+  "title": "Groups Of Interest",
+  "url": "https://scp-wiki.wikidot.com/groups-of-interest",
+  "authors": [
+   "Staff"
+  ],
+  "revision": 518,
+  "lastEdited": "2026-12-01T20:25:17.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-001": {
+  "slug": "scp-001",
+  "title": "SCP-001",
+  "url": "https://scp-wiki.wikidot.com/scp-001",
+  "authors": [
+   "Staff"
+  ],
+  "revision": 178,
+  "lastEdited": "2026-07-25T23:51:41.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-002": {
+  "slug": "scp-002",
+  "title": "SCP-002",
+  "url": "https://scp-wiki.wikidot.com/scp-002",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 79,
+  "lastEdited": "2026-11-14T01:26:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-003": {
+  "slug": "scp-003",
+  "title": "SCP-003",
+  "url": "https://scp-wiki.wikidot.com/scp-003",
+  "authors": [
+   "Xian"
+  ],
+  "contributors": [
+   {
+    "name": "thedeadlymoose",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 68,
+  "lastEdited": "2026-04-28T23:52:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-004": {
+  "slug": "scp-004",
+  "title": "SCP-004",
+  "url": "https://scp-wiki.wikidot.com/scp-004",
+  "authors": [
+   "deusprogrammer"
+  ],
+  "revision": 66,
+  "lastEdited": "2023-09-08T14:19:03.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-005": {
+  "slug": "scp-005",
+  "title": "SCP-005",
+  "url": "https://scp-wiki.wikidot.com/scp-005",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-07-05T02:18:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-006": {
+  "slug": "scp-006",
+  "title": "SCP-006",
+  "url": "https://scp-wiki.wikidot.com/scp-006",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Epic Phail Spy",
+    "role": "rewrite"
+   },
+   {
+    "name": "Proxtown",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 67,
+  "lastEdited": "2026-11-14T01:29:59.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-007": {
+  "slug": "scp-007",
+  "title": "SCP-007",
+  "url": "https://scp-wiki.wikidot.com/scp-007",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 33,
+  "lastEdited": "2021-07-26T01:47:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-008": {
+  "slug": "scp-008",
+  "title": "SCP-008",
+  "url": "https://scp-wiki.wikidot.com/scp-008",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 66,
+  "lastEdited": "2024-10-04T09:46:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-009": {
+  "slug": "scp-009",
+  "title": "SCP-009",
+  "url": "https://scp-wiki.wikidot.com/scp-009",
+  "authors": [
+   "Chameleon X"
+  ],
+  "revision": 140,
+  "lastEdited": "2026-11-14T01:38:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-010": {
+  "slug": "scp-010",
+  "title": "SCP-010",
+  "url": "https://scp-wiki.wikidot.com/scp-010",
+  "authors": [
+   "Le Blue Dude"
+  ],
+  "revision": 29,
+  "lastEdited": "2021-07-26T01:49:45.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-011": {
+  "slug": "scp-011",
+  "title": "SCP-011",
+  "url": "https://scp-wiki.wikidot.com/scp-011",
+  "authors": [
+   "Proxtown"
+  ],
+  "revision": 32,
+  "lastEdited": "2022-10-01T06:54:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-012": {
+  "slug": "scp-012",
+  "title": "SCP-012",
+  "url": "https://scp-wiki.wikidot.com/scp-012",
+  "authors": [
+   "ITIFAMCO"
+  ],
+  "revision": 48,
+  "lastEdited": "2024-03-20T17:38:50.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-013": {
+  "slug": "scp-013",
+  "title": "SCP-013",
+  "url": "https://scp-wiki.wikidot.com/scp-013",
+  "authors": [
+   "Dexanote"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-11-14T01:33:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-014": {
+  "slug": "scp-014",
+  "title": "SCP-014",
+  "url": "https://scp-wiki.wikidot.com/scp-014",
+  "authors": [
+   "Whitewings"
+  ],
+  "revision": 28,
+  "lastEdited": "2022-10-01T07:55:26.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-015": {
+  "slug": "scp-015",
+  "title": "SCP-015",
+  "url": "https://scp-wiki.wikidot.com/scp-015",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 55,
+  "lastEdited": "2024-10-04T09:44:47.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-016": {
+  "slug": "scp-016",
+  "title": "SCP-016",
+  "url": "https://scp-wiki.wikidot.com/scp-016",
+  "authors": [
+   "DrClef"
+  ],
+  "revision": 41,
+  "lastEdited": "2023-06-30T11:22:53.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-017": {
+  "slug": "scp-017",
+  "title": "SCP-017",
+  "url": "https://scp-wiki.wikidot.com/scp-017",
+  "authors": [
+   "CityToast"
+  ],
+  "revision": 46,
+  "lastEdited": "2024-10-04T09:51:48.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-018": {
+  "slug": "scp-018",
+  "title": "SCP-018",
+  "url": "https://scp-wiki.wikidot.com/scp-018",
+  "authors": [
+   "Epic Phail Spy"
+  ],
+  "revision": 52,
+  "lastEdited": "2025-05-24T03:00:50.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-019": {
+  "slug": "scp-019",
+  "title": "SCP-019",
+  "url": "https://scp-wiki.wikidot.com/scp-019",
+  "authors": [
+   "Sophia Light"
+  ],
+  "revision": 43,
+  "lastEdited": "2026-10-25T18:13:02.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-020": {
+  "slug": "scp-020",
+  "title": "SCP-020",
+  "url": "https://scp-wiki.wikidot.com/scp-020",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 34,
+  "lastEdited": "2023-11-02T10:24:51.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-021": {
+  "slug": "scp-021",
+  "title": "SCP-021",
+  "url": "https://scp-wiki.wikidot.com/scp-021",
+  "authors": [
+   "HK-016"
+  ],
+  "revision": 37,
+  "lastEdited": "2025-03-06T21:00:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-022": {
+  "slug": "scp-022",
+  "title": "SCP-022",
+  "url": "https://scp-wiki.wikidot.com/scp-022",
+  "authors": [
+   "DrSevere"
+  ],
+  "revision": 27,
+  "lastEdited": "2023-05-03T13:40:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-023": {
+  "slug": "scp-023",
+  "title": "SCP-023",
+  "url": "https://scp-wiki.wikidot.com/scp-023",
+  "authors": [
+   "Pig_catapult"
+  ],
+  "revision": 68,
+  "lastEdited": "2026-11-14T01:35:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-024": {
+  "slug": "scp-024",
+  "title": "SCP-024",
+  "url": "https://scp-wiki.wikidot.com/scp-024",
+  "authors": [
+   "SpoonOfEvil"
+  ],
+  "revision": 36,
+  "lastEdited": "2026-10-03T07:44:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-025": {
+  "slug": "scp-025",
+  "title": "SCP-025",
+  "url": "https://scp-wiki.wikidot.com/scp-025",
+  "authors": [
+   "thattallfellow"
+  ],
+  "revision": 36,
+  "lastEdited": "2023-05-03T11:23:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-026": {
+  "slug": "scp-026",
+  "title": "SCP-026",
+  "url": "https://scp-wiki.wikidot.com/scp-026",
+  "authors": [
+   "DrEverettMann"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-06-17T22:47:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-027": {
+  "slug": "scp-027",
+  "title": "SCP-027",
+  "url": "https://scp-wiki.wikidot.com/scp-027",
+  "authors": [
+   "Quikngruvn"
+  ],
+  "revision": 40,
+  "lastEdited": "2024-04-17T21:57:14.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-028": {
+  "slug": "scp-028",
+  "title": "SCP-028",
+  "url": "https://scp-wiki.wikidot.com/scp-028",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 48,
+  "lastEdited": "2026-11-14T01:35:53.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-029": {
+  "slug": "scp-029",
+  "title": "STAFF PLACEHOLDER",
+  "url": "https://scp-wiki.wikidot.com/scp-029",
+  "authors": [
+   "Staff"
+  ],
+  "revision": 3,
+  "lastEdited": "2026-02-18T22:52:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-030": {
+  "slug": "scp-030",
+  "title": "SCP-030",
+  "url": "https://scp-wiki.wikidot.com/scp-030",
+  "authors": [
+   "Mulciber"
+  ],
+  "revision": 36,
+  "lastEdited": "2023-09-08T14:40:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-031": {
+  "slug": "scp-031",
+  "title": "SCP-031",
+  "url": "https://scp-wiki.wikidot.com/scp-031",
+  "authors": [
+   "Anonymous"
+  ],
+  "contributors": [
+   {
+    "name": "DrClef",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 21,
+  "lastEdited": "2026-03-08T07:02:23.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-032": {
+  "slug": "scp-032",
+  "title": "SCP-032",
+  "url": "https://scp-wiki.wikidot.com/scp-032",
+  "authors": [
+   "Dmatix"
+  ],
+  "revision": 17,
+  "lastEdited": "2022-10-01T07:54:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-033": {
+  "slug": "scp-033",
+  "title": "SCP-033",
+  "url": "https://scp-wiki.wikidot.com/scp-033",
+  "authors": [
+   "Mulciber"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-09-03T06:54:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-034": {
+  "slug": "scp-034",
+  "title": "SCP-034",
+  "url": "https://scp-wiki.wikidot.com/scp-034",
+  "authors": [
+   "SpoonOfEvil"
+  ],
+  "revision": 42,
+  "lastEdited": "2026-11-14T01:36:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-035": {
+  "slug": "scp-035",
+  "title": "SCP-035",
+  "url": "https://scp-wiki.wikidot.com/scp-035",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 72,
+  "lastEdited": "2025-08-02T10:50:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-036": {
+  "slug": "scp-036",
+  "title": "SCP-036",
+  "url": "https://scp-wiki.wikidot.com/scp-036",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 36,
+  "lastEdited": "2023-07-05T09:30:11.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-037": {
+  "slug": "scp-037",
+  "title": "SCP-037",
+  "url": "https://scp-wiki.wikidot.com/scp-037",
+  "authors": [
+   "Dr. Klein"
+  ],
+  "contributors": [
+   {
+    "name": "SimpleCadence",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 38,
+  "lastEdited": "2024-05-09T12:29:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-038": {
+  "slug": "scp-038",
+  "title": "SCP-038",
+  "url": "https://scp-wiki.wikidot.com/scp-038",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 28,
+  "lastEdited": "2022-10-01T06:43:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-039": {
+  "slug": "scp-039",
+  "title": "SCP-039",
+  "url": "https://scp-wiki.wikidot.com/scp-039",
+  "authors": [
+   "Anonymous",
+   "Wilt"
+  ],
+  "contributors": [
+   {
+    "name": "Kothardarastrix",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 30,
+  "lastEdited": "2026-11-14T01:37:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-040": {
+  "slug": "scp-040",
+  "title": "SCP-040",
+  "url": "https://scp-wiki.wikidot.com/scp-040",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "contributors": [
+   {
+    "name": "Djoric",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 69,
+  "lastEdited": "2025-10-10T20:13:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-041": {
+  "slug": "scp-041",
+  "title": "SCP-041",
+  "url": "https://scp-wiki.wikidot.com/scp-041",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 26,
+  "lastEdited": "2022-10-01T19:01:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-042": {
+  "slug": "scp-042",
+  "title": "SCP-042",
+  "url": "https://scp-wiki.wikidot.com/scp-042",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Skali Sharpnose",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 35,
+  "lastEdited": "2022-10-02T06:56:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-043": {
+  "slug": "scp-043",
+  "title": "SCP-043",
+  "url": "https://scp-wiki.wikidot.com/scp-043",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 40,
+  "lastEdited": "2025-08-02T07:47:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-044": {
+  "slug": "scp-044",
+  "title": "SCP-044",
+  "url": "https://scp-wiki.wikidot.com/scp-044",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 35,
+  "lastEdited": "2020-07-14T21:31:56.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-045": {
+  "slug": "scp-045",
+  "title": "SCP-045",
+  "url": "https://scp-wiki.wikidot.com/scp-045",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Drewbear",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 11,
+  "lastEdited": "2022-07-05T15:27:47.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-046": {
+  "slug": "scp-046",
+  "title": "SCP-046",
+  "url": "https://scp-wiki.wikidot.com/scp-046",
+  "authors": [
+   "Eskobar"
+  ],
+  "revision": 25,
+  "lastEdited": "2026-04-01T17:40:36.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-047": {
+  "slug": "scp-047",
+  "title": "SCP-047",
+  "url": "https://scp-wiki.wikidot.com/scp-047",
+  "authors": [
+   "Erku"
+  ],
+  "revision": 36,
+  "lastEdited": "2026-09-18T21:20:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-048": {
+  "slug": "scp-048",
+  "title": "SCP-048",
+  "url": "https://scp-wiki.wikidot.com/scp-048",
+  "authors": [
+   "DrClef"
+  ],
+  "revision": 29,
+  "lastEdited": "2026-11-23T19:49:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-049": {
+  "slug": "scp-049",
+  "title": "SCP-049",
+  "url": "https://scp-wiki.wikidot.com/scp-049",
+  "authors": [
+   "Gabriel Jade"
+  ],
+  "contributors": [
+   {
+    "name": "djkaktus",
+    "role": "rewrite"
+   },
+   {
+    "name": "Gabriel Jade",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 123,
+  "lastEdited": "2026-11-14T01:41:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-050": {
+  "slug": "scp-050",
+  "title": "STAFF PLACEHOLDER",
+  "url": "https://scp-wiki.wikidot.com/scp-050",
+  "authors": [
+   "Staff"
+  ],
+  "revision": 2,
+  "lastEdited": "2026-02-18T22:52:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-051": {
+  "slug": "scp-051",
+  "title": "SCP-051",
+  "url": "https://scp-wiki.wikidot.com/scp-051",
+  "authors": [
+   "mari_who"
+  ],
+  "revision": 21,
+  "lastEdited": "2022-07-06T09:03:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-052": {
+  "slug": "scp-052",
+  "title": "SCP-052",
+  "url": "https://scp-wiki.wikidot.com/scp-052",
+  "authors": [
+   "eric_h"
+  ],
+  "revision": 42,
+  "lastEdited": "2026-02-20T02:59:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-053": {
+  "slug": "scp-053",
+  "title": "SCP-053",
+  "url": "https://scp-wiki.wikidot.com/scp-053",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 40,
+  "lastEdited": "2026-09-30T10:06:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-054": {
+  "slug": "scp-054",
+  "title": "SCP-054",
+  "url": "https://scp-wiki.wikidot.com/scp-054",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "SimpleCadence",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 47,
+  "lastEdited": "2022-10-01T18:59:42.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-055": {
+  "slug": "scp-055",
+  "title": "SCP-055",
+  "url": "https://scp-wiki.wikidot.com/scp-055",
+  "authors": [
+   "CptBellman",
+   "qntm"
+  ],
+  "revision": 52,
+  "lastEdited": "2026-09-03T06:45:06.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-056": {
+  "slug": "scp-056",
+  "title": "SCP-056",
+  "url": "https://scp-wiki.wikidot.com/scp-056",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 56,
+  "lastEdited": "2022-10-01T18:59:47.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-057": {
+  "slug": "scp-057",
+  "title": "SCP-057",
+  "url": "https://scp-wiki.wikidot.com/scp-057",
+  "authors": [
+   "HLewis",
+   "NWalston"
+  ],
+  "revision": 35,
+  "lastEdited": "2022-10-01T10:29:30.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-058": {
+  "slug": "scp-058",
+  "title": "SCP-058",
+  "url": "https://scp-wiki.wikidot.com/scp-058",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 61,
+  "lastEdited": "2026-09-19T17:11:14.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-059": {
+  "slug": "scp-059",
+  "title": "SCP-059",
+  "url": "https://scp-wiki.wikidot.com/scp-059",
+  "authors": [
+   "HK-016"
+  ],
+  "contributors": [
+   {
+    "name": "eric_h",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 42,
+  "lastEdited": "2023-05-03T13:29:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-060": {
+  "slug": "scp-060",
+  "title": "SCP-060",
+  "url": "https://scp-wiki.wikidot.com/scp-060",
+  "authors": [
+   "Dexanote"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-11-14T01:49:54.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-061": {
+  "slug": "scp-061",
+  "title": "SCP-061",
+  "url": "https://scp-wiki.wikidot.com/scp-061",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 31,
+  "lastEdited": "2025-08-20T08:48:56.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-062": {
+  "slug": "scp-062",
+  "title": "SCP-062",
+  "url": "https://scp-wiki.wikidot.com/scp-062",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Aelanna",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 30,
+  "lastEdited": "2022-07-06T09:59:46.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-063": {
+  "slug": "scp-063",
+  "title": "SCP-063",
+  "url": "https://scp-wiki.wikidot.com/scp-063",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 26,
+  "lastEdited": "2022-07-06T10:38:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-064": {
+  "slug": "scp-064",
+  "title": "SCP-064",
+  "url": "https://scp-wiki.wikidot.com/scp-064",
+  "authors": [
+   "HK-016"
+  ],
+  "revision": 22,
+  "lastEdited": "2026-11-14T01:46:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-065": {
+  "slug": "scp-065",
+  "title": "SCP-065",
+  "url": "https://scp-wiki.wikidot.com/scp-065",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 32,
+  "lastEdited": "2023-05-03T11:42:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-066": {
+  "slug": "scp-066",
+  "title": "SCP-066",
+  "url": "https://scp-wiki.wikidot.com/scp-066",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Akumeoy",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 72,
+  "lastEdited": "2026-08-28T18:05:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-067": {
+  "slug": "scp-067",
+  "title": "SCP-067",
+  "url": "https://scp-wiki.wikidot.com/scp-067",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 31,
+  "lastEdited": "2025-08-20T08:46:28.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-068": {
+  "slug": "scp-068",
+  "title": "SCP-068",
+  "url": "https://scp-wiki.wikidot.com/scp-068",
+  "authors": [
+   "Dr Wacey"
+  ],
+  "revision": 36,
+  "lastEdited": "2022-10-01T10:18:51.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-069": {
+  "slug": "scp-069",
+  "title": "SCP-069",
+  "url": "https://scp-wiki.wikidot.com/scp-069",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 20,
+  "lastEdited": "2022-10-01T19:28:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-070": {
+  "slug": "scp-070",
+  "title": "SCP-070",
+  "url": "https://scp-wiki.wikidot.com/scp-070",
+  "authors": [
+   "Le Blue Dude"
+  ],
+  "revision": 18,
+  "lastEdited": "2022-10-01T10:18:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-071": {
+  "slug": "scp-071",
+  "title": "SCP-071",
+  "url": "https://scp-wiki.wikidot.com/scp-071",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 20,
+  "lastEdited": "2026-05-20T09:54:54.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-072": {
+  "slug": "scp-072",
+  "title": "SCP-072",
+  "url": "https://scp-wiki.wikidot.com/scp-072",
+  "authors": [
+   "Kate McTiriss"
+  ],
+  "revision": 42,
+  "lastEdited": "2023-05-03T11:06:49.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-073": {
+  "slug": "scp-073",
+  "title": "SCP-073",
+  "url": "https://scp-wiki.wikidot.com/scp-073",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 35,
+  "lastEdited": "2025-08-03T18:21:45.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-074": {
+  "slug": "scp-074",
+  "title": "SCP-074",
+  "url": "https://scp-wiki.wikidot.com/scp-074",
+  "authors": [
+   "Voct"
+  ],
+  "revision": 17,
+  "lastEdited": "2025-08-08T06:10:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-075": {
+  "slug": "scp-075",
+  "title": "SCP-075",
+  "url": "https://scp-wiki.wikidot.com/scp-075",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Aelanna",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 34,
+  "lastEdited": "2022-07-06T11:14:06.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-076": {
+  "slug": "scp-076",
+  "title": "SCP-076",
+  "url": "https://scp-wiki.wikidot.com/scp-076",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "contributors": [
+   {
+    "name": "DrClef",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 81,
+  "lastEdited": "2026-03-08T07:02:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-077": {
+  "slug": "scp-077",
+  "title": "SCP-077",
+  "url": "https://scp-wiki.wikidot.com/scp-077",
+  "authors": [
+   "Gabriel Jade"
+  ],
+  "contributors": [
+   {
+    "name": "Voct",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 51,
+  "lastEdited": "2023-04-14T20:17:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-078": {
+  "slug": "scp-078",
+  "title": "SCP-078",
+  "url": "https://scp-wiki.wikidot.com/scp-078",
+  "authors": [
+   "Gnosis"
+  ],
+  "revision": 26,
+  "lastEdited": "2023-05-03T08:25:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-079": {
+  "slug": "scp-079",
+  "title": "SCP-079",
+  "url": "https://scp-wiki.wikidot.com/scp-079",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 40,
+  "lastEdited": "2024-05-14T14:04:54.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-080": {
+  "slug": "scp-080",
+  "title": "SCP-080",
+  "url": "https://scp-wiki.wikidot.com/scp-080",
+  "authors": [
+   "Ryebox"
+  ],
+  "revision": 20,
+  "lastEdited": "2025-09-07T21:05:04.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-081": {
+  "slug": "scp-081",
+  "title": "SCP-081",
+  "url": "https://scp-wiki.wikidot.com/scp-081",
+  "authors": [
+   "Gilded Orchid"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-04-28T23:20:59.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-082": {
+  "slug": "scp-082",
+  "title": "SCP-082",
+  "url": "https://scp-wiki.wikidot.com/scp-082",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 42,
+  "lastEdited": "2026-06-23T21:01:28.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-083": {
+  "slug": "scp-083",
+  "title": "SCP-083",
+  "url": "https://scp-wiki.wikidot.com/scp-083",
+  "authors": [
+   "Peri McGovern"
+  ],
+  "revision": 22,
+  "lastEdited": "2023-01-03T15:27:40.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-084": {
+  "slug": "scp-084",
+  "title": "SCP-084",
+  "url": "https://scp-wiki.wikidot.com/scp-084",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 34,
+  "lastEdited": "2023-12-08T09:50:56.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-085": {
+  "slug": "scp-085",
+  "title": "SCP-085",
+  "url": "https://scp-wiki.wikidot.com/scp-085",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 66,
+  "lastEdited": "2026-08-26T08:21:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-086": {
+  "slug": "scp-086",
+  "title": "SCP-086",
+  "url": "https://scp-wiki.wikidot.com/scp-086",
+  "authors": [
+   "Agent Angus Smith"
+  ],
+  "contributors": [
+   {
+    "name": "Voct",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 44,
+  "lastEdited": "2026-03-08T07:38:36.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-087": {
+  "slug": "scp-087",
+  "title": "SCP-087",
+  "url": "https://scp-wiki.wikidot.com/scp-087",
+  "authors": [
+   "Zaeyde"
+  ],
+  "revision": 55,
+  "lastEdited": "2026-08-26T08:35:46.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-088": {
+  "slug": "scp-088",
+  "title": "SCP-088",
+  "url": "https://scp-wiki.wikidot.com/scp-088",
+  "authors": [
+   "Sorts"
+  ],
+  "revision": 23,
+  "lastEdited": "2022-07-06T14:49:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-089": {
+  "slug": "scp-089",
+  "title": "SCP-089",
+  "url": "https://scp-wiki.wikidot.com/scp-089",
+  "authors": [
+   "spikebrennan"
+  ],
+  "revision": 45,
+  "lastEdited": "2026-11-14T01:43:50.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-090": {
+  "slug": "scp-090",
+  "title": "SCP-090",
+  "url": "https://scp-wiki.wikidot.com/scp-090",
+  "authors": [
+   "GXS"
+  ],
+  "revision": 26,
+  "lastEdited": "2023-01-03T10:05:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-091": {
+  "slug": "scp-091",
+  "title": "SCP-091",
+  "url": "https://scp-wiki.wikidot.com/scp-091",
+  "authors": [
+   "TroyL"
+  ],
+  "revision": 14,
+  "lastEdited": "2022-10-01T11:15:11.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-092": {
+  "slug": "scp-092",
+  "title": "SCP-092",
+  "url": "https://scp-wiki.wikidot.com/scp-092",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Drewbear",
+    "role": "rewrite"
+   },
+   {
+    "name": "Quikngruvn",
+    "role": "rewrite"
+   },
+   {
+    "name": "Voct",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 55,
+  "lastEdited": "2026-11-14T01:55:21.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-093": {
+  "slug": "scp-093",
+  "title": "SCP-093",
+  "url": "https://scp-wiki.wikidot.com/scp-093",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "NekoChris",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 39,
+  "lastEdited": "2025-08-02T10:39:27.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-094": {
+  "slug": "scp-094",
+  "title": "SCP-094",
+  "url": "https://scp-wiki.wikidot.com/scp-094",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Quikngruvn",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 22,
+  "lastEdited": "2023-01-03T15:28:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-095": {
+  "slug": "scp-095",
+  "title": "SCP-095",
+  "url": "https://scp-wiki.wikidot.com/scp-095",
+  "authors": [
+   "Wildt"
+  ],
+  "revision": 13,
+  "lastEdited": "2024-10-09T18:15:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-096": {
+  "slug": "scp-096",
+  "title": "SCP-096",
+  "url": "https://scp-wiki.wikidot.com/scp-096",
+  "authors": [
+   "Dr Dan"
+  ],
+  "revision": 58,
+  "lastEdited": "2025-09-06T16:53:28.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-097": {
+  "slug": "scp-097",
+  "title": "SCP-097",
+  "url": "https://scp-wiki.wikidot.com/scp-097",
+  "authors": [
+   "Dexanote"
+  ],
+  "revision": 46,
+  "lastEdited": "2026-04-01T17:42:10.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-098": {
+  "slug": "scp-098",
+  "title": "SCP-098",
+  "url": "https://scp-wiki.wikidot.com/scp-098",
+  "authors": [
+   "DrEverettMann"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-11-14T01:49:46.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-099": {
+  "slug": "scp-099",
+  "title": "SCP-099",
+  "url": "https://scp-wiki.wikidot.com/scp-099",
+  "authors": [
+   "Zaeyde"
+  ],
+  "contributors": [
+   {
+    "name": "Sorts",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 34,
+  "lastEdited": "2022-07-06T15:36:32.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-100": {
+  "slug": "scp-100",
+  "title": "SCP-100",
+  "url": "https://scp-wiki.wikidot.com/scp-100",
+  "authors": [
+   "Wilt"
+  ],
+  "revision": 38,
+  "lastEdited": "2022-10-01T10:14:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-101": {
+  "slug": "scp-101",
+  "title": "SCP-101",
+  "url": "https://scp-wiki.wikidot.com/scp-101",
+  "authors": [
+   "Jo Black"
+  ],
+  "revision": 33,
+  "lastEdited": "2026-11-14T01:53:03.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-102": {
+  "slug": "scp-102",
+  "title": "SCP-102",
+  "url": "https://scp-wiki.wikidot.com/scp-102",
+  "authors": [
+   "tunedtoadeadchannel"
+  ],
+  "contributors": [
+   {
+    "name": "Tyrastafr",
+    "role": "rewrite"
+   },
+   {
+    "name": "xexnoncores",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 30,
+  "lastEdited": "2026-10-01T07:20:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-103": {
+  "slug": "scp-103",
+  "title": "SCP-103",
+  "url": "https://scp-wiki.wikidot.com/scp-103",
+  "authors": [
+   "Spade103"
+  ],
+  "contributors": [
+   {
+    "name": "AstersQuill",
+    "role": "rewrite"
+   },
+   {
+    "name": "BitOddInnit",
+    "role": "rewrite"
+   },
+   {
+    "name": "fairydoctor",
+    "role": "rewrite"
+   },
+   {
+    "name": "tunedtoadeadchannel",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 17,
+  "lastEdited": "2026-11-14T01:57:22.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-104": {
+  "slug": "scp-104",
+  "title": "SCP-104",
+  "url": "https://scp-wiki.wikidot.com/scp-104",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 23,
+  "lastEdited": "2022-10-01T06:27:45.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-105": {
+  "slug": "scp-105",
+  "title": "SCP-105",
+  "url": "https://scp-wiki.wikidot.com/scp-105",
+  "authors": [
+   "Dantensen"
+  ],
+  "contributors": [
+   {
+    "name": "DrClef",
+    "role": "rewrite"
+   },
+   {
+    "name": "thedeadlymoose",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 111,
+  "lastEdited": "2024-04-27T14:01:14.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-106": {
+  "slug": "scp-106",
+  "title": "SCP-106",
+  "url": "https://scp-wiki.wikidot.com/scp-106",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 130,
+  "lastEdited": "2025-09-06T17:23:06.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-107": {
+  "slug": "scp-107",
+  "title": "SCP-107",
+  "url": "https://scp-wiki.wikidot.com/scp-107",
+  "authors": [
+   "RichardJ28"
+  ],
+  "revision": 48,
+  "lastEdited": "2022-09-14T19:43:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-108": {
+  "slug": "scp-108",
+  "title": "SCP-108",
+  "url": "https://scp-wiki.wikidot.com/scp-108",
+  "authors": [
+   "thekit"
+  ],
+  "revision": 29,
+  "lastEdited": "2026-10-03T07:49:33.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-109": {
+  "slug": "scp-109",
+  "title": "SCP-109",
+  "url": "https://scp-wiki.wikidot.com/scp-109",
+  "authors": [
+   "Proxtown"
+  ],
+  "revision": 24,
+  "lastEdited": "2026-08-28T18:07:57.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-110": {
+  "slug": "scp-110",
+  "title": "SCP-110",
+  "url": "https://scp-wiki.wikidot.com/scp-110",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 27,
+  "lastEdited": "2026-07-12T13:58:32.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-111": {
+  "slug": "scp-111",
+  "title": "SCP-111",
+  "url": "https://scp-wiki.wikidot.com/scp-111",
+  "authors": [
+   "Adam Henderson"
+  ],
+  "revision": 49,
+  "lastEdited": "2025-03-06T21:00:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-112": {
+  "slug": "scp-112",
+  "title": "SCP-112",
+  "url": "https://scp-wiki.wikidot.com/scp-112",
+  "authors": [
+   "MisterBibs"
+  ],
+  "revision": 30,
+  "lastEdited": "2023-12-06T20:41:17.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-113": {
+  "slug": "scp-113",
+  "title": "SCP-113",
+  "url": "https://scp-wiki.wikidot.com/scp-113",
+  "authors": [
+   "Robin Sure"
+  ],
+  "contributors": [
+   {
+    "name": "kabu",
+    "role": "rewrite"
+   },
+   {
+    "name": "thedeadlymoose",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 39,
+  "lastEdited": "2024-12-01T20:06:50.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-114": {
+  "slug": "scp-114",
+  "title": "SCP-114",
+  "url": "https://scp-wiki.wikidot.com/scp-114",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "bleggs",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 26,
+  "lastEdited": "2022-10-01T19:01:29.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-115": {
+  "slug": "scp-115",
+  "title": "SCP-115",
+  "url": "https://scp-wiki.wikidot.com/scp-115",
+  "authors": [
+   "SpoonOfEvil"
+  ],
+  "revision": 22,
+  "lastEdited": "2023-12-14T21:07:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-116": {
+  "slug": "scp-116",
+  "title": "SCP-116",
+  "url": "https://scp-wiki.wikidot.com/scp-116",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Deadcanons",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 6,
+  "lastEdited": "2026-11-10T06:19:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-117": {
+  "slug": "scp-117",
+  "title": "SCP-117",
+  "url": "https://scp-wiki.wikidot.com/scp-117",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 25,
+  "lastEdited": "2022-10-02T07:14:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-118": {
+  "slug": "scp-118",
+  "title": "SCP-118",
+  "url": "https://scp-wiki.wikidot.com/scp-118",
+  "authors": [
+   "Oksbad"
+  ],
+  "revision": 61,
+  "lastEdited": "2022-10-19T16:10:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-119": {
+  "slug": "scp-119",
+  "title": "SCP-119",
+  "url": "https://scp-wiki.wikidot.com/scp-119",
+  "authors": [
+   "elrosth"
+  ],
+  "revision": 17,
+  "lastEdited": "2024-12-01T20:12:48.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-120": {
+  "slug": "scp-120",
+  "title": "SCP-120",
+  "url": "https://scp-wiki.wikidot.com/scp-120",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 38,
+  "lastEdited": "2026-05-01T14:56:13.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-121": {
+  "slug": "scp-121",
+  "title": "SCP-121",
+  "url": "https://scp-wiki.wikidot.com/scp-121",
+  "authors": [
+   "Wilt"
+  ],
+  "revision": 33,
+  "lastEdited": "2022-10-02T07:17:42.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-122": {
+  "slug": "scp-122",
+  "title": "SCP-122",
+  "url": "https://scp-wiki.wikidot.com/scp-122",
+  "authors": [
+   "Dr Kondraki"
+  ],
+  "contributors": [
+   {
+    "name": "AnAnomalousWriter",
+    "role": "rewrite"
+   },
+   {
+    "name": "Anonymous",
+    "role": "rewrite"
+   },
+   {
+    "name": "Ecronak",
+    "role": "rewrite"
+   },
+   {
+    "name": "Luxaiko",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 19,
+  "lastEdited": "2025-10-10T20:14:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-123": {
+  "slug": "scp-123",
+  "title": "SCP-123",
+  "url": "https://scp-wiki.wikidot.com/scp-123",
+  "authors": [
+   "sloppyjoes7"
+  ],
+  "revision": 36,
+  "lastEdited": "2026-08-28T18:08:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-124": {
+  "slug": "scp-124",
+  "title": "SCP-124",
+  "url": "https://scp-wiki.wikidot.com/scp-124",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 41,
+  "lastEdited": "2022-09-14T19:44:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-125": {
+  "slug": "scp-125",
+  "title": "SCP-125",
+  "url": "https://scp-wiki.wikidot.com/scp-125",
+  "authors": [
+   "Agent Circeus"
+  ],
+  "revision": 34,
+  "lastEdited": "2022-10-02T07:21:31.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-126": {
+  "slug": "scp-126",
+  "title": "SCP-126",
+  "url": "https://scp-wiki.wikidot.com/scp-126",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Aelanna",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 24,
+  "lastEdited": "2022-10-01T19:30:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-127": {
+  "slug": "scp-127",
+  "title": "SCP-127",
+  "url": "https://scp-wiki.wikidot.com/scp-127",
+  "authors": [
+   "Arcibi"
+  ],
+  "revision": 33,
+  "lastEdited": "2026-08-29T20:14:48.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-128": {
+  "slug": "scp-128",
+  "title": "SCP-128",
+  "url": "https://scp-wiki.wikidot.com/scp-128",
+  "authors": [
+   "HK-016"
+  ],
+  "contributors": [
+   {
+    "name": "WrongJohnSilver",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 18,
+  "lastEdited": "2022-10-02T07:23:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-129": {
+  "slug": "scp-129",
+  "title": "SCP-129",
+  "url": "https://scp-wiki.wikidot.com/scp-129",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Quikngruvn",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 22,
+  "lastEdited": "2022-07-07T14:11:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-130": {
+  "slug": "scp-130",
+  "title": "SCP-130",
+  "url": "https://scp-wiki.wikidot.com/scp-130",
+  "authors": [
+   "MisterFlames"
+  ],
+  "revision": 21,
+  "lastEdited": "2025-03-23T14:12:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-131": {
+  "slug": "scp-131",
+  "title": "SCP-131",
+  "url": "https://scp-wiki.wikidot.com/scp-131",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 39,
+  "lastEdited": "2026-09-19T17:30:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-132": {
+  "slug": "scp-132",
+  "title": "SCP-132",
+  "url": "https://scp-wiki.wikidot.com/scp-132",
+  "authors": [
+   "Robert Sandfield"
+  ],
+  "revision": 29,
+  "lastEdited": "2022-10-01T06:48:10.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-133": {
+  "slug": "scp-133",
+  "title": "SCP-133",
+  "url": "https://scp-wiki.wikidot.com/scp-133",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Aelanna",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 27,
+  "lastEdited": "2023-05-06T08:54:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-134": {
+  "slug": "scp-134",
+  "title": "SCP-134",
+  "url": "https://scp-wiki.wikidot.com/scp-134",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Skali Sharpnose",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 51,
+  "lastEdited": "2025-10-10T20:14:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-135": {
+  "slug": "scp-135",
+  "title": "SCP-135",
+  "url": "https://scp-wiki.wikidot.com/scp-135",
+  "authors": [
+   "Pig_catapult"
+  ],
+  "revision": 24,
+  "lastEdited": "2022-10-02T07:33:41.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-136": {
+  "slug": "scp-136",
+  "title": "SCP-136",
+  "url": "https://scp-wiki.wikidot.com/scp-136",
+  "authors": [
+   "kabu"
+  ],
+  "revision": 28,
+  "lastEdited": "2022-04-27T12:37:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-137": {
+  "slug": "scp-137",
+  "title": "SCP-137",
+  "url": "https://scp-wiki.wikidot.com/scp-137",
+  "authors": [
+   "Arlecchino",
+   "DrEverettMann"
+  ],
+  "revision": 32,
+  "lastEdited": "2025-03-23T14:41:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-138": {
+  "slug": "scp-138",
+  "title": "SCP-138",
+  "url": "https://scp-wiki.wikidot.com/scp-138",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 20,
+  "lastEdited": "2022-10-01T19:32:31.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-139": {
+  "slug": "scp-139",
+  "title": "SCP-139",
+  "url": "https://scp-wiki.wikidot.com/scp-139",
+  "authors": [
+   "Nagiros"
+  ],
+  "revision": 25,
+  "lastEdited": "2026-03-08T07:38:59.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-140": {
+  "slug": "scp-140",
+  "title": "SCP-140",
+  "url": "https://scp-wiki.wikidot.com/scp-140",
+  "authors": [
+   "AssertiveRoland"
+  ],
+  "revision": 47,
+  "lastEdited": "2024-10-10T21:20:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-141": {
+  "slug": "scp-141",
+  "title": "SCP-141",
+  "url": "https://scp-wiki.wikidot.com/scp-141",
+  "authors": [
+   "AssertiveRoland"
+  ],
+  "revision": 39,
+  "lastEdited": "2022-10-20T21:34:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-142": {
+  "slug": "scp-142",
+  "title": "SCP-142",
+  "url": "https://scp-wiki.wikidot.com/scp-142",
+  "authors": [
+   "Lumancer"
+  ],
+  "revision": 15,
+  "lastEdited": "2022-07-07T14:30:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-143": {
+  "slug": "scp-143",
+  "title": "SCP-143",
+  "url": "https://scp-wiki.wikidot.com/scp-143",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 24,
+  "lastEdited": "2023-07-31T18:00:11.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-144": {
+  "slug": "scp-144",
+  "title": "SCP-144",
+  "url": "https://scp-wiki.wikidot.com/scp-144",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 25,
+  "lastEdited": "2025-03-23T14:52:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-145": {
+  "slug": "scp-145",
+  "title": "SCP-145",
+  "url": "https://scp-wiki.wikidot.com/scp-145",
+  "authors": [
+   "Cinder"
+  ],
+  "revision": 21,
+  "lastEdited": "2024-12-01T20:23:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-146": {
+  "slug": "scp-146",
+  "title": "SCP-146",
+  "url": "https://scp-wiki.wikidot.com/scp-146",
+  "authors": [
+   "Skali Sharpnose"
+  ],
+  "revision": 24,
+  "lastEdited": "2025-03-23T15:04:17.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-147": {
+  "slug": "scp-147",
+  "title": "SCP-147",
+  "url": "https://scp-wiki.wikidot.com/scp-147",
+  "authors": [
+   "Eberstrom"
+  ],
+  "revision": 22,
+  "lastEdited": "2022-07-07T15:01:09.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-148": {
+  "slug": "scp-148",
+  "title": "SCP-148",
+  "url": "https://scp-wiki.wikidot.com/scp-148",
+  "authors": [
+   "Lt Masipag"
+  ],
+  "contributors": [
+   {
+    "name": "Akumeoy",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 54,
+  "lastEdited": "2026-08-28T18:04:21.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-149": {
+  "slug": "scp-149",
+  "title": "SCP-149",
+  "url": "https://scp-wiki.wikidot.com/scp-149",
+  "authors": [
+   "Arlecchino"
+  ],
+  "revision": 32,
+  "lastEdited": "2026-04-28T23:24:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-150": {
+  "slug": "scp-150",
+  "title": "SCP-150",
+  "url": "https://scp-wiki.wikidot.com/scp-150",
+  "authors": [
+   "The Raven"
+  ],
+  "contributors": [
+   {
+    "name": "A Random Day",
+    "role": "rewrite"
+   },
+   {
+    "name": "Decibelles",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 39,
+  "lastEdited": "2021-07-29T00:22:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-151": {
+  "slug": "scp-151",
+  "title": "SCP-151",
+  "url": "https://scp-wiki.wikidot.com/scp-151",
+  "authors": [
+   "Agent Thornsmith"
+  ],
+  "revision": 25,
+  "lastEdited": "2020-08-20T22:59:00.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-152": {
+  "slug": "scp-152",
+  "title": "SCP-152",
+  "url": "https://scp-wiki.wikidot.com/scp-152",
+  "authors": [
+   "MalcolmMacLean"
+  ],
+  "revision": 29,
+  "lastEdited": "2024-12-01T20:27:42.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-153": {
+  "slug": "scp-153",
+  "title": "SCP-153",
+  "url": "https://scp-wiki.wikidot.com/scp-153",
+  "authors": [
+   "Quikngruvn"
+  ],
+  "revision": 37,
+  "lastEdited": "2024-12-01T20:37:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-154": {
+  "slug": "scp-154",
+  "title": "SCP-154",
+  "url": "https://scp-wiki.wikidot.com/scp-154",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 13,
+  "lastEdited": "2022-10-20T18:01:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-155": {
+  "slug": "scp-155",
+  "title": "SCP-155",
+  "url": "https://scp-wiki.wikidot.com/scp-155",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 22,
+  "lastEdited": "2022-01-28T23:12:05.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-156": {
+  "slug": "scp-156",
+  "title": "SCP-156",
+  "url": "https://scp-wiki.wikidot.com/scp-156",
+  "authors": [
+   "Oresthin"
+  ],
+  "revision": 28,
+  "lastEdited": "2025-03-23T15:19:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-157": {
+  "slug": "scp-157",
+  "title": "SCP-157",
+  "url": "https://scp-wiki.wikidot.com/scp-157",
+  "authors": [
+   "eric_h"
+  ],
+  "revision": 25,
+  "lastEdited": "2025-03-23T15:26:04.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-158": {
+  "slug": "scp-158",
+  "title": "SCP-158",
+  "url": "https://scp-wiki.wikidot.com/scp-158",
+  "authors": [
+   "Kain Pathos Crow"
+  ],
+  "revision": 21,
+  "lastEdited": "2025-08-03T17:12:31.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-159": {
+  "slug": "scp-159",
+  "title": "SCP-159",
+  "url": "https://scp-wiki.wikidot.com/scp-159",
+  "authors": [
+   "regedit"
+  ],
+  "revision": 17,
+  "lastEdited": "2022-07-08T13:44:22.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-160": {
+  "slug": "scp-160",
+  "title": "SCP-160",
+  "url": "https://scp-wiki.wikidot.com/scp-160",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 21,
+  "lastEdited": "2025-03-23T15:31:40.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-161": {
+  "slug": "scp-161",
+  "title": "STAFF PLACEHOLDER",
+  "url": "https://scp-wiki.wikidot.com/scp-161",
+  "authors": [
+   "Staff"
+  ],
+  "revision": 2,
+  "lastEdited": "2026-02-18T22:52:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-162": {
+  "slug": "scp-162",
+  "title": "SCP-162",
+  "url": "https://scp-wiki.wikidot.com/scp-162",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 19,
+  "lastEdited": "2020-08-23T02:17:06.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-163": {
+  "slug": "scp-163",
+  "title": "SCP-163",
+  "url": "https://scp-wiki.wikidot.com/scp-163",
+  "authors": [
+   "Flah"
+  ],
+  "revision": 27,
+  "lastEdited": "2022-10-01T19:40:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-164": {
+  "slug": "scp-164",
+  "title": "SCP-164",
+  "url": "https://scp-wiki.wikidot.com/scp-164",
+  "authors": [
+   "Sophia Light"
+  ],
+  "revision": 19,
+  "lastEdited": "2022-10-08T18:16:41.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-165": {
+  "slug": "scp-165",
+  "title": "SCP-165",
+  "url": "https://scp-wiki.wikidot.com/scp-165",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 55,
+  "lastEdited": "2024-10-14T05:00:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-166": {
+  "slug": "scp-166",
+  "title": "SCP-166",
+  "url": "https://scp-wiki.wikidot.com/scp-166",
+  "authors": [
+   "Ross Fisher-Davis"
+  ],
+  "contributors": [
+   {
+    "name": "Cerastes",
+    "role": "rewrite"
+   },
+   {
+    "name": "DrClef",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 68,
+  "lastEdited": "2024-03-26T19:53:21.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-167": {
+  "slug": "scp-167",
+  "title": "SCP-167",
+  "url": "https://scp-wiki.wikidot.com/scp-167",
+  "authors": [
+   "gscshoyru"
+  ],
+  "revision": 15,
+  "lastEdited": "2023-01-03T10:09:26.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-168": {
+  "slug": "scp-168",
+  "title": "SCP-168",
+  "url": "https://scp-wiki.wikidot.com/scp-168",
+  "authors": [
+   "A Fat Ghost"
+  ],
+  "revision": 44,
+  "lastEdited": "2025-03-23T15:41:13.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-169": {
+  "slug": "scp-169",
+  "title": "SCP-169",
+  "url": "https://scp-wiki.wikidot.com/scp-169",
+  "authors": [
+   "Unknown Author"
+  ],
+  "revision": 35,
+  "lastEdited": "2026-11-06T14:45:36.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-170": {
+  "slug": "scp-170",
+  "title": "SCP-170",
+  "url": "https://scp-wiki.wikidot.com/scp-170",
+  "authors": [
+   "far2"
+  ],
+  "revision": 21,
+  "lastEdited": "2020-09-23T00:04:44.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-171": {
+  "slug": "scp-171",
+  "title": "SCP-171",
+  "url": "https://scp-wiki.wikidot.com/scp-171",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 25,
+  "lastEdited": "2022-10-02T12:59:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-172": {
+  "slug": "scp-172",
+  "title": "SCP-172",
+  "url": "https://scp-wiki.wikidot.com/scp-172",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 33,
+  "lastEdited": "2026-03-23T20:11:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-173": {
+  "slug": "scp-173",
+  "title": "SCP-173",
+  "url": "https://scp-wiki.wikidot.com/scp-173",
+  "authors": [
+   "Moto42"
+  ],
+  "revision": 57,
+  "lastEdited": "2025-04-02T12:17:27.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-174": {
+  "slug": "scp-174",
+  "title": "SCP-174",
+  "url": "https://scp-wiki.wikidot.com/scp-174",
+  "authors": [
+   "RichardJ28"
+  ],
+  "revision": 24,
+  "lastEdited": "2025-03-23T15:49:32.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-175": {
+  "slug": "scp-175",
+  "title": "SCP-175",
+  "url": "https://scp-wiki.wikidot.com/scp-175",
+  "authors": [
+   "gscshoyru"
+  ],
+  "revision": 15,
+  "lastEdited": "2022-10-01T08:06:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-176": {
+  "slug": "scp-176",
+  "title": "SCP-176",
+  "url": "https://scp-wiki.wikidot.com/scp-176",
+  "authors": [
+   "Aelanna"
+  ],
+  "revision": 22,
+  "lastEdited": "2024-10-14T05:31:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-177": {
+  "slug": "scp-177",
+  "title": "SCP-177",
+  "url": "https://scp-wiki.wikidot.com/scp-177",
+  "authors": [
+   "Unknown Author"
+  ],
+  "contributors": [
+   {
+    "name": "Anonymous",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 58,
+  "lastEdited": "2026-09-10T03:44:02.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-178": {
+  "slug": "scp-178",
+  "title": "SCP-178",
+  "url": "https://scp-wiki.wikidot.com/scp-178",
+  "authors": [
+   "91stCataclysm"
+  ],
+  "revision": 26,
+  "lastEdited": "2025-03-23T15:56:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-179": {
+  "slug": "scp-179",
+  "title": "SCP-179",
+  "url": "https://scp-wiki.wikidot.com/scp-179",
+  "authors": [
+   "Dr Reach"
+  ],
+  "contributors": [
+   {
+    "name": "Dr Reach",
+    "role": "translator"
+   }
+  ],
+  "revision": 54,
+  "lastEdited": "2025-08-25T14:10:13.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-180": {
+  "slug": "scp-180",
+  "title": "SCP-180",
+  "url": "https://scp-wiki.wikidot.com/scp-180",
+  "authors": [
+   "FritzWillie"
+  ],
+  "revision": 34,
+  "lastEdited": "2026-06-23T20:20:03.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-181": {
+  "slug": "scp-181",
+  "title": "SCP-181",
+  "url": "https://scp-wiki.wikidot.com/scp-181",
+  "authors": [
+   "cyrus013"
+  ],
+  "contributors": [
+   {
+    "name": "tunedtoadeadchannel",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 36,
+  "lastEdited": "2022-10-01T19:47:41.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-182": {
+  "slug": "scp-182",
+  "title": "SCP-182",
+  "url": "https://scp-wiki.wikidot.com/scp-182",
+  "authors": [
+   "Yours Truly"
+  ],
+  "contributors": [
+   {
+    "name": "Doctor Whiteface",
+    "role": "rewrite"
+   },
+   {
+    "name": "Josef Kald",
+    "role": "rewrite"
+   },
+   {
+    "name": "Pair Of Ducks",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 62,
+  "lastEdited": "2022-10-01T19:54:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-183": {
+  "slug": "scp-183",
+  "title": "SCP-183",
+  "url": "https://scp-wiki.wikidot.com/scp-183",
+  "authors": [
+   "HK-016"
+  ],
+  "revision": 21,
+  "lastEdited": "2022-07-08T14:33:23.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-184": {
+  "slug": "scp-184",
+  "title": "SCP-184",
+  "url": "https://scp-wiki.wikidot.com/scp-184",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 55,
+  "lastEdited": "2026-09-19T17:29:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-185": {
+  "slug": "scp-185",
+  "title": "SCP-185",
+  "url": "https://scp-wiki.wikidot.com/scp-185",
+  "authors": [
+   "Dilzo"
+  ],
+  "revision": 34,
+  "lastEdited": "2020-09-26T02:59:31.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-186": {
+  "slug": "scp-186",
+  "title": "SCP-186",
+  "url": "https://scp-wiki.wikidot.com/scp-186",
+  "authors": [
+   "Kalinin"
+  ],
+  "contributors": [
+   {
+    "name": "djkaktus",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 25,
+  "lastEdited": "2026-11-15T02:25:17.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-187": {
+  "slug": "scp-187",
+  "title": "SCP-187",
+  "url": "https://scp-wiki.wikidot.com/scp-187",
+  "authors": [
+   "far2"
+  ],
+  "revision": 30,
+  "lastEdited": "2024-10-26T07:25:50.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-188": {
+  "slug": "scp-188",
+  "title": "SCP-188",
+  "url": "https://scp-wiki.wikidot.com/scp-188",
+  "authors": [
+   "snorlison"
+  ],
+  "revision": 39,
+  "lastEdited": "2026-03-23T20:13:22.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-189": {
+  "slug": "scp-189",
+  "title": "SCP-189",
+  "url": "https://scp-wiki.wikidot.com/scp-189",
+  "authors": [
+   "Leicontis"
+  ],
+  "revision": 26,
+  "lastEdited": "2025-03-23T16:18:40.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-190": {
+  "slug": "scp-190",
+  "title": "SCP-190",
+  "url": "https://scp-wiki.wikidot.com/scp-190",
+  "authors": [
+   "Raaxis"
+  ],
+  "contributors": [
+   {
+    "name": "Drewbear",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 16,
+  "lastEdited": "2026-05-30T01:56:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-191": {
+  "slug": "scp-191",
+  "title": "SCP-191",
+  "url": "https://scp-wiki.wikidot.com/scp-191",
+  "authors": [
+   "DrClef",
+   "Sylocat"
+  ],
+  "revision": 36,
+  "lastEdited": "2025-10-10T20:14:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-192": {
+  "slug": "scp-192",
+  "title": "SCP-192",
+  "url": "https://scp-wiki.wikidot.com/scp-192",
+  "authors": [
+   "AL3_Alice"
+  ],
+  "revision": 24,
+  "lastEdited": "2022-07-08T14:59:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-193": {
+  "slug": "scp-193",
+  "title": "SCP-193",
+  "url": "https://scp-wiki.wikidot.com/scp-193",
+  "authors": [
+   "Lumancer"
+  ],
+  "revision": 24,
+  "lastEdited": "2025-03-23T16:35:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-194": {
+  "slug": "scp-194",
+  "title": "SCP-194",
+  "url": "https://scp-wiki.wikidot.com/scp-194",
+  "authors": [
+   "Calibold",
+   "CityToast"
+  ],
+  "revision": 15,
+  "lastEdited": "2023-02-21T20:50:26.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-195": {
+  "slug": "scp-195",
+  "title": "SCP-195",
+  "url": "https://scp-wiki.wikidot.com/scp-195",
+  "authors": [
+   "tunedtoadeadchannel"
+  ],
+  "revision": 25,
+  "lastEdited": "2025-08-07T13:21:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-196": {
+  "slug": "scp-196",
+  "title": "SCP-196",
+  "url": "https://scp-wiki.wikidot.com/scp-196",
+  "authors": [
+   "InfiniteOracle"
+  ],
+  "revision": 25,
+  "lastEdited": "2024-10-10T21:03:26.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-197": {
+  "slug": "scp-197",
+  "title": "SCP-197",
+  "url": "https://scp-wiki.wikidot.com/scp-197",
+  "authors": [
+   "Sorts"
+  ],
+  "revision": 35,
+  "lastEdited": "2022-10-01T20:09:10.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-198": {
+  "slug": "scp-198",
+  "title": "SCP-198",
+  "url": "https://scp-wiki.wikidot.com/scp-198",
+  "authors": [
+   "Soulbane"
+  ],
+  "revision": 23,
+  "lastEdited": "2022-10-01T11:08:07.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-199": {
+  "slug": "scp-199",
+  "title": "SCP-199",
+  "url": "https://scp-wiki.wikidot.com/scp-199",
+  "authors": [
+   "MisterFlames",
+   "Photosynthetic"
+  ],
+  "contributors": [
+   {
+    "name": "notgull",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 21,
+  "lastEdited": "2022-10-11T10:29:48.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-354": {
+  "slug": "scp-354",
+  "title": "SCP-354",
+  "url": "https://scp-wiki.wikidot.com/scp-354",
+  "authors": [
+   "Dave Rapp"
+  ],
+  "revision": 69,
+  "lastEdited": "2024-08-04T09:15:17.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-914": {
+  "slug": "scp-914",
+  "title": "SCP-914",
+  "url": "https://scp-wiki.wikidot.com/scp-914",
+  "authors": [
+   "Dr Gears"
+  ],
+  "revision": 53,
+  "lastEdited": "2026-08-26T08:20:59.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-999": {
+  "slug": "scp-999",
+  "title": "SCP-999",
+  "url": "https://scp-wiki.wikidot.com/scp-999",
+  "authors": [
+   "ProfSnider"
+  ],
+  "revision": 40,
+  "lastEdited": "2025-08-02T10:37:46.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1000": {
+  "slug": "scp-1000",
+  "title": "SCP-1000",
+  "url": "https://scp-wiki.wikidot.com/scp-1000",
+  "authors": [
+   "thedeadlymoose"
+  ],
+  "revision": 89,
+  "lastEdited": "2026-10-03T07:55:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1048": {
+  "slug": "scp-1048",
+  "title": "SCP-1048",
+  "url": "https://scp-wiki.wikidot.com/scp-1048",
+  "authors": [
+   "trennerdios"
+  ],
+  "revision": 49,
+  "lastEdited": "2026-12-09T19:16:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1128": {
+  "slug": "scp-1128",
+  "title": "SCP-1128",
+  "url": "https://scp-wiki.wikidot.com/scp-1128",
+  "authors": [
+   "MrCobalt"
+  ],
+  "revision": 21,
+  "lastEdited": "2022-10-21T09:06:09.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1155": {
+  "slug": "scp-1155",
+  "title": "SCP-1155",
+  "url": "https://scp-wiki.wikidot.com/scp-1155",
+  "authors": [
+   "realityglitch"
+  ],
+  "revision": 37,
+  "lastEdited": "2024-04-19T22:34:30.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1342": {
+  "slug": "scp-1342",
+  "title": "SCP-1342",
+  "url": "https://scp-wiki.wikidot.com/scp-1342",
+  "authors": [
+   "FlameShirt"
+  ],
+  "revision": 63,
+  "lastEdited": "2025-07-26T11:31:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1437": {
+  "slug": "scp-1437",
+  "title": "SCP-1437",
+  "url": "https://scp-wiki.wikidot.com/scp-1437",
+  "authors": [
+   "Tanhony"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-11-05T23:17:12.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1440": {
+  "slug": "scp-1440",
+  "title": "SCP-1440",
+  "url": "https://scp-wiki.wikidot.com/scp-1440",
+  "authors": [
+   "Dmatix"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-03-08T07:59:04.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1461": {
+  "slug": "scp-1461",
+  "title": "SCP-1461",
+  "url": "https://scp-wiki.wikidot.com/scp-1461",
+  "authors": [
+   "SnakeoilSage"
+  ],
+  "revision": 19,
+  "lastEdited": "2020-04-29T21:24:26.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1504": {
+  "slug": "scp-1504",
+  "title": "SCP-1504",
+  "url": "https://scp-wiki.wikidot.com/scp-1504",
+  "authors": [
+   "MayD"
+  ],
+  "revision": 34,
+  "lastEdited": "2022-10-21T08:34:24.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1548": {
+  "slug": "scp-1548",
+  "title": "SCP-1548",
+  "url": "https://scp-wiki.wikidot.com/scp-1548",
+  "authors": [
+   "NatVoltaic",
+   "Varaxous"
+  ],
+  "revision": 29,
+  "lastEdited": "2024-04-19T10:48:01.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1609": {
+  "slug": "scp-1609",
+  "title": "SCP-1609",
+  "url": "https://scp-wiki.wikidot.com/scp-1609",
+  "authors": [
+   "Rioghail"
+  ],
+  "revision": 26,
+  "lastEdited": "2022-10-21T08:15:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1678": {
+  "slug": "scp-1678",
+  "title": "SCP-1678",
+  "url": "https://scp-wiki.wikidot.com/scp-1678",
+  "authors": [
+   "AstronautJoe"
+  ],
+  "revision": 88,
+  "lastEdited": "2026-11-06T14:09:57.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1730": {
+  "slug": "scp-1730",
+  "title": "SCP-1730",
+  "url": "https://scp-wiki.wikidot.com/scp-1730",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 192,
+  "lastEdited": "2025-08-02T10:40:10.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1867": {
+  "slug": "scp-1867",
+  "title": "SCP-1867",
+  "url": "https://scp-wiki.wikidot.com/scp-1867",
+  "authors": [
+   "Djoric"
+  ],
+  "revision": 26,
+  "lastEdited": "2026-09-06T19:37:13.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1913": {
+  "slug": "scp-1913",
+  "title": "SCP-1913",
+  "url": "https://scp-wiki.wikidot.com/scp-1913",
+  "authors": [
+   "Fantem"
+  ],
+  "revision": 74,
+  "lastEdited": "2022-10-01T08:41:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1981": {
+  "slug": "scp-1981",
+  "title": "SCP-1981",
+  "url": "https://scp-wiki.wikidot.com/scp-1981",
+  "authors": [
+   "Digiwizzard"
+  ],
+  "revision": 67,
+  "lastEdited": "2024-10-15T12:58:05.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-1983": {
+  "slug": "scp-1983",
+  "title": "SCP-1983",
+  "url": "https://scp-wiki.wikidot.com/scp-1983",
+  "authors": [
+   "DrEverettMann"
+  ],
+  "revision": 33,
+  "lastEdited": "2023-11-21T00:40:05.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2000": {
+  "slug": "scp-2000",
+  "title": "SCP-2000",
+  "url": "https://scp-wiki.wikidot.com/scp-2000",
+  "authors": [
+   "HammerMaiden"
+  ],
+  "revision": 68,
+  "lastEdited": "2025-04-02T12:16:52.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2006": {
+  "slug": "scp-2006",
+  "title": "SCP-2006",
+  "url": "https://scp-wiki.wikidot.com/scp-2006",
+  "authors": [
+   "weizhong"
+  ],
+  "revision": 47,
+  "lastEdited": "2025-08-02T10:47:20.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2264": {
+  "slug": "scp-2264",
+  "title": "SCP-2264",
+  "url": "https://scp-wiki.wikidot.com/scp-2264",
+  "authors": [
+   "Metaphysician"
+  ],
+  "revision": 52,
+  "lastEdited": "2025-04-26T17:50:37.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2316": {
+  "slug": "scp-2316",
+  "title": "SCP-2316",
+  "url": "https://scp-wiki.wikidot.com/scp-2316",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 80,
+  "lastEdited": "2025-08-02T10:46:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2317": {
+  "slug": "scp-2317",
+  "title": "SCP-2317",
+  "url": "https://scp-wiki.wikidot.com/scp-2317",
+  "authors": [
+   "DrClef"
+  ],
+  "revision": 82,
+  "lastEdited": "2026-03-08T07:56:21.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2399": {
+  "slug": "scp-2399",
+  "title": "SCP-2399",
+  "url": "https://scp-wiki.wikidot.com/scp-2399",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 60,
+  "lastEdited": "2025-08-04T07:52:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2521": {
+  "slug": "scp-2521",
+  "title": "●●|●●●●●|●●|●",
+  "url": "https://scp-wiki.wikidot.com/scp-2521",
+  "authors": [
+   "LurkD"
+  ],
+  "revision": 33,
+  "lastEdited": "2025-08-02T10:38:04.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2662": {
+  "slug": "scp-2662",
+  "title": "SCP-2662",
+  "url": "https://scp-wiki.wikidot.com/scp-2662",
+  "authors": [
+   "SoullessSingularity"
+  ],
+  "revision": 17,
+  "lastEdited": "2026-04-03T18:59:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2718": {
+  "slug": "scp-2718",
+  "title": "SCP-2718",
+  "url": "https://scp-wiki.wikidot.com/scp-2718",
+  "authors": [
+   "Michael Atreus"
+  ],
+  "revision": 29,
+  "lastEdited": "2026-04-05T19:15:27.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2747": {
+  "slug": "scp-2747",
+  "title": "SCP-2747",
+  "url": "https://scp-wiki.wikidot.com/scp-2747",
+  "authors": [
+   "minmin"
+  ],
+  "revision": 37,
+  "lastEdited": "2025-08-07T12:56:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2845": {
+  "slug": "scp-2845",
+  "title": "SCP-2845",
+  "url": "https://scp-wiki.wikidot.com/scp-2845",
+  "authors": [
+   "Djoric"
+  ],
+  "revision": 46,
+  "lastEdited": "2026-08-24T18:03:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2852": {
+  "slug": "scp-2852",
+  "title": "SCP-2852",
+  "url": "https://scp-wiki.wikidot.com/scp-2852",
+  "authors": [
+   "kinchtheknifeblade"
+  ],
+  "revision": 35,
+  "lastEdited": "2024-06-26T00:12:36.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2935": {
+  "slug": "scp-2935",
+  "title": "SCP-2935",
+  "url": "https://scp-wiki.wikidot.com/scp-2935",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 94,
+  "lastEdited": "2026-11-25T00:59:18.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-2988": {
+  "slug": "scp-2988",
+  "title": "SCP-2988",
+  "url": "https://scp-wiki.wikidot.com/scp-2988",
+  "authors": [
+   "OZ Ouroboros"
+  ],
+  "revision": 32,
+  "lastEdited": "2022-10-08T20:23:09.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3000": {
+  "slug": "scp-3000",
+  "title": "SCP-3000",
+  "url": "https://scp-wiki.wikidot.com/scp-3000",
+  "authors": [
+   "A Random Day",
+   "djkaktus",
+   "Joreth"
+  ],
+  "revision": 105,
+  "lastEdited": "2026-10-09T14:41:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3001": {
+  "slug": "scp-3001",
+  "title": "SCP-3001",
+  "url": "https://scp-wiki.wikidot.com/scp-3001",
+  "authors": [
+   "OZ Ouroboros"
+  ],
+  "revision": 30,
+  "lastEdited": "2024-10-01T21:57:51.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3008": {
+  "slug": "scp-3008",
+  "title": "SCP-3008",
+  "url": "https://scp-wiki.wikidot.com/scp-3008",
+  "authors": [
+   "Mortos"
+  ],
+  "revision": 31,
+  "lastEdited": "2026-08-12T20:37:25.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3125": {
+  "slug": "scp-3125",
+  "title": "SCP-3125",
+  "url": "https://scp-wiki.wikidot.com/scp-3125",
+  "authors": [
+   "qntm"
+  ],
+  "revision": 48,
+  "lastEdited": "2026-09-03T06:54:43.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3426": {
+  "slug": "scp-3426",
+  "title": "SCP-3426",
+  "url": "https://scp-wiki.wikidot.com/scp-3426",
+  "authors": [
+   "Modulum"
+  ],
+  "revision": 35,
+  "lastEdited": "2026-10-31T16:52:35.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-3812": {
+  "slug": "scp-3812",
+  "title": "SCP-3812",
+  "url": "https://scp-wiki.wikidot.com/scp-3812",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 99,
+  "lastEdited": "2026-09-03T06:26:46.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-4000": {
+  "slug": "scp-4000",
+  "title": "SCP-4000",
+  "url": "https://scp-wiki.wikidot.com/scp-4000",
+  "authors": [
+   "Captain Kirby",
+   "PeppersGhost"
+  ],
+  "revision": 86,
+  "lastEdited": "2026-10-22T06:22:23.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-4231": {
+  "slug": "scp-4231",
+  "title": "SCP-4231",
+  "url": "https://scp-wiki.wikidot.com/scp-4231",
+  "authors": [
+   "thefriendlyvandal"
+  ],
+  "revision": 67,
+  "lastEdited": "2026-08-24T22:05:10.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-4999": {
+  "slug": "scp-4999",
+  "title": "SCP-4999",
+  "url": "https://scp-wiki.wikidot.com/scp-4999",
+  "authors": [
+   "CadaverCommander"
+  ],
+  "revision": 72,
+  "lastEdited": "2026-11-16T16:54:08.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-5000": {
+  "slug": "scp-5000",
+  "title": "SCP-5000",
+  "url": "https://scp-wiki.wikidot.com/scp-5000",
+  "authors": [
+   "Tanhony"
+  ],
+  "revision": 39,
+  "lastEdited": "2026-12-09T19:16:30.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-6000": {
+  "slug": "scp-6000",
+  "title": "SCP-6000",
+  "url": "https://scp-wiki.wikidot.com/scp-6000",
+  "authors": [
+   "Rounderhouse"
+  ],
+  "revision": 60,
+  "lastEdited": "2026-10-20T00:30:42.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-6820": {
+  "slug": "scp-6820",
+  "title": "SCP-6820",
+  "url": "https://scp-wiki.wikidot.com/scp-6820",
+  "authors": [
+   "Liryn",
+   "Placeholder McD",
+   "syuzhet"
+  ],
+  "revision": 148,
+  "lastEdited": "2026-11-26T16:01:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-7000": {
+  "slug": "scp-7000",
+  "title": "SCP-7000",
+  "url": "https://scp-wiki.wikidot.com/scp-7000",
+  "authors": [
+   "HarryBlank"
+  ],
+  "revision": 119,
+  "lastEdited": "2026-03-08T07:50:34.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "scp-8900": {
+  "slug": "scp-8900",
+  "title": "SCP-8900",
+  "url": "https://scp-wiki.wikidot.com/scp-8900",
+  "authors": [
+   "Its a Bad Idea"
+  ],
+  "revision": 16,
+  "lastEdited": "2026-03-08T09:19:03.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facilities-locations": {
+  "slug": "secure-facilities-locations",
+  "title": "Foundation Facilities",
+  "url": "https://scp-wiki.wikidot.com/secure-facilities-locations",
+  "authors": [
+   "Aelanna"
+  ],
+  "contributors": [
+   {
+    "name": "EstrellaYoshte",
+    "role": "rewrite"
+   },
+   {
+    "name": "HarryBlank",
+    "role": "rewrite"
+   },
+   {
+    "name": "Jerden",
+    "role": "rewrite"
+   },
+   {
+    "name": "L200",
+    "role": "rewrite"
+   },
+   {
+    "name": "Liryn",
+    "role": "rewrite"
+   },
+   {
+    "name": "Ralliston",
+    "role": "rewrite"
+   }
+  ],
+  "revision": 667,
+  "lastEdited": "2026-12-08T10:15:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-area-12": {
+  "slug": "secure-facility-dossier-area-12",
+  "title": "Secure Facility Dossier: Area-12",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-area-12",
+  "authors": [
+   "Gabriel Kero",
+   "Placeholder McD"
+  ],
+  "revision": 82,
+  "lastEdited": "2026-03-02T22:03:38.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-area-14": {
+  "slug": "secure-facility-dossier-area-14",
+  "title": "Secure Facility Dossier: Area-14",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-area-14",
+  "authors": [
+   "Kothardarastrix"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-11-03T19:06:22.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-7": {
+  "slug": "secure-facility-dossier-site-7",
+  "title": "Secure Facility Dossier: Protected Site-7 (UNSYNCED)",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-7",
+  "authors": [
+   "aismallard",
+   "Rounderhouse"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-11-16T04:42:15.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-11": {
+  "slug": "secure-facility-dossier-site-11",
+  "title": "Secure Facility Dossier: Site-11",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-11",
+  "authors": [
+   "Doctor North"
+  ],
+  "revision": 39,
+  "lastEdited": "2026-09-14T22:29:11.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-12": {
+  "slug": "secure-facility-dossier-site-12",
+  "title": "Secure Facility Dossier: Site-12",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-12",
+  "authors": [
+   "arthcymro"
+  ],
+  "revision": 46,
+  "lastEdited": "2026-12-02T21:51:19.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-43": {
+  "slug": "secure-facility-dossier-site-43",
+  "title": "Secure Facility Dossier: Site-43",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-43",
+  "authors": [
+   "HarryBlank"
+  ],
+  "revision": 167,
+  "lastEdited": "2026-12-07T03:13:14.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-55": {
+  "slug": "secure-facility-dossier-site-55",
+  "title": "Secure Facility Dossier: Site-55",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-55",
+  "authors": [
+   "Uncle Nicolini"
+  ],
+  "revision": 37,
+  "lastEdited": "2026-11-26T19:34:56.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-56": {
+  "slug": "secure-facility-dossier-site-56",
+  "title": "Secure Facility Dossier: Site-56",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-56",
+  "authors": [
+   "UraniumEmpire"
+  ],
+  "revision": 12,
+  "lastEdited": "2026-04-05T22:36:23.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-64": {
+  "slug": "secure-facility-dossier-site-64",
+  "title": "Secure Facility Dossier: Site-64",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-64",
+  "authors": [
+   "Jacob Conwell"
+  ],
+  "revision": 80,
+  "lastEdited": "2026-11-06T23:22:57.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-77": {
+  "slug": "secure-facility-dossier-site-77",
+  "title": "Secure Facility Dossier: Site-77",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-77",
+  "authors": [
+   "Anonymous"
+  ],
+  "revision": 66,
+  "lastEdited": "2026-09-19T18:50:57.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-81": {
+  "slug": "secure-facility-dossier-site-81",
+  "title": "Secure Facility Dossier: Site-81",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-81",
+  "authors": [
+   "djkaktus"
+  ],
+  "revision": 44,
+  "lastEdited": "2026-11-16T04:52:39.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "secure-facility-dossier-site-120": {
+  "slug": "secure-facility-dossier-site-120",
+  "title": "Secure Facility Dossier: Site-120",
+  "url": "https://scp-wiki.wikidot.com/secure-facility-dossier-site-120",
+  "authors": [
+   "Ralliston"
+  ],
+  "revision": 185,
+  "lastEdited": "2026-06-14T00:31:47.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ },
+ "site-14-secure-facility-dossier": {
+  "slug": "site-14-secure-facility-dossier",
+  "title": "WINTER",
+  "url": "https://scp-wiki.wikidot.com/site-14-secure-facility-dossier",
+  "authors": [
+   "Agente Shuffle",
+   "BattleblockB0ss",
+   "Meserach"
+  ],
+  "revision": 43,
+  "lastEdited": "2026-11-29T10:50:55.000Z",
+  "accessed": "2026-12-11",
+  "license": "CC BY-SA 3.0"
+ }
+}

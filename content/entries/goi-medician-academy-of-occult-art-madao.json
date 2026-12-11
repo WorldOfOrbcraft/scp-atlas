@@ -1,0 +1,37 @@
+{
+ "id": "goi-medician-academy-of-occult-art-madao",
+ "type": "group",
+ "name": {
+  "en": "Medician Academy of Occult Art (MADAO)",
+  "zh": "美第奇奥术艺术学院（MADAO）"
+ },
+ "summary": {
+  "en": "A long-established academy founded in Florence in the late 15th century. It spread through Renaissance Europe, later turned to restoring and collecting art, and has long been a rival of the Are We Cool Yet? movement.",
+  "zh": "一所历史悠久的学术机构，15世纪末创立于佛罗伦萨。它在文艺复兴时期扩展至欧洲各地，后来转向艺术品的修复与收藏，并与“Are We Cool Yet?”运动长期对立。"
+ },
+ "body": {
+  "en": "The Medician Academy of Occult Art (MADAO) is one of the oldest and best-known institutions within anomalous scholarship. It is based in Florence, Italy, and was founded in the late fifteenth century by Lorenzo de' Medici, ruler of Florence and patron of the arts.\n\nDuring the Renaissance the Academy extended its influence to the courts of most European states. Its activities included teaching artistic technique and collecting old anomalous artefacts from ancient cultures.\n\nFrom the mid-1700s, after a short decline, the Academy revived and opened branches in new countries and on other continents. It turned to the restoration and preservation of artworks and developed its own distinctive aesthetic taste. This put it at odds with the Are We Cool Yet? movement, its main rival.",
+  "zh": "美第奇奥术艺术学院（MADAO）是异常学界最古老、最负盛名的机构之一，总部位于意大利佛罗伦萨。它于15世纪末由佛罗伦萨统治者、艺术赞助人洛伦佐·德·美第奇创立。\n\n文艺复兴时期，学院的影响力扩展到欧洲大多数国家的宫廷。其活动包括艺术技法教学，以及收集古代文明遗留的古老异常器物。\n\n18世纪中叶，学院经历一段短暂衰落后重新振兴，并在新的国家乃至其他大陆设立分支。学院转而致力于艺术品的修复与保存，并形成了自身独特的审美取向，因此与其主要对手“Are We Cool Yet?”运动长期敌对。"
+ },
+ "places": [
+  {
+   "stated": "Florence, Italy",
+   "label": {
+    "en": "Florence",
+    "zh": "佛罗伦萨"
+   },
+   "position": [
+    11.256,
+    43.77
+   ],
+   "precision": "city",
+   "country": "Italy",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

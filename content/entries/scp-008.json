@@ -1,0 +1,30 @@
+{
+ "id": "scp-008",
+ "type": "anomaly",
+ "designation": "SCP-008",
+ "name": {
+  "en": "SCP-008",
+  "zh": "SCP-008"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-008 is a complex prion that is fully infectious and fatal, and samples are held at every known G2 site. The file records a brief 1959 cooperation with the USSR and notes that SCP-500 can cure the infection.",
+  "zh": "SCP-008 是一种复杂的朊病毒，传染性与致死率均为 100%，已知的每个 G2 站点都保存有样本。文件记录了 1959 年与苏联的短暂合作，并指出 SCP-500 能够治愈感染。"
+ },
+ "body": {
+  "en": "SCP-008 is a prion, a misfolded protein, that spreads through exposed mucous membranes and bodily fluids, and it is not airborne or waterborne. Symptoms begin within hours with fever and then severe dementia. The victim typically falls into a coma about 20 hours after the first symptoms, and the file treats the coma as the point of death. Later, patches of tissue die in a manner resembling gangrene, while the surviving tissue keeps working. The blood thickens, so that wounds bleed little, and the body can move with badly damaged nerves. Infected people are aggressive toward living humans, and the file says that only severe head trauma neutralises them.\n\nSamples are held at every known G2 site, and research is directed at preventing the prion from ever being synthesised rather than at applying it. Handling is governed by Class V extreme biohazard rules. If a facility is dismantled, loses power, or goes eight hours without contact, incineration and irradiation are to be used. Anyone leaving the facility is quarantined for four months, and no G2 site may prepare an evacuation plan.\n\nThe file argues that the prion did not arise naturally on this planet, because comparable variants would have disrupted the ecosystem. A brief cooperation with the USSR in 1959 aimed to locate and eliminate the G2 sites. The file records that the status of the samples in Russian custody has been unknown since that cooperation ended. An addendum states that SCP-500 can fully cure the infection, even in advanced stages.",
+  "zh": "SCP-008 是一种复杂的朊病毒，通过暴露的黏膜和体液传播，不会经空气或水传播。感染者在数小时内即出现高烧，随后出现严重的认知障碍。大约在最初症状出现 20 小时后，感染者陷入昏迷，文件将昏迷视为死亡的开始。之后身体局部会出现类似坏疽的组织坏死，而残存的组织仍能继续工作。感染者的血液变得黏稠，因此伤口几乎不流血，神经受损后身体仍能活动。感染者会对活人产生攻击性，文件称，只有严重的颅脑创伤才能使其失去行动能力。\n\n已知的每个 G2 站点都保存有样本，相关研究旨在防止该物质被人工合成，而非加以应用。接触样本须遵守 V 级极端生物危害规程。若设施被拆除、停电，或八小时内与外界失去联系，就要启动焚烧与辐照程序。离开设施的人员需隔离四个月。任何 G2 站点都不得制订撤离方案。\n\n文件认为，该朊病毒并非自然形成于地球，因为同等复杂的变体会扰乱整个生态系统。1959 年，基金会与苏联进行了一次短暂合作，目的是找出并消除各 G2 站点。文件记载，合作结束后，样本在俄方的保管情况便无从得知。一条附录写明，SCP-500 能够彻底治愈此病，即便在晚期也不例外。"
+ },
+ "related": [
+  "scp-500"
+ ],
+ "notes": [
+  {
+   "en": "The page says the status of samples in Russian custody is unknown, so the entry does not place any sample at a location.",
+   "zh": "文件称，样本在俄方保管期间的情况未知，因此本条目未将任何样本标注在具体地点。"
+  }
+ ],
+ "sources": [
+  "scp-008"
+ ]
+}

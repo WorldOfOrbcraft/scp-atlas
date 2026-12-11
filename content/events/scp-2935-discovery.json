@@ -1,0 +1,50 @@
+{
+ "id": "scp-2935-discovery",
+ "kind": "discovery",
+ "title": {
+  "en": "Distorted signal traced to Joppa",
+  "zh": "追踪到乔帕的失真讯号"
+ },
+ "summary": {
+  "en": "Foundation communications staff traced a distorted signal to Joppa, Indiana, which led to the cave of SCP-2935 and its replica world.",
+  "zh": "基金会通讯人员将一段失真讯号追踪到印第安纳州乔帕，从而发现了SCP-2935洞穴及其复制世界。"
+ },
+ "date": {
+  "from": 2016,
+  "to": 2016,
+  "stated": "April 28th, 2016"
+ },
+ "place": {
+  "stated": "Joppa, Indiana",
+  "label": {
+   "en": "Indiana",
+   "zh": "印第安纳州"
+  },
+  "position": [
+   -86.28,
+   39.9
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-2935"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-2935",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-2935",
+   "says": {
+    "en": "The page dates the signal's detection to 28 April 2016 and says it was traced to the Joppa area of Indiana.",
+    "zh": "页面称该讯号于2016年4月28日被侦测，并追踪到印第安纳州乔帕一带。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

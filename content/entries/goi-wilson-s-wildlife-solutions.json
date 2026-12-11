@@ -1,0 +1,37 @@
+{
+ "id": "goi-wilson-s-wildlife-solutions",
+ "type": "group",
+ "name": {
+  "en": "Wilson's Wildlife Solutions",
+  "zh": "威尔逊野生动物服务（WWS）"
+ },
+ "summary": {
+  "en": "GoI-466: a publicly funded paranormal wildlife service in Boring, Oregon. Under the Boring Agreement it is supervised by a Foundation task force and may handle containment of Safe and Euclid fauna-based anomalies.",
+  "zh": "GoI-466，一家位于俄勒冈州博林镇、由公共经费支持的超自然野生动物服务机构。依据《博林协议》，它受基金会一支特遣队监督，可处理以安全级与欧几里得级动物为基础的异常的收容。"
+ },
+ "body": {
+  "en": "Wilson's Wildlife Solutions (WWS, GoI-466) is a publicly funded paranormal wildlife service based in the town of Boring, in Clackamas County, Oregon. The Foundation has known of its existence and anomalous ties since 1999, but the two groups only formally recognised each other and set up a relationship after the Ursus Maritimus Incident in 2008.\n\nThe Boring Agreement places WWS under the supervision of MTF Beta-4 (“Castaways”), a task force stationed near Site-64. WWS may handle containment of anomalies based on Safe or Euclid fauna, and the degree of Foundation involvement is decided case by case. The agreement has been amended when needed to cover grey areas or new policies, and further amendments are possible.",
+  "zh": "威尔逊野生动物服务（WWS，GoI-466）是一家由公共经费支持的超自然野生动物服务机构，总部设在俄勒冈州克拉卡马斯县的博林镇。基金会早在1999年就知晓其存在及其异常关联，但直到2008年的“北极熊事件”（Ursus Maritimus Incident）之后，双方才正式相互承认并建立了关系。\n\n《博林协议》规定，WWS由驻扎在Site-64附近的特遣队MTF Beta-4（“Castaways”）监督。它可以处理以安全级或欧几里得级动物为基础的异常的收容，基金会介入的程度则视具体情况而定。协议在遇到模糊地带或新政策时曾经修订，今后也可能继续修订。"
+ },
+ "places": [
+  {
+   "stated": "Boring, Clackamas County, Oregon",
+   "label": {
+    "en": "Boring, Oregon",
+    "zh": "俄勒冈州博林镇"
+   },
+   "position": [
+    -122.4,
+    45.436
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

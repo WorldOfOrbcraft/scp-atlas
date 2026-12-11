@@ -1,0 +1,45 @@
+{
+ "id": "scp-002",
+ "type": "anomaly",
+ "designation": "SCP-002",
+ "name": {
+  "en": "SCP-002",
+  "zh": "SCP-002"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-002 is a fleshy mass, about 60 m³ in volume, whose interior is a furnished apartment that appears to be assembled from human bodily material. People who enter it have disappeared, and it must be kept powered and sealed.",
+  "zh": "SCP-002 是一团肉质的物体，体积约 60 立方米。其内部是一间布置齐全的公寓，看上去是由人体组织拼成的。进入其中的人员均已失踪，它必须持续供电并严格密封。"
+ },
+ "body": {
+  "en": "SCP-002 is a tumour-like mass with an iron hatch leading into a modest apartment. The rooms contain furniture that appears to be shaped bone, woven hair and other biological material, and tests show fragmented DNA for each object. Living people are needed for the furnishings to grow; animals and dead bodies do not trigger the process. Since its discovery, the object has been responsible for the disappearance of seven personnel, and it has added several household items to its interior.\n\nThe containment rules limit who may approach it. Staff must stay in pairs and in contact with one another, because perception near the object can be distorted. Only Level 3 or higher staff may enter, and a waiver requires written approval from two off-site Level 4 administrators, a security escort, and a quarantine period after any visit. Its power must be kept on at all times, and in a power failure the area is to be evacuated and the barrier closed. The room is kept at negative pressure.\n\nThe file's history begins with the discovery in northern Portugal, where the object struck the Earth in a crater. A local farmer reported it, and a security squad took it. Three men sent into the structure at the test site disappeared, and the commanding officer ordered the termination of local witnesses to keep the discovery secret. The object was then transported to a containment facility, and four security personnel were lost during the transfer.\n\nThe file is a containment record followed by a discovery report and a list of reference notes. The discovery report is short, and parts of it are expunged.",
+  "zh": "SCP-002 是一团类似肿瘤的物体，有一扇铁制舱门通向一间不大的公寓。房间内的家具看似由人骨塑形、人发编织，以及其他人体来源的生物组织构成，检测显示其中每件物品的 DNA 都是碎片化的。这些家具似乎只有在有活人在场时才会生长，动物与尸体都不会触发该过程。自发现以来，该物体已导致七名人员失踪，并在其内部添置了数件家居用品。\n\n收容规程限制了接近它的人员。工作人员必须结伴行动并保持身体接触，因为靠近该物体时人的感知可能会扭曲。只有三级及以上权限的人员才能进入；豁免进入需要两名场外四级管理人员的书面批准，并须由安保人员全程护送，事后还须接受隔离。该物体必须持续通电，一旦断电，须疏散区域并关闭隔离屏障。房间需维持负压。\n\n档案的历史始于在葡萄牙北部的发现，当时该物体以撞击的方式落在一处陨石坑中。一名当地农民上报了此事，随后安保小队将其带走。在测试中，三名被派入结构内部的男子失踪；指挥官为了保密，下令处决当地的目击者。之后该物体被转移到收容设施，运输过程中又有四名安保人员失踪。\n\n本档案包括收容记录、发现报告以及参考注释。发现报告较为简短，部分内容已被删除。"
+ },
+ "places": [
+  {
+   "stated": "northern Portugal",
+   "label": {
+    "en": "northern Portugal",
+    "zh": "葡萄牙北部"
+   },
+   "position": [
+    -7.9,
+    41.6
+   ],
+   "precision": "region",
+   "country": "Portugal",
+   "sources": [
+    "scp-002"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page does not give a date for the discovery, and the facility to which the object was taken is expunged, as is its current site, which is classified. The number of witnesses and villagers affected by the termination order is not clearly given, so no number is recorded here.",
+   "zh": "页面未给出发现日期，运抵的设施名称已被删除，其现址亦已列为机密。终止令所波及的目击者与村民人数在页面中并不明确，因此本条目未记录具体数字。"
+  }
+ ],
+ "sources": [
+  "scp-002"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-1548-reichstag-2017",
+ "kind": "incident",
+ "title": {
+  "en": "Thaumaturgic Way at a Berlin protest",
+  "zh": "柏林抗议活动中的法术通道"
+ },
+ "summary": {
+  "en": "During a protest in front of the Reichstag, a thaumaturgic Way opened to a pocket dimension, and the people nearby, including two undercover Foundation agents, entered it before it closed.",
+  "zh": "一场在柏林国会大厦前举行的抗议活动中，一条法术通道通往一个口袋空间。附近的人员（包括两名基金会卧底特工）在通道关闭前进入其中。"
+ },
+ "date": {
+  "from": 2017,
+  "to": 2017,
+  "stated": "5-January-2017"
+ },
+ "place": {
+  "stated": "in front of the Reichstag in Berlin, Germany",
+  "label": {
+   "en": "Reichstag, Berlin",
+   "zh": "柏林国会大厦"
+  },
+  "position": [
+   13.376,
+   52.519
+  ],
+  "precision": "site",
+  "country": "Germany",
+  "sources": [
+   "scp-1548"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-1548",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-1548",
+   "says": {
+    "en": "The file reports the opening of a Way during a protest in Berlin, after which a Church of the Second Hytoth leader emerged and announced that a shelter had been built.",
+    "zh": "档案记录称，柏林一场抗议活动期间开启了一条通道，其后第二哈伊托教会的一名领袖走出并宣布“已经建成一处庇护所”。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

@@ -1,0 +1,12 @@
+# Deployments upload the working tree: only what the build needs.
+node_modules/
+dist/
+.vercel/
+.env*
+.local/
+perf/
+tests/
+docs/
+*.log
+*.tsbuildinfo
+.vite/

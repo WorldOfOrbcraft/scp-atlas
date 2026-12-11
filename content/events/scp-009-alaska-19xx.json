@@ -1,0 +1,50 @@
+{
+ "id": "scp-009-alaska-19xx",
+ "kind": "discovery",
+ "title": {
+  "en": "Retrieval of SCP-009 in Alaska",
+  "zh": "在阿拉斯加回收 SCP-009"
+ },
+ "summary": {
+  "en": "After reports from a local community of seal hunters found dead in red ice on the coast, the Foundation recovered SCP-009 from a remote shore in Alaska.",
+  "zh": "当地社群报告有海豹猎人被发现包裹于红色冰层中，基金会因此在阿拉斯加一处偏远海岸回收了 SCP-009。"
+ },
+ "date": {
+  "from": 1900,
+  "to": 1999,
+  "stated": "11/05/19██"
+ },
+ "place": {
+  "stated": "Alaska",
+  "label": {
+   "en": "Alaska",
+   "zh": "阿拉斯加州"
+  },
+  "position": [
+   -152,
+   64
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-009"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-009",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-009",
+   "says": {
+    "en": "The addendum says the Foundation became involved after a local community reported seal hunters whose bodies were found encased in red ice, and that the recovered object was of a substance that converted those bodies.",
+    "zh": "附录称，基金会在当地社群报告海豹猎人遗体被包裹于红冰中之后介入，回收的物质正是造成遗体转化的原因。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

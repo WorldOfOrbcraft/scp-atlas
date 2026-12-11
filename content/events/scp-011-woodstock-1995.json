@@ -1,0 +1,50 @@
+{
+ "id": "scp-011-woodstock-1995",
+ "kind": "incident",
+ "title": {
+  "en": "First reported activity of SCP-011 in Woodstock",
+  "zh": "SCP-011 在伍德斯托克首次出现活动"
+ },
+ "summary": {
+  "en": "A Woodstock resident reported that the memorial statue's eyes were moving, the first recorded sign of its activity.",
+  "zh": "伍德斯托克一名居民报告纪念雕像的眼睛在转动，这是首次有记录的活动迹象。"
+ },
+ "date": {
+  "from": 1995,
+  "to": 1995,
+  "stated": "3.12.1995"
+ },
+ "place": {
+  "stated": "Woodstock, Vermont",
+  "label": {
+   "en": "Woodstock, Vermont",
+   "zh": "佛蒙特州伍德斯托克"
+  },
+  "position": [
+   -72.519,
+   43.621
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-011"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-011",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-011",
+   "says": {
+    "en": "The maintenance timeline records that on 12 March 1995 a Woodstock resident reported the statue's eyes moving, the first sign of activity.",
+    "zh": "维护时间线记录，1995 年 3 月 12 日一名伍德斯托克居民报告雕像的眼睛在转动，这是首次活动迹象。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

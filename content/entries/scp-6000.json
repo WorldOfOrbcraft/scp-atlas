@@ -1,0 +1,26 @@
+{
+ "id": "scp-6000",
+ "type": "anomaly",
+ "designation": "SCP-6000",
+ "name": {
+  "en": "SCP-6000",
+  "zh": "SCP-6000"
+ },
+ "summary": {
+  "en": "The SCP-6000 page, as preserved here, is an administrative notice and credits page rather than a description of an anomaly.",
+  "zh": "按现存内容，SCP-6000页面是一份行政通知与署名页，并未描述任何异常。"
+ },
+ "body": {
+  "en": "The page opens as a Level 5/6000 file behind a retinal-identification prompt, followed by a notice from the Foundation's records office. The notice says the SCP-6000 slot was filled by an automatically generated empty placeholder in 2022, and that two later file revisions were found in it with no record of how they arrived.\n\nAccording to the notice, the O5 Council chose to leave those revisions unaltered, and the events they describe are said not to have occurred in baseline reality. It also states that the coordinates given for SCP-6000 point to a spot where nothing noteworthy exists. The coordinates do not appear in the text, and no containment procedures or description of the entity are given.\n\nThe rest of the page lists the author's other works, a set of tale and format titles, and image credits. Two revision links are dated to early 2030, but their contents are not reproduced on this page.",
+  "zh": "页面以5/6000级档案的形式开始，先是视网膜身份验证提示，随后是基金会档案部门的一份通知。通知称，SCP-6000的档案位在2022年被系统自动生成的空白占位内容填充，之后又在其中发现了两个档案修订版本，但无法查明它们的来源。\n\n通知称，O5议会决定保留这两个修订版本原样不作改动，并称其中描述的事件并未在基准现实中发生。通知还指出，被列为SCP-6000位置的坐标处“没有任何值得注意的内容”。坐标本身并未在正文中给出，也没有收容措施或对实体的描述。\n\n页面其余部分列出作者的其他作品、若干故事与格式条目，以及图片署名。两个修订版本的链接标注了2030年初的日期，但其内容并未在本页中转载。"
+ },
+ "notes": [
+  {
+   "en": "The page gives no description of SCP-6000 itself, so no object class or place is recorded. The two linked revisions are not reproduced here.",
+   "zh": "页面未描述SCP-6000本身，因此不记录其项目等级或地点。页面链接的两个修订版本未在此转载。"
+  }
+ ],
+ "sources": [
+  "scp-6000"
+ ]
+}

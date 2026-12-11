@@ -1,0 +1,27 @@
+{
+ "id": "scp-3008",
+ "type": "anomaly",
+ "designation": "SCP-3008",
+ "name": {
+  "en": "SCP-3008 (“A Perfectly Normal, Regular Old IKEA”)",
+  "zh": "SCP-3008（“一座再普通不过的宜家”）"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-3008 is a former furniture store whose interior leads to a vast, shelf-filled space inhabited by trapped civilians and faceless, staff-like entities. The retail park has been converted into a site and its entrance sealed; the file records a small number of escapes.",
+  "zh": "SCP-3008 是一座已停业的大型家居卖场，其内部通向一个无边无际、由货架构成的空间。那里生活着被困的平民，以及没有面孔、形似员工的实体。该园区已被改建为站点并封锁入口，文件记录有 14 人成功逃出。"
+ },
+ "body": {
+  "en": "SCP-3008 is a former IKEA store. Anyone who walks out of sight of the main entrance may be moved, unnoticed, into SCP-3008-1: a space that looks like the store's interior but extends for at least 10 square kilometres, and possibly without end. Civilians trapped there have built walled settlements. The space also holds faceless humanoid entities in staff uniforms, SCP-3008-2, which are violent during the simulated night, repeating that the store is closed, and passive during the day.\n\nThe retail park has been bought, converted into a site, and its roads redirected. Entry is only permitted for testing approved by the Senior Researcher. Anyone who leaves is detained, debriefed and given amnestics. Since containment began, 14 people have left. One entity was seen leaving once; armed responders killed it. The exits inside the space move around, and the walls of the original store lead back to the ordinary building.\n\nThe file reproduces a journal found on a man who was killed while leaving. It describes days lost among endless shelves, a walled town named after a sign overhead, and later nightly attacks, with defenders stabbing through holes in their walls. Drone footage later showed one such settlement, which staff could not locate again. Researchers suggest the trapped people come from different realities. The last note assumes the writer was separated from his group and found the exit while fleeing.",
+  "zh": "SCP-3008 是一家原属宜家的大型卖场。只要人员走出正门的视线之外，就可能在不知不觉中被转移至 SCP-3008-1：一个与卖场内部相同、却延伸至少 10 平方公里、甚至可能无限的空间。被困的平民在其中建立了设有围墙的聚居点。空间中还有身穿员工制服、没有面孔的人形实体 SCP-3008-2。它们在“夜间”会暴力攻击其他生命，并重复“店已打烊，请离开”一类的话；在“白天”则温顺地在空间中游荡。\n\n卖场园区已被基金会购入，改建为站点，周边道路也已改道。除经高级研究员批准的测试外，禁止任何人进入。离开者会被扣留、接受询问，并被施以遗忘剂。自收容以来，共有 14 人成功离开。SCP-3008-2 曾有一次走出卖场，被武装人员击毙。空间内的出口位置并不固定，通往原卖场的墙壁则会回到普通建筑之中。\n\n文件收录了一名在离开时被杀害者遗留的日记，内容描述了他在无尽货架之间迷失的经过，以及一个以头顶指示牌命名的围墙聚居点。日记后段记录了夜间的袭击，居民会从墙上的孔洞中刺杀入侵者。后来的无人机曾拍到这样一处聚居点，但之后无法再次定位。研究人员推测，被困者可能来自不同的现实。日记的最后一条注释认为，作者在逃亡途中与同伴失散，并偶然找到了出口。"
+ },
+ "notes": [
+  {
+   "en": "The date of the one recorded exit by an entity and the site number are redacted, and the retail park's location is not stated. The journal's final outcome is an inference by the file, not a confirmed fact.",
+   "zh": "实体离开卖场事件的日期及站点编号已部分涂黑，零售园区的位置也未予说明。日记的最终结局是文件作出的推断，并非已证实的事实。"
+  }
+ ],
+ "sources": [
+  "scp-3008"
+ ]
+}

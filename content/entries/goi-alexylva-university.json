@@ -1,0 +1,25 @@
+{
+ "id": "goi-alexylva-university",
+ "type": "group",
+ "name": {
+  "en": "Alexylva University",
+  "zh": "亚历克西尔瓦大学"
+ },
+ "summary": {
+  "en": "An academic institution that appears to exist in an alternate world where Latin and Greek culture still dominate the Western Hemisphere. Its objects reach Earth through a postal courier, and its motives are almost entirely unknown.",
+  "zh": "一所似乎存在于平行世界的学术机构，那个世界中拉丁与希腊文化仍主导西半球。它的物品通过邮递渠道抵达地球，而它的动机几乎完全不明。"
+ },
+ "body": {
+  "en": "Almost nothing is established about Alexylva University or its aims. Evidence suggests it exists in an alternate universe where Latin and Greek cultures still hold sway, at least over the Western Hemisphere. All University-related items have turned up in the mid-south of the United States, chiefly Tennessee, which has led researchers to conclude that the University itself is somewhere in that region of its own world.\n\nMany of its objects arrive through a courier agency called Phitransimun Combine, usually with paperwork that describes the items and where they came from. The transfer technology appears to rely on principles similar to an Einstein-Rosen bridge, which contemporary science treats as purely theoretical. The Department of Natural Philosophy is believed to carry out these transfers, possibly without the knowledge of the rest of the University.",
+  "zh": "关于亚历克西尔瓦大学及其目的，我们所知甚少。证据显示，它存在于一个平行宇宙，在那里拉丁与希腊文化至少在西半球仍占主导。所有与该大学相关的物品都在美国中南部被发现，主要集中于田纳西州，因此研究人员推测大学本身位于其所在世界的这一区域。\n\n许多物品通过一家名为“Phitransimun Combine”的快递机构送达，通常附有描述物品及其来源的文件。传送技术似乎依赖类似爱因斯坦-罗森桥的原理，而当代科学仍将其视为纯理论概念。据信，负责这些传送的是大学内的自然哲学系，且其他部门或许毫不知情。"
+ },
+ "notes": [
+  {
+   "en": "The page places the University in an alternate universe. The Tennessee link refers to that other world, so no real Earth location is recorded.",
+   "zh": "原文将大学置于平行宇宙中，田纳西州的关联指的是那个世界，因此未记录任何地球上的真实地点。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

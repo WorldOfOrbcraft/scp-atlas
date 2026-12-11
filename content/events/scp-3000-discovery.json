@@ -1,0 +1,50 @@
+{
+ "id": "scp-3000-discovery",
+ "kind": "discovery",
+ "title": {
+  "en": "Discovery after fishing boats vanish",
+  "zh": "渔船失踪后的发现"
+ },
+ "summary": {
+  "en": "Two fishing boats went missing off the Indian coast; Foundation searches found them and an unknown mass deep below the Bay of Bengal, which proved to be SCP-3000.",
+  "zh": "两艘渔船在印度沿岸附近失踪；基金会的搜索找到了渔船，并在孟加拉湾深处发现一个未知的庞大物体，即后来的SCP-3000。"
+ },
+ "date": {
+  "from": 1971,
+  "to": 1971,
+  "stated": "1971"
+ },
+ "place": {
+  "stated": "Bay of Bengal",
+  "label": {
+   "en": "Bay of Bengal",
+   "zh": "孟加拉湾"
+  },
+  "position": [
+   88,
+   15
+  ],
+  "precision": "sea",
+  "country": null,
+  "sources": [
+   "scp-3000"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-3000",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-3000",
+   "says": {
+    "en": "The page states that SCP-3000 was discovered in 1971, shortly after two fishing boats and their crews went missing near the Indian coast.",
+    "zh": "页面称SCP-3000于1971年被发现，此前两艘渔船及船员在印度沿岸附近失踪。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

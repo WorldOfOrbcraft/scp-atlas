@@ -1,0 +1,40 @@
+{
+ "id": "goi-chicago-spirit",
+ "type": "group",
+ "name": {
+  "en": "The Chicago Spirit",
+  "zh": "芝加哥之灵"
+ },
+ "summary": {
+  "en": "The largest anomalous crime ring in the Western Hemisphere in the early 20th century, founded in Chicago in 1895. The Foundation has treated it as defunct since 1938, though rumours of its survival persist.",
+  "zh": "20世纪初西半球规模最大的异常犯罪集团，1895年创立于芝加哥。基金会自1938年起认定其已瓦解，但关于它仍然存活的传闻一直未断。"
+ },
+ "body": {
+  "en": "The Spirit was the largest anomalous crime ring in the Western Hemisphere in the early 1900s. Based in Chicago, Illinois, its reach extended to most major US cities and reached into Three Portlands, an extradimensional free port. It recruited people with anomalous abilities and made and exploited anomalous artefacts for its crimes. It was founded in 1895 by Richard D. Chappell, a Chicago barkeeper who was himself anomalous.\n\nThe Foundation suspended its campaign against the Spirit in January 1919 to secure its help in containing SCP-2680, and the group grew into a national syndicate that dominated illegal alcohol distribution during Prohibition. The Foundation ended the truce in the 1920s to prevent the collapse of scientific normalcy. Richard Chappell was captured in 1933 after a raid on the base. Without him the group broke apart, and its members and assets passed to other organisations. The Foundation has officially regarded it as defunct since 1938.\n\nRumours of its survival persist. Some artefacts hint at its involvement, but no link has been proven. Recent evidence points to a fresh crime network under the name \"The Chicago Spectre\", operating mostly in underground anomalous circles. Its connection to the original Spirit, if any, is still under investigation.",
+  "zh": "进入20世纪初，芝加哥之灵是西半球规模最大的异常犯罪团伙。它以伊利诺伊州芝加哥为基地，势力延伸至美国大多数主要城市，以及异次元城邦三波特兰。它招募具有异常能力的人，并为犯罪活动制造和利用异常物品。该组织于1895年由酒吧老板理查德·D·查佩尔创立，查佩尔本人也具有异常特性。\n\n1919年1月，基金会为获得该组织在收容SCP-2680方面的协助，暂停了对它的打击。此后，该组织发展为全国性辛迪加，在禁酒时期主导了非法酒类的分销。1920年代，为防止科学常态崩溃，基金会终止了这份停战协议。1933年，基地遭突袭后查佩尔被捕。失去首领后，组织逐渐瓦解，成员与资产被其他组织接收。基金会自1938年起正式认定它已不复存在。\n\n关于它仍然存活的传闻在之后几十年里一直存在。一些遗物暗示其参与，但尚无确凿证据。近期证据显示，一个自称“芝加哥幽灵”（The Chicago Spectre）的新辛迪加出现，主要活跃于异常地下社群。它与原芝加哥之灵是否有关联，仍在调查之中。"
+ },
+ "places": [
+  {
+   "stated": "Chicago, Illinois",
+   "label": {
+    "en": "Chicago",
+    "zh": "芝加哥"
+   },
+   "position": [
+    -87.63,
+    41.878
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "related": [
+  "scp-2680"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

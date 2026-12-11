@@ -1,0 +1,50 @@
+{
+ "id": "scp-4000-portland-1966",
+ "kind": "breach",
+ "title": {
+  "en": "Civilian-triggered breach in Portland, Oregon",
+  "zh": "俄勒冈州波特兰的平民引发突破事件"
+ },
+ "summary": {
+  "en": "A college student was detained in Portland after trying to check into several medical facilities, and was carrying a book that described the entry ritual. The file calls it the first recorded civilian-triggered breach.",
+  "zh": "一名大学生在波特兰多家医疗机构试图登记就诊后被拘留，其随身携带的书籍描述了进入仪式。档案称这是首次有记录的平民引发突破事件。"
+ },
+ "date": {
+  "from": 1966,
+  "to": 1966,
+  "stated": "4 March, 1966"
+ },
+ "place": {
+  "stated": "Portland, Oregon",
+  "label": {
+   "en": "Portland, Oregon",
+   "zh": "俄勒冈州波特兰"
+  },
+  "position": [
+   -122.676,
+   45.523
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-4000"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-4000",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-4000",
+   "says": {
+    "en": "The file states that a student detained in Portland had a book describing the entry procedure, which she said she received from an acquaintance in a library in the forest.",
+    "zh": "档案称，在波特兰被拘留的一名学生持有一本描述进入程序的书，她称该书得自森林中一座图书馆的一位熟人。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

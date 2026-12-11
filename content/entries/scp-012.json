@@ -1,0 +1,39 @@
+{
+ "id": "scp-012",
+ "type": "anomaly",
+ "designation": "SCP-012",
+ "name": {
+  "en": "SCP-012",
+  "zh": "SCP-012"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-012 is an apparently incomplete handwritten score, written in human blood. Those who try to finish it are driven to self-harm and madness, so it is kept in darkness inside an iron-shielded box. It was recovered from a tomb in northern Italy.",
+  "zh": "SCP-012 是一份看似未完成的手写乐谱，墨水实为人血。任何试图补全它的人都会陷入自残与精神错乱，因此它被保存在黑暗中的铁质屏蔽箱内。该乐谱是在意大利北部的一座墓穴中被发现的。"
+ },
+ "body": {
+  "en": "SCP-012 is a piece of handwritten sheet music, apparently one part of a larger set, that was recovered after a storm destroyed a tomb in northern Italy. Its red and black ink was first thought to be a natural dye, but it turned out to be human blood from several people. The first personnel to find it included two members who tried to finish the piece with their own blood, were driven into madness and suffered severe blood loss.\n\nThe containment rules require darkness, with only infrared light allowed. The score is suspended in an iron-shielded box at least 2.5 metres from any surface or opening. Exposure to ordinary light, or viewing it under non-infrared light, requires the viewer to be removed for mental and physical screening. In every test, the subjects injured themselves to add their own blood to the score. Those who completed a section killed themselves, judging the piece impossible to finish.\n\nAttempts to perform the piece produce a discordant noise, with instrumental parts that do not agree with one another. The file is short. It describes the discovery and then summarises the testing, and it contains no logs or addenda.",
+  "zh": "SCP-012 是一份手写乐谱残页，看上去只是一整套乐谱中的一部分。它是在暴风雨摧毁意大利北部一座墓穴后被找到的。乐谱上红黑色的墨水起初被认为是天然染料，后来证实是多人的血液。最先找到它的站点搜救人员中，有两人试图用自己的血补全乐曲，结果陷入疯狂并严重失血。\n\n收容要求是：乐谱须保存在黑暗中，仅允许红外线照明；它被悬挂在铁质屏蔽箱中，距离任何表面或开口至少 2.5 米。若被普通光线照射，或被非红外光线下的人员观看，相关人员须被隔离，接受心理与身体检查。在每次测试中，受试者都会自残，将自己的血加入乐谱。完成某一段的人随后选择自杀，认为此曲不可能完成。\n\n尝试演奏该乐曲只会得到杂乱刺耳的声音，各乐器声部之间毫无关联。文件篇幅较短，先叙述发现经过，再概述测试情况，没有日志或附录。"
+ },
+ "places": [
+  {
+   "stated": "a tomb in northern Italy",
+   "label": {
+    "en": "Northern Italy",
+    "zh": "意大利北部"
+   },
+   "position": [
+    10.9,
+    45.4
+   ],
+   "precision": "region",
+   "country": "Italy",
+   "sources": [
+    "scp-012"
+   ]
+  }
+ ],
+ "sources": [
+  "scp-012"
+ ]
+}

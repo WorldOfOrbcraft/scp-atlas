@@ -1,0 +1,28 @@
+{
+ "id": "goi-daevites",
+ "type": "group",
+ "name": {
+  "en": "The Daevites",
+  "zh": "达瓦人"
+ },
+ "summary": {
+  "en": "An ancient, slave-holding empire rooted in the south-central part of present-day Siberia. Its recorded history keeps shifting because of a retrocausal book, SCP-140, so accounts of it need scepticism.",
+  "zh": "一个古老的蓄奴帝国，起源于今西伯利亚中南部。由于一本具有逆因果效应的书籍SCP-140，其历史记载不断变化，因此相关描述需要保持审慎。"
+ },
+ "body": {
+  "en": "The Daevite Empire was an ancient civilisation rooted in the south-central part of present-day Siberia. It was a stratified society built on systemic slavery, conquest by various anomalous means, ancestor worship, ritual human sacrifice and thaumaturgy. Its aristocracy, the Daeva, was matriarchal and possibly anomalously enhanced. Its religion centred on the veneration of life, which was believed to travel through the blood.\n\nThe Empire's history is hard to pin down because of SCP-140, a book titled \"A Chronicle of the Daevas\". Any contact with a liquid that could be used for writing, human blood included, causes its account of the Empire to grow. Its collapse is often pushed closer to the present, and reality is retroactively altered to match. The Foundation projects that a restructuring with high casualties (a CK-class scenario) would follow if the Empire returned through retrocausal means.\n\nAccounts describe early Neolithic city-states later united under the Daeva, along with conflicts with the old Chinese, Mongol and Ortothan polities and revolts led by forerunners of the modern Sarkic cults. Because the history keeps changing, these details should be treated with scholarly scepticism.",
+  "zh": "达瓦帝国是一个古老的文明，起源于今西伯利亚中南部。它是一个阶层分明的社会，建立在系统性奴隶制、以各种异常手段进行征服、祖先崇拜、仪式性人祭与施法术之上。其贵族阶层“达瓦”实行母系制，可能经过异常强化。其宗教以对生命的崇拜为中心，相信生命通过血液流动。\n\n由于SCP-140的存在，该帝国的历史难以确定。该书名为《达瓦编年史》，每当它接触到适合书写的液体（包括人血）时，其中对帝国的记述便会增长。帝国的覆灭往往被推向更接近现代的时间，现实也会被追溯性地改写以符合记载。基金会推测，如果帝国借助逆因果手段重现，将会引发一次伤亡惨重的重组事件（CK级情景）。\n\n记载中提到，早期的新石器时代城邦后来在达瓦的统治下统一，并与中国古代、蒙古及奥托坦诸国交战，还曾发生由现代萨尔基克邪教的前身所领导的起义。由于历史不断变化，这些细节应以学术上的审慎态度看待。"
+ },
+ "related": [
+  "scp-140"
+ ],
+ "notes": [
+  {
+   "en": "The source states that its content cannot be authenticated with certainty, and the history shifts with SCP-140. Details are unverified; the origin in south-central Siberia is recorded in the text but is not treated as a current base.",
+   "zh": "原文称其内容无法完全核实，且历史会随SCP-140而改变，具体细节未经证实。原文提及的起源地位于西伯利亚中南部，但并未将其视为现时的据点，因此未记录为地点。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

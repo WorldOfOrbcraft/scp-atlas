@@ -1,0 +1,26 @@
+{
+ "id": "goi-herman-fuller-s-circus-of-the-disquieting",
+ "type": "group",
+ "name": {
+  "en": "Herman Fuller's Circus of the Disquieting",
+  "zh": "赫尔曼·富勒的不安马戏团"
+ },
+ "summary": {
+  "en": "A circus that may be of anomalous origin, supported mainly by claims from sapient SCPs and a few damaged ordinary objects. Its related objects are usually performers with anomalous features or fairground pieces.",
+  "zh": "一个来源可能带有异常性质的马戏团。其存在主要依据有智慧的SCP的指认，以及少量受损的普通物品。相关物品多为借助异常特征表演的人形个体，或游乐场用品。"
+ },
+ "body": {
+  "en": "Herman Fuller's Circus of the Disquieting (GoI-233) is described as a circus of anomalous origin and purpose. The Foundation has no direct evidence that the group exists; what it has comes from accusations made by several sapient SCPs and a handful of damaged objects that are not anomalous.\n\nMost related objects are humanoid and use a physical deformity as part of their performance, as with SCP-1884 and SCP-2902. Others look like ordinary fairground decorations, such as SCP-1921, or serve as attractions within the show, such as SCP-3717 and SCP-1695. Objects linked to the circus usually turn up at fairgrounds that, reportedly, hosted its performances.\n\nThe entry is thin on detail. The brief does not describe the group's aims, leadership or methods, and it remains unclear whether the circus exists as an organisation at all.",
+  "zh": "赫尔曼·富勒的不安马戏团（GoI-233）被认为是一个来源与目的都带有异常性质的马戏团。目前基金会没有直接证据证明该团体存在，相关信息主要来自若干有智慧的SCP的指控，以及少数并非异常的受损物品。\n\n与之相关的物品多为人形，会把自身的异常畸形当作表演的一部分，例如SCP-1884和SCP-2902。另一些物品则像普通的游乐场装饰，如SCP-1921，或在演出中充当展项，如SCP-3717与SCP-1695。相关物品通常出现在据称曾经演出过的游乐场。\n\n由于可用材料有限，该团体的目标、领导层与运作方式都无从得知，它是否真的以组织形式存在也仍不确定。"
+ },
+ "related": [
+  "scp-1884",
+  "scp-2902",
+  "scp-1921",
+  "scp-3717",
+  "scp-1695"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

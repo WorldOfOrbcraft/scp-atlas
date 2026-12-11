@@ -1,0 +1,37 @@
+{
+ "id": "goi-mages-academy",
+ "type": "group",
+ "name": {
+  "en": "Mages Academy",
+  "zh": "魔法师学院"
+ },
+ "summary": {
+  "en": "A group headquartered in Germany, with branches across Europe, that teaches the safe handling of anomalous talents as “magic”. It prefers non-violent, scientific ways of living alongside anomalies and has recently sought to work with the Foundation.",
+  "zh": "总部位于德国、在欧洲多地设有分部的团体。它以“魔法”之名教授异常能力的安全运用，主张以非暴力、科学的方式与异常共存，近来也开始尝试与基金会合作。"
+ },
+ "body": {
+  "en": "The Mages Academy (Die Magierakademie) has locations in several European countries and is headquartered in Germany. Its mission is to study anomalous talents and teach people to handle them safely, which it presents as magic. The Academy regards anomalies as ordinary features of reality and seeks peaceful coexistence through non-violent, scientific approaches. The Foundation, by contrast, treats anomalies as dangers to be contained by any means.\n\nThe Academy keeps covert agents in most of the Foundation's major sites in German-speaking areas and in some other parts of Europe. They watch the Foundation's work, quietly influence decisions, and coordinate hidden support or countermeasures. After its exposure by the Acolytes of the Fourth Reich, it kept a low profile, but it has recently moved to seek cooperation with the Foundation.\n\nThe brief does not describe the Academy's membership, leadership or size.",
+  "zh": "魔法师学院（Die Magierakademie）在多个欧洲国家设有据点，总部位于德国。其使命是研究异常能力，并教导人们安全地驾驭这些能力，它把这一切称为“魔法”。学院将异常视为现实的寻常组成部分，主张以非暴力和科学的方法求得和平共处。与之相对，基金会则把异常视为必须以各种手段加以控制的危险。\n\n学院在德语地区基金会的大多数重要据点，以及欧洲其他一些地区，都派有潜伏特工。他们监视基金会的工作，暗中施加影响，并协调秘密支援或反制措施。自从被“第四帝国的侍从”（Acolytes of the Fourth Reich）曝光后，学院一直保持低调，但近来已主动寻求与基金会合作。\n\n资料中没有说明学院的成员构成、领导层与规模。"
+ },
+ "places": [
+  {
+   "stated": "Germany (headquarters)",
+   "label": {
+    "en": "Germany",
+    "zh": "德国"
+   },
+   "position": [
+    10.45,
+    51.16
+   ],
+   "precision": "country",
+   "country": "Germany",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

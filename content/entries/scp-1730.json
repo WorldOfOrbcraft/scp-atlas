@@ -1,0 +1,45 @@
+{
+ "id": "scp-1730",
+ "type": "anomaly",
+ "designation": "SCP-1730",
+ "name": {
+  "en": "SCP-1730 (\"What Happened to Site-13?\")",
+  "zh": "SCP-1730（“Site-13发生了什么？”）"
+ },
+ "objectClass": "Neutralized",
+ "summary": {
+  "en": "SCP-1730 is a derelict complex in Big Bend Ranch State Park, Texas, which bears markings claiming to be the former Foundation Site-13. Several exploration operations suffered heavy losses before it was reclassified as Neutralized in 2017.",
+  "zh": "SCP-1730是位于德克萨斯州大弯牧场州立公园内的一处废弃建筑群，其上的标记声称它曾是基金会的Site-13。在数次探索行动造成重大伤亡后，该处于2017年被重新归类为已中和（Neutralized）。"
+ },
+ "body": {
+  "en": "SCP-1730 is a large complex of structures in Big Bend Ranch State Park in Texas, about 15 kilometres from the US-Mexico border. It was discovered on a date that is redacted and may have been found earlier without being reported. The complex carries markings and documents that say it was once Foundation Site-13, which the page notes conflicts with the records of that project, which was apparently scrapped before it was built.\n\nThe complex was quarantined and contained with a perimeter and a quarantine zone, and decontamination is required for anyone who leaves. Several exploration attempts followed, with high casualties and team members who lost contact. Each operation was halted in turn, and at one point the drones sent in lost contact. A specialist team was later sent in, and its recovery missions included retrieving surviving staff from the site.\n\nThe entry presents the operations as a series of logs, recovered data and interviews. These include recovered logs and automated messages, a power-station terminal, drone data, and interviews with the teams that went in. One interview is with a researcher from the site's temporal studies division who says that his team was left behind in the site after a catastrophic event whose details are unknown.\n\nAfter the 2017 recovery mission and the events described in one addendum, the complex was reclassified as Neutralized. Further research is ongoing, and the debriefing reports will be released when declassified.",
+  "zh": "SCP-1730是位于德克萨斯州大弯牧场州立公园内的一处大型建筑群，距美墨边境约15千米。其发现日期已被遮蔽，有可能更早已被发现但未曾上报。该建筑群上有标记和文件，声称它曾是基金会的Site-13。页面指出，这一说法与该项目的既有记录相冲突，记录显示该项目在建成前便已被取消。\n\n建筑群被划为隔离区，设有外围警戒线与隔离区，离开者须接受去污程序。随后的数次探索行动造成了重大伤亡，并有队员失去联络。每次行动都被先后叫停，其中一次派入的无人机也失去了联络。之后派出了专门的特遣队，其回收任务包括把现场幸存的员工带出。\n\n条目以行动记录、回收数据和访谈的形式呈现，包括回收的日志与自动讯息、发电站终端的数据、无人机资料，以及进入现场的队伍的访谈。其中一份访谈来自Site-13时间研究部的一名研究员，他称自己的团队在一次灾难性事件后被困在现场，但事件细节不明。\n\n在2017年的回收任务及某一附录所述事件之后，该建筑群被重新归类为已中和。相关研究仍在进行，调查报告将在解密后公开。"
+ },
+ "places": [
+  {
+   "stated": "Big Bend Ranch State Park, TX, USA",
+   "label": {
+    "en": "Big Bend Ranch State Park, Texas",
+    "zh": "德克萨斯州大弯牧场州立公园"
+   },
+   "position": [
+    -104,
+    29.6
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-1730"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page says the complex claims to have been Site-13 'originally located near Nome, Alaska', but also says the records show Site-13 was scrapped before construction. The claimed Alaska location is not placed, because the page itself treats it as conflicting. Provisional Site-23 is a temporary quarantine facility and is not placed.",
+   "zh": "页面称该建筑群声称自己曾是“原位于阿拉斯加州努姆附近”的Site-13，但也指出记录显示该项目在建成前已被取消。由于页面本身认为此说法有冲突，故阿拉斯加的位置未予标注。临时Site-23为临时隔离设施，未予标注。"
+  }
+ ],
+ "sources": [
+  "scp-1730"
+ ]
+}

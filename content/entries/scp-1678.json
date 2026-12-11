@@ -1,0 +1,45 @@
+{
+ "id": "scp-1678",
+ "type": "anomaly",
+ "designation": "SCP-1678",
+ "name": {
+  "en": "SCP-1678",
+  "zh": "SCP-1678"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-1678 is a full-scale Victorian mirror of London, built about a kilometre beneath the real city. Hostile reassembled corpses and a food vending system with psychological effects make it only partly under Foundation control.",
+  "zh": "SCP-1678是一座按维多利亚风格建造的全尺寸伦敦镜像城市，位于真实伦敦地下约一千米处。其中有敌对的拼接尸体，还有一种会产生心理效应的食品自动售卖系统，基金会只能部分控制该区域。"
+ },
+ "body": {
+  "en": "SCP-1678 is a reconstruction of London in a Victorian style, laid out to match the surface city and placed about one kilometre underneath it. Only the Hyde Park district has been explored in depth. Buildings line up with their surface counterparts, but their architecture and materials differ, and the construction flaws grow more frequent with distance from the Houses of Parliament, which the file treats as the centre of its construction. The city's gas and oxygen supply is unexplained.\n\nThe main threat is a group of reassembled human corpses, called Bobbies in the audio recordings and designated SCP-1678-A. They attack Foundation personnel on sight with improvised weapons and resist all but the heaviest weapons. Other entities include bird-like surveillance constructs (SCP-1678-B), which track task force movements, and a ragged, elderly figure who begs in the streets (SCP-1678-C), whom staff are told to avoid.\n\nSCP-1678-D is a synthetic food gel sold from steel vending machines. It is advertised as complete nutrition, but the file says it changes behaviour by reducing fear and aggression, causes withdrawal symptoms when it is stopped, and becomes dangerous if eaten alone for more than six weeks. Foundation personnel are forbidden to eat it, and some machines produce a corrupted version that has caused death.\n\nThe page is organised as a set of audio transcripts, which include an entrance recording describing an apocalyptic event, along with overview entries for each entity. It is unclear who built the city or what disaster it is meant to prepare for.",
+  "zh": "SCP-1678是一座按维多利亚风格重建的伦敦，其布局与地表城市相互对应，位于地表以下约一千米处。目前只有海德公园地区经过了深入探索。建筑与地表对应的建筑位置相同，但在建筑风格与材料上有所不同，并且离议会大厦越远，建造缺陷就越频繁。档案将议会大厦视为该城市建造的中心。城市的燃气与氧气供应来源不明。\n\n主要威胁是一批被重新拼接的人类尸体，录音中称其为“Bobbies”，编号为SCP-1678-A。它们会对基金会人员发起攻击，使用临时拼凑的武器，且只有重型武器能将其摧毁。其他实体还包括负责监视特遣队行动的类鸟形监控结构（SCP-1678-B），以及一名在街头乞讨的衣衫褴褛的老年人形象（SCP-1678-C），工作人员被要求避免接触它。\n\nSCP-1678-D是一种从钢制自动售卖机中售出的合成食品凝胶，宣传为营养全面。但档案称，它会通过降低恐惧与攻击性来改变人的行为，突然停用时会引发戒断反应，若单独长期食用超过六周则会变得危险。基金会人员禁止食用，部分售卖机会出售被污染的版本，并已造成死亡。\n\n页面以一系列录音文本的形式组织，包括描述某种末日事件的入口录音，以及针对各实体的概述条目。这座城市由谁建造、为了应对什么灾难，目前均不清楚。"
+ },
+ "places": [
+  {
+   "stated": "original city of London",
+   "label": {
+    "en": "London",
+    "zh": "伦敦"
+   },
+   "position": [
+    -0.128,
+    51.507
+   ],
+   "precision": "city",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-1678"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The Hyde Park district, the Houses of Parliament and other landmarks named in the page are reconstructions inside SCP-1678, not the real sites above, so only London as a whole is placed.",
+   "zh": "页面中提到的海德公园地区、议会大厦及其他地标都是SCP-1678内部的重建物，并非地表上的真实地点，因此只标定伦敦整体的位置。"
+  }
+ ],
+ "sources": [
+  "scp-1678"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "scp-1867",
+ "type": "anomaly",
+ "designation": "SCP-1867",
+ "name": {
+  "en": "SCP-1867",
+  "zh": "SCP-1867"
+ },
+ "objectClass": "Anomalous Organism (sapient)",
+ "summary": {
+  "en": "SCP-1867 is a sapient sea slug that claims to be a Victorian explorer, Lord Theodore Thomas Blackwood. It communicates telepathically and tells stories of exploits that the file cannot verify, although its knowledge is detailed.",
+  "zh": "SCP-1867是一只有智慧的海蛞蝓，自称是维多利亚时代的探险家西奥多·托马斯·布莱克伍德勋爵。它能够进行心灵感应式交流，讲述大量无法核实的探险经历，但其知识细节十分丰富。"
+ },
+ "body": {
+  "en": "SCP-1867 is a sea slug, a Nembrotha kubaryana about 11.7 cm long, with no physical difference from others of its kind. It is sapient and communicates telepathically within the range of a human voice. It speaks in the manner of a late nineteenth-century English naturalist, and it is usually friendly and works well with researchers.\n\nIt claims to have served in the Second Opium War and to have made expeditions to remote places, and it shows broad knowledge of geography, zoology, mythology and linguistics, though its recollections stop at about 1910. When asked for proof, it gave investigators an address in England. The cottage there had a vault holding thousands of artifacts and specimens, a library and a working laboratory. The woman who looked after the house passed away from cardiac failure five days into the inquiry.\n\nThe Foundation spent three weeks cataloguing and moving the collection, which included journals, fossils and species unknown to science. Some items are hazardous: one device killed four agents before it was destroyed, and the entity dismissed the loss, saying it had warned the team.\n\nThe file ends with an interview in which the entity insists its stories are true and dismisses the researcher's doubts, including the point that it is a sea slug. The file sets a rule that its claims must be confirmed by two independent sources before anything is spent on them.",
+  "zh": "SCP-1867是一只裂唇海蛞蝓（Nembrotha kubaryana）的个体，体长约11.7厘米，外观与同种其他个体没有区别。它具有智慧，能在人声范围内进行心灵感应式交流，说话风格像十九世纪末的英国博物学家，对研究人员通常友好而配合。\n\n它声称自己曾参加第二次鸦片战争，并前往过多个偏远地区探险。它对地理、动物学、神话与语言学都有广博的了解，但其回忆大约止于1910年。被要求提供证明时，它给出了英格兰的一个地址。那里的一间小屋下方有一座地窖，存放着数千件文物与标本、一座图书馆以及一间可以运作的实验室。替它看管屋子的女子在调查开始五天后因心力衰竭去世。\n\n基金会花了三周时间为这批收藏编目并转移，其中包括日志、化石以及科学界未知的物种。部分物品具有危险性：一件装置在被销毁前导致四名特工死亡，而该实体对此并不在意，称自己曾经提醒过团队。\n\n档案以一段访谈结束，实体在访谈中坚称其故事属实，并驳回研究人员的质疑，包括其本身是海蛞蝓这一事实。档案规定，在投入资源之前，其陈述必须至少获得两个独立来源的佐证。"
+ },
+ "places": [
+  {
+   "stated": "England (address masked)",
+   "label": {
+    "en": "England",
+    "zh": "英格兰"
+   },
+   "position": [
+    -1.5,
+    52.7
+   ],
+   "precision": "region",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-1867"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The address of the cottage is masked, so only the country is placed. The entity's own accounts of China, the Congo, the Himalayas and a find in Woking are narrated claims and are not placed.",
+   "zh": "小屋的地址已被遮盖，因此只标定英格兰。该实体对中国、刚果、喜马拉雅以及在沃金（Woking）发现物品的叙述属于其自述，不予定位。"
+  }
+ ],
+ "sources": [
+  "scp-1867"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "scp-144",
+ "type": "anomaly",
+ "designation": "SCP-144",
+ "name": {
+  "en": "SCP-144",
+  "zh": "SCP-144"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-144 is a hemp rope, about 39 km long, that rises from a monastery in Tibet to an object high above the Earth. Monks climb it as a ritual, and its length is slowly decreasing as it moves upward.",
+  "zh": "SCP-144 是一根麻绳，长约 39 公里，从西藏的一座寺院升向地球上空的一处天体。僧人以攀绳作为仪式，随着绳子缓慢上移，其剩余长度也在逐渐减少。"
+ },
+ "body": {
+  "en": "SCP-144 is a thin hemp rope, roughly 1.2 cm thick, fixed at one end to a jade ring in the floor of a monastery on a small mountain in Tibet. The other end rises tens of kilometres into the sky to an object the researchers call the Summit, which orbits in a fixed position above the Earth. The rope is hidden by a heavy mist for most of the year, and air traffic within a wide radius has been restricted under an agreement with the Chinese government.\n\nSeveral times a year, a monk climbs part of the rope as a spiritual practice. Records state that only one death has occurred during an ascent, and that several climbers have vanished over the centuries. The rope is carbon-dated to more than a thousand years old. Research shows that it is moving upward at about 180 cm a year and accelerating slightly, and the monks periodically reposition the knot in the jade ring. Foundation anthropologists believe the practice began in an older religion, and that the rope was once several kilometres longer.\n\nThe Foundation's study of the rope is limited because the upper end cannot be imaged well. Satellites cannot see the far side of the Summit, and ground telescopes show it as a rock some hundreds of metres across. A test used personnel from the Class D population, who were offered release if they reached the Summit. Of six who accepted, four came back complaining of breathing difficulty, one fell to his death, and one has not returned.\n\nThe file is a containment record, then a description of the rope and its history, then an addendum on the test. The containment section sets out observation by a single Foundation observer and the isolation of the monastery.",
+  "zh": "SCP-144 是一根细长的麻绳，直径约 1.2 厘米，一端固定在西藏一座小山上寺院地面中嵌着的玉环上。另一端向天空延伸数十公里，连接到研究人员称为“顶峰”的天体，该天体位于地球上空的固定位置。绝大部分时间里，绳子被浓雾遮蔽。在一定范围内的空中交通，依据与中国政府的协议受到限制。\n\n每年数次，一名僧人会沿绳攀爬一段距离，作为修行的仪式。记录称，攀爬中仅发生过一起死亡事故，而数百年来也有若干攀爬者下落不明。经碳十四测定，绳子已有千余年历史。研究显示，绳子每年约上移 180 厘米，且速度略有加快；僧人会定期重新调整玉环上的绳结。基金会的人类学家认为，这一习俗源于更古老的宗教，且绳子在过去比现在长出数公里。\n\n由于绳子上端难以观测，基金会的研究受到限制。卫星无法拍摄顶峰的背面，地面望远镜所见则是一块直径数百米的岩体。另有一次测试中，基金会安排了 D 级人员，承诺若其能抵达顶峰便予以释放。六名接受者中，四人返回后诉说呼吸困难，一人坠落身亡，另一人至今未归。\n\n本档案依次为收容记录、绳索及其历史的说明，以及关于该测试的附录。收容部分规定，由一名基金会观察员负责监测，并对寺院实施隔离。"
+ },
+ "places": [
+  {
+   "stated": "a small Tibetan mountain",
+   "label": {
+    "en": "Tibet",
+    "zh": "西藏"
+   },
+   "position": [
+    88.8,
+    31.5
+   ],
+   "precision": "region",
+   "country": "China",
+   "sources": [
+    "scp-144"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The monastery's exact location is not given and the mountain's name is expunged, so the point is placed at the centre of the Tibet region. The page's description of the rope's length and its movement is given as observed values. The names of the climbers are expunged, and the descriptions of the Summit rest on ground telescopes and blurred satellite images.",
+   "zh": "寺院的确切位置未予给出，山名亦已删除，因此该点仅标注于西藏地区中部。绳索长度与移动速度以页面所载观测值为准。攀爬者姓名均已删除，对顶峰的描述依据地面望远镜与模糊的卫星图像。"
+  }
+ ],
+ "sources": [
+  "scp-144"
+ ]
+}

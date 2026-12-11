@@ -1,0 +1,68 @@
+{
+ "id": "scp-186",
+ "type": "anomaly",
+ "designation": "SCP-186",
+ "name": {
+  "en": "SCP-186 (“To End All Wars”)",
+  "zh": "SCP-186（“终结一切战争”）"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-186 is a group of linked anomalies tied to a French anatomist, Jean Durand, and to a 1917 battle near Königsberg. Its central object, a wooden coffin that alters human perception, was found in Hungary in 1988.",
+  "zh": "SCP-186是一组相互关联的异常，与法国解剖学家让·杜朗（Jean Durand）以及1917年柯尼斯堡附近的一场战役有关。其核心物件是一具能改变人类感知的木棺，于1988年在匈牙利被发现。"
+ },
+ "body": {
+  "en": "SCP-186 is a group designation for several linked anomalies. The central item, SCP-186-A, is an oak coffin about 3.9 metres tall, filled with gears, bellows, pistons and vials of unknown liquids. A brass plate on its front gives a French instruction tied to midnight. When it is active, everyone nearby falls into acute catatonic shock, and in a small share of cases the shock is fatal. The affected area grows the longer the device runs.\n\nSCP-186-B is a forest site about 90 km northeast of Königsberg, where German and Russian forces fought in July and August 1917 using anomalous weapons (SCP-186-C). Almost everyone involved was killed or incapacitated. The file traces those weapons to Durand and to a Hungarian military attaché, Mátyás Nemeş, who corresponded about whether a terrible weapon would end wars through fear or through understanding. A research log later records decades of strange events at the site, including ghostly figures, a sinkhole, and buried caskets.\n\nDurand's journals move from a wish to build a decisive weapon to a belief that forcing people to witness the deaths of soldiers might end war. The final letter in the file says he completed the apparatus but could not bring himself to activate it, and that he left it to a colleague to destroy or use.\n\nSCP-186-A was found in an abandoned warehouse in Tiszavár, Hungary, in 1988, after an anonymous call reported its activation. An internal memo describes an injured agent and an early containment staging, and the current procedures place the coffin in a vault at DEEPWELL 5, with 843 instances of SCP-186-C stored at Site-171. The document is arranged as addenda: letters, research logs, journal entries, memos, and a summary of collected texts.",
+  "zh": "SCP-186是若干相关异常的统称。其核心物件SCP-186-A是一具约3.9米高的橡木棺材，内部装有齿轮、风箱、活塞以及装有未知液体的玻璃瓶。棺材正面的黄铜牌上有一句与午夜相关的法文指示。它启动后，附近所有人都会陷入急性紧张性昏迷，少数情况下这种休克会致人死亡。运转时间越长，受影响的范围越大。\n\nSCP-186-B是柯尼斯堡东北约90公里处的一片森林，1917年7月至8月，德军与俄军在此交战，双方都使用了异常武器（SCP-186-C）。几乎所有参战人员都死亡或失去了行动能力。档案将这些武器追溯至杜朗，以及一名匈牙利军事武官马吉亚什·内梅什（Mátyás Nemeş）。二人曾通信讨论：一种可怕的武器究竟是通过恐惧还是通过理解来终结战争。此后的研究日志还记录了该地数十年间的怪异事件，包括幽灵般的人影、一处塌陷坑，以及埋藏的棺木。\n\n杜朗的日记从最初想造出决定性武器，转向认为迫使人们亲眼目睹士兵死亡或许能终结战争。档案中最后一封信称，他已经完成了这套装置，却无法下定决心启动，于是将它交由一位同事处置，或摧毁，或使用。\n\nSCP-186-A于1988年在匈牙利蒂萨瓦尔（Tiszavár）的一座废弃仓库中被发现，起因是一通匿名电话报告其已被启动。一份内部备忘录记载了一名受伤的特工以及早期的收容准备工作；目前的收容规程则将棺材存放于DEEPWELL 5的保险库中，另有843个SCP-186-C实例存放在Site-171站点。本文件以附录形式组织，内容包括书信、研究日志、日记、备忘录与收集文本的摘要。"
+ },
+ "places": [
+  {
+   "stated": "about 90 km northeast of Königsberg (modern Kaliningrad)",
+   "label": {
+    "en": "Königsberg Forest",
+    "zh": "柯尼斯堡森林"
+   },
+   "position": [
+    21.45,
+    55.25
+   ],
+   "precision": "region",
+   "country": "Lithuania",
+   "sources": [
+    "scp-186"
+   ]
+  },
+  {
+   "stated": "Tiszavár, Hungary",
+   "label": {
+    "en": "Tiszavár",
+    "zh": "蒂萨瓦尔"
+   },
+   "position": [
+    21.3,
+    47.9
+   ],
+   "precision": "region",
+   "country": "Hungary",
+   "sources": [
+    "scp-186"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-171"
+ ],
+ "notes": [
+  {
+   "en": "The battle site's point is derived from the stated distance from Königsberg and is approximate, near the Russia–Lithuania border. The Tiszavár point is an approximate town position. The page's DEEPWELL 5 vault is not given in the facility id form and is not listed under heldAt.",
+   "zh": "战场位置是根据页面给出的与柯尼斯堡的距离推算的，属于近似值，靠近俄罗斯与立陶宛边境。蒂萨瓦尔的坐标同样只是近似的城镇位置。页面所述的DEEPWELL 5保险库不属于“站点”编号格式，因此未列入heldAt。"
+  },
+  {
+   "en": "The editors could not identify a present-day place called Tiszavár; the point marks the upper Tisza area of Hungary at regional precision.",
+   "zh": "编者未能在今日地图上找到名为 Tiszavár 的地点；该点以地区精度标在匈牙利蒂萨河上游一带。"
+  }
+ ],
+ "sources": [
+  "scp-186"
+ ]
+}

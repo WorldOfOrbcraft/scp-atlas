@@ -1,0 +1,27 @@
+{
+ "id": "scp-914",
+ "type": "anomaly",
+ "designation": "SCP-914",
+ "name": {
+  "en": "SCP-914",
+  "zh": "SCP-914"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-914 is a large clockwork machine that alters objects placed in one booth and returns them from another, according to a dial with five settings. It is classed as Safe, and biological testing on it has been halted after fatal results.",
+  "zh": "SCP-914 是一台大型发条装置，放入一侧舱室的物体会按照五档旋钮设定被加工后，从另一侧取出。它的项目等级为 Safe，在出现致命结果后，生物测试已被停止。"
+ },
+ "body": {
+  "en": "SCP-914 is a room-sized mechanism of gears, belts, springs and pulleys, built mostly from tin and copper, with no electronics and no power source other than a winding mainspring. Two booths, marked Intake and Output, connect to the main body by copper tubing. Between them, a dial offers five settings, from Rough to Very Fine. An object placed in the intake is refined over several minutes and can then be taken from the output. How the machine does this is unknown, and no energy appears to be lost in the process.\n\nAccess is limited to researchers whose requests have been approved by site command. The machine is kept in a research cell with guards on duty at all times, and every test must follow a list given to those guards; any deviation ends the session. A standing warning forbids biological testing, and the Rough setting is not to be used on explosive material.\n\nEarly tests on inanimate material produced a wide range of results. Steel fed through the settings came out as chunks, screws and carpet tacks, and at the finest setting as a trace of an unknown metal that resists extreme heat and is an almost perfect conductor. Personal items changed as well: a watch came back in pieces, and a phone returned as a different model. Some outcomes are redacted, including one involving a firearm that is described only in part.\n\nBiological testing began with small animals and then moved to human subjects. A test on one man produced someone with different physical traits and an agitated state, and that subject was killed. A later test went worse: the subject escaped, causing failures of containment and numerous deaths before it was stopped and died. Biological testing was then discontinued.\n\nThe page is structured as a description, a test log, a second log document numbered 109-B:117, and a note from a researcher. The note allows non-biological testing by anyone supervised by a Level 3 researcher, with all results recorded in a separate experiment log. Names are redacted throughout.",
+  "zh": "SCP-914 是一台房间大小的机械装置，由齿轮、皮带、弹簧和滑轮组成，主要材质为锡和铜，没有电子元件，除缠绕式主发条外没有其他动力来源。两个分别标注为“入口”和“出口”的舱室通过铜管与主体相连。两者之间有一个旋钮，提供从“粗加工”到“极细”的五档设定。放入入口的物体会在数分钟内被加工，之后可以从出口取出。装置如何做到这一点尚不清楚，过程中似乎也没有能量损失。\n\n只有经站点指挥部批准申请的研究人员才可以使用它。装置被安置在研究舱中，任何时候都有警卫值守；所有测试必须遵循交给警卫的测试清单，一旦偏离清单，测试即告终止。现行警告禁止进行生物测试，并且不得对爆炸物使用“粗加工”档位。\n\n早期对无生命物体的测试得到了多种结果。钢材经不同档位处理后，分别变成碎块、螺丝和地毯钉，而在最精细的档位下，则得到一小份未知金属，它耐受极高温度，导电性近乎完美。个人物品也会发生变化：一块手表被拆成了零件，一部手机则变成了另一款型号。部分结果已被涂黑，其中包括一次涉及枪械的测试，记录只保留了部分描述。\n\n生物测试先从小型动物开始，之后转向人类受试者。一名男性受试者接受测试后，外貌特征和状态都发生了改变，且出现明显的躁动，最后被终结。之后的一次测试情况更糟：受试者逃离，导致多处收容失效并造成大量死亡，最终被制服并死亡。此后，生物测试被停止。\n\n本页面由条目描述、测试记录、编号为 109-B:117 的第二份记录文档，以及一位研究人员的备注组成。备注允许在 Level 3 研究人员监督下进行非生物测试，所有结果须记入另一份实验记录。全文的人名均已遮盖。"
+ },
+ "notes": [
+  {
+   "en": "Some test outcomes and the ending of the second human subject are expunged, and staff names are redacted. The test log is dated 5/14 with no year, so no dated event is recorded. The page does not state a site or a real location.",
+   "zh": "部分测试结果和第二名人类受试者的结局已被删除，工作人员姓名已遮盖。测试记录仅注明 5/14，未给出年份，因此未记录为有日期的事件。页面未说明站点或任何真实地点。"
+  }
+ ],
+ "sources": [
+  "scp-914"
+ ]
+}

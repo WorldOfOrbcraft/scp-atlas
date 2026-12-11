@@ -1,0 +1,50 @@
+{
+ "id": "scp-139-topeka-1978",
+ "kind": "incident",
+ "title": {
+  "en": "Saxe's trail reaches Topeka",
+  "zh": "萨克斯的踪迹抵达托皮卡"
+ },
+ "summary": {
+  "en": "Lucian Saxe is traced by bus and train tickets to Topeka, Kansas, on 6 March 1978, after leaving the Albany area.",
+  "zh": "卢西安·萨克斯在离开奥尔巴尼地区后，根据公交和火车票据的记录，于1978年3月6日抵达堪萨斯州托皮卡。"
+ },
+ "date": {
+  "from": 1978,
+  "to": 1978,
+  "stated": "March 6, 1978"
+ },
+ "place": {
+  "stated": "Topeka, Kansas",
+  "label": {
+   "en": "Topeka, Kansas",
+   "zh": "堪萨斯州托皮卡"
+  },
+  "position": [
+   -95.678,
+   39.056
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-139"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-139",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-139",
+   "says": {
+    "en": "The page's paper trail places Saxe in Topeka around noon on 6 March 1978; after that the trail ends.",
+    "zh": "页面的票据线索显示萨克斯于1978年3月6日中午前后抵达托皮卡，此后线索中断。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

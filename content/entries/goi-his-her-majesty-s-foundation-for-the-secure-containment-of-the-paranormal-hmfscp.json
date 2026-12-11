@@ -1,0 +1,37 @@
+{
+ "id": "goi-his-her-majesty-s-foundation-for-the-secure-containment-of-the-paranormal-hmfscp",
+ "type": "group",
+ "name": {
+  "en": "His/Her Majesty's Foundation for the Secure Containment of the Paranormal",
+  "zh": "陛下超自然安全收容基金会"
+ },
+ "summary": {
+  "en": "One of the oldest paranatural organisations on record, active in the British Isles from the fifth century. It dissolved after the Sixth Occult War, joining twelve other organisations to form the modern Foundation, and many of the anomalies it held in the UK were inherited.",
+  "zh": "有记录以来最古老的超自然组织之一，自公元5世纪起活跃于不列颠群岛。第六次神秘战争后，它解散并与其他十二个组织合并，组成现代基金会，其在英国持有的许多异常物品也由此被继承。"
+ },
+ "body": {
+  "en": "Known by several titles, the organisation was among the most ancient paranatural bodies on record, and one of its names links it to the study of curiosities and phantasmagoria. It belonged to the prenormalcy agencies that existed before the Convention on Preternatural Phenomena, and it oversaw every paranatural phenomenon and danger in the British Isles and further afield. Its work paved the way for many methods of anomalous research and containment.\n\nOperating since the fifth century CE, the group was a hidden pillar of British history. It was involved in several invasions, the growth of trade routes, the industrial revolutions and the height of the British Empire. After the Sixth Occult War it officially dissolved and joined twelve other organisations to form the present Foundation.\n\nNow regarded as a relic, its earlier labours still both hinder and help the modern Foundation. Many anomalous objects and entities held in the UK were inherited from it.",
+  "zh": "陛下超自然安全收容基金会，又称“陛下超奇异物与幻象研究基金会”，是历史上最古老的超自然组织之一。它属于《超自然现象公约》签署之前存在的前正常时代机构，负责监管不列颠群岛及其周边的一切超自然现象与威胁，并为许多异常研究与收容方法奠定了基础。\n\n该组织自公元5世纪起运作，是英国历史背后的隐秘支柱，曾牵涉多次入侵、贸易航线的拓展、工业革命以及大英帝国的鼎盛时期。第六次神秘战争后，它正式解散，并与另外十二个组织合并，组成如今的基金会。\n\n如今它已被视为过去的遗物，但其早期的工作至今仍在一定程度上既制约又帮助着现代基金会。英国境内所持有的许多异常物品与实体，都是从它那里继承而来的。"
+ },
+ "places": [
+  {
+   "stated": "British Isles",
+   "label": {
+    "en": "British Isles",
+    "zh": "不列颠群岛"
+   },
+   "position": [
+    -3,
+    54
+   ],
+   "precision": "region",
+   "country": "United Kingdom",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

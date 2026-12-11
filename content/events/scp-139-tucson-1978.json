@@ -1,0 +1,50 @@
+{
+ "id": "scp-139-tucson-1978",
+ "kind": "incident",
+ "title": {
+  "en": "Last documented sighting in Tucson",
+  "zh": "图森的最后一次记录"
+ },
+ "summary": {
+  "en": "A police report from Tucson on 3 April 1978 is the last public record of Lucian Saxe, after a resist-and-flee incident.",
+  "zh": "1978年4月3日图森警方的报告是卢西安·萨克斯最后一次公开记录，内容涉及一次抗拒盘查后逃离的事件。"
+ },
+ "date": {
+  "from": 1978,
+  "to": 1978,
+  "stated": "April 3, 1978"
+ },
+ "place": {
+  "stated": "Tucson, Arizona",
+  "label": {
+   "en": "Tucson, Arizona",
+   "zh": "亚利桑那州图森"
+  },
+  "position": [
+   -110.974,
+   32.222
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-139"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-139",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-139",
+   "says": {
+    "en": "The page records a Tucson police report filed on 3 April, at 3:48 AM, as the last documented public sighting of Saxe.",
+    "zh": "页面记载，图森警方于4月3日凌晨3:48提交的报告是萨克斯最后一次公开记录。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

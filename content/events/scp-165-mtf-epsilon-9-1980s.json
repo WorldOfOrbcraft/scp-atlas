@@ -1,0 +1,54 @@
+{
+ "id": "scp-165-mtf-epsilon-9-1980s",
+ "kind": "operation",
+ "title": {
+  "en": "Extraction of SCP-165 by MTF Epsilon-9",
+  "zh": "特遣队 Epsilon-9 回收 SCP-165"
+ },
+ "summary": {
+  "en": "Mobile Task-Force Epsilon-9 used flame equipment to reduce the mite dune in the ghost town and moved about four metric tons of it to Area-14.",
+  "zh": "移动特遣队 Epsilon-9 使用火焰设备缩减了鬼镇中的螨虫沙丘，并将约四公吨的沙丘转移到第 14 区。"
+ },
+ "date": {
+  "from": 1980,
+  "to": 1989,
+  "stated": "late 1980s (photographs dated 198█)"
+ },
+ "place": {
+  "stated": "Fredricksburg, Arizona (fictional town, placed at state level)",
+  "label": {
+   "en": "Arizona",
+   "zh": "亚利桑那州"
+  },
+  "position": [
+   -111.66,
+   34.17
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-165"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-165",
+   "role": "subject"
+  },
+  {
+   "id": "area-14",
+   "role": "site"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-165",
+   "says": {
+    "en": "The file says the task force was sent in during the late 1980s, that its flame equipment reduced the colony, and that a dune of nearly four metric tons was contained and moved to Area-14.",
+    "zh": "档案称，特遣队于 1980 年代末受派遣，其火焰设备缩减了群体，一座近四公吨的沙丘被收容并转移到第 14 区。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

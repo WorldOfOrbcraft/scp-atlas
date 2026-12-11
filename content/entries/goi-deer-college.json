@@ -1,0 +1,25 @@
+{
+ "id": "goi-deer-college",
+ "type": "group",
+ "name": {
+  "en": "Deer College",
+  "zh": "鹿学院"
+ },
+ "summary": {
+  "en": "A coeducational college of liberal arts and occult sciences in the extradimensional city-state of Three Portlands, known for its anart programme. Many notable figures in the anomalous world are alumni.",
+  "zh": "位于异次元城邦三波特兰的男女同校文理与神秘学院，以异常艺术项目著称。异常界的许多知名人物都是其校友。"
+ },
+ "body": {
+  "en": "Deer College is a coeducational college of liberal arts and occult sciences in Three Portlands. It combines mundane and occult disciplines and has a well-regarded anart programme. It is seen as the liberal-arts counterpart of ICSUT Portlands, a rival across town sponsored by the Global Occult Coalition. Alumni include Vincent Anderson, CEO of Anderson Robotics, and Esther Kogan, who helped found Gamers Against Weed.\n\nFoundation activity in Three Portlands is tightly restricted by agreements with the FBI Unusual Incidents Unit, so the campus itself is seldom touched. Any graduate, though, is automatically flagged as a person of interest and may draw closer attention.",
+  "zh": "鹿学院是三波特兰的一所男女同校文理与神秘学院，将世俗学科与神秘学科结合在一起，其异常艺术项目享有良好声誉。它被视为全球超自然联盟所资助的、城内另一所对手学校“ICSUT三波特兰”的文理学院对应者。校友包括安德森机器人公司的首席执行官文森特·安德森，以及反大麻玩家的联合创始人之一埃丝特·科根。\n\n基金会在三波特兰的行动受到与美国联邦调查局异常事件调查处所签协议的严格限制，因此学院本身较少受到基金会的干预。不过，所有鹿学院校友都会自动被列为关注对象，可能面临基金会更严密的审查。"
+ },
+ "notes": [
+  {
+   "en": "Three Portlands is an extradimensional city-state. The page's comparison of its position with the American Northwest and Southern England is not taken as a location for the college.",
+   "zh": "三波特兰是异次元城邦。原文将其位置与美国西北部和英格兰南部作对比，但这并不作为学院的地点记录。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

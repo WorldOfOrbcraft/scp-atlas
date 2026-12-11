@@ -1,0 +1,19 @@
+{
+ "id": "goi-global-occult-coalition-goc",
+ "type": "group",
+ "name": {
+  "en": "Global Occult Coalition (GOC)",
+  "zh": "全球超自然联盟"
+ },
+ "summary": {
+  "en": "A politically affiliated, UN-linked force for the paranormal world, formed after the Seventh Occult War. It is governed by a Council of 108 and aims to neutralise anomalies ahead of Foundation recovery.",
+  "zh": "在第七次神秘战争后成立的、与联合国有政治关联的超自然世界力量，由一百零八人理事会领导，力求在基金会回收之前先行消除异常。"
+ },
+ "body": {
+  "en": "The Global Occult Coalition (GOC) grew out of the Seventh Occult War, a secret struggle during the Second World War. The victorious Allied Occult Initiative took in defectors from the vanquished Axis camp, then built a new body from them. Its task is to safeguard humanity and keep the anomalous hidden. It calls itself the paranormal world's police and eliminates any parathreat it finds.\n\nAlthough it is affiliated with the United Nations, the GOC is led by a Council of 108, made up of the most influential paranormal organisations. Members include the Bavarian Illuminati, the Knights Templar and ICSUT, along with several others. Council members supply experimental technology and expertise in Applied Thaumatology to the GOC's PHYSICS Division, which detects and destroys anomalies.\n\nBoth the GOC and the Foundation pursue overlapping aims and share adversaries, and they have coordinated joint operations before. However, the GOC opposes the Foundation's habit of locking up SCP objects, and its field operatives try to neutralise anomalies ahead of Foundation recovery. Open confrontation must be avoided, and GOC agents should always be regarded warily.",
+  "zh": "全球超自然联盟（GOC）成立于第七次神秘战争之后，那是二战期间一场秘密冲突。获胜的同盟国神秘行动计划招募了轴心国阵营的叛逃者来组建该组织，其任务是保护人类并隐藏异常存在。该联盟自认为超自然世界的警察，会消灭其识别出的任何超自然威胁。\n\n尽管与联合国存在关联，全球超自然联盟仍由一个一百零八人理事会领导，理事会由超自然界最具影响力的组织组成，包括巴伐利亚光明会、圣殿骑士团、硅北欧诸神的仆从、统一施法学国际研究中心（ICSUT）以及世界超自然健康组织，另有其他关注团体。理事会成员为其“物理学”部门提供实验技术与应用施法学的专业知识，该部门负责探测与摧毁异常。\n\n全球超自然联盟与基金会有许多共同的目标与敌人，过去也曾协同行动。然而，该联盟反对基金会收容SCP物品的做法，其外勤人员会设法在基金会回收之前消灭异常。应尽量避免与其正面对抗，并且对全球超自然联盟的特工应始终保持警惕。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

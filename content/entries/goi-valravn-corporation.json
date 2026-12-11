@@ -1,0 +1,19 @@
+{
+ "id": "goi-valravn-corporation",
+ "type": "group",
+ "name": {
+  "en": "Valravn Corporation",
+  "zh": "瓦尔拉文公司"
+ },
+ "summary": {
+  "en": "GoI-1043: an anomalous private military company that governments hire in unstable regions. It specialises in myth-based weapons and augmented soldiers, and its feud with the Serpent's Hand splinter Las Víboras complicates its uneasy peace with the Foundation.",
+  "zh": "GoI-1043，一家异常性质的私营军事公司，多在政局动荡地区受各国政府雇用。它专门利用神话类异常武器与强化士兵，其与蛇之手分支“毒蛇”（Las Víboras）的冲突，使它与基金会之间本已脆弱的和平更加复杂。"
+ },
+ "body": {
+  "en": "The Valravn Corporation (GoI-1043) is an anomalous private military company. It operates mainly in politically unstable regions where the Foundation and the GOC have a smaller presence. Governments hire it to suppress anomalous rebels and to guard their interests against otherworldly threats. It presents itself as a specialist in security and counter-insurgency against the anomalous.\n\nValravn specialises in turning myth-based anomalies into weapons and in equipping soldiers with paratechnological enhancements. Its origins are traced to the collapse of the legendary Jomsviking mercenary order, and it is believed to have existed in various forms throughout history. Its belief system blends pagan Norse fatalism with devotion to hypercapitalism, which it uses to justify its mercenary business.\n\nIts relationship with the Foundation is tense and only holds while Valravn keeps working under the Veil. Its ongoing conflict with Las Víboras, a splinter cell of the Serpent's Hand, has complicated the arrangement.",
+  "zh": "瓦尔拉文公司（GoI-1043）是一家异常性质的私营军事公司，主要活动于政局动荡、基金会与全球超自然联盟影响较弱的地区。各国政府雇用它镇压异常叛乱团体，并保护其利益以抵御超自然威胁。该公司将自己定位为应对异常的安全与反叛乱专家。\n\n瓦尔拉文专门把神话类异常转化为武器，并为士兵配备副技术（paratechnology）强化。其渊源可追溯到传奇雇佣兵团乔姆斯维京人（Jomsviking）的覆灭，据信它以不同形式存在于历史的各个时代。该公司的信仰融合了异教北欧宿命论与对超资本主义的崇拜，并借此为其雇佣业务提供意识形态上的辩护。\n\n该公司与基金会的关系紧张，只有在其持续于帷幕之下运作时，双方的和平才得以维持。它与蛇之手分支“毒蛇”（Las Víboras）之间的持续冲突，使这一安排更加难以维系。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

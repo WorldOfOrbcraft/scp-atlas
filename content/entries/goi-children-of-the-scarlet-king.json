@@ -1,0 +1,25 @@
+{
+ "id": "goi-children-of-the-scarlet-king",
+ "type": "group",
+ "name": {
+  "en": "Children of the Scarlet King",
+  "zh": "绯红之王的子嗣"
+ },
+ "summary": {
+  "en": "A loose set of churches, organisations, individuals and movements tied to a Pluripotent Entity named the Scarlet King. Their doctrines differ widely, which makes them hard to tell apart from ordinary groups.",
+  "zh": "一组松散的教会、组织、个人与运动，与名为“绯红之王”的多能实体有关。各派教义差异很大，使它们难以与普通团体区分。"
+ },
+ "body": {
+  "en": "This is a loose family of churches, organisations, individuals and movements tied to a Pluripotent Entity: the Scarlet King. Most share a set of core beliefs, but their structures and even their doctrines differ greatly from one manifestation to another. This variety has made it hard for the Foundation to tell them apart from mundane groups of interest.\n\nWhat the Scarlet King actually is remains unknown; whether it exists at all is uncertain.",
+  "zh": "绯红之王的子嗣是一系列与“绯红之王”这一多能实体相关的教会、组织、个人与运动。大多数成员共享一套核心信仰，但在不同的表现形式之间，其结构乃至教义差异很大。这种多样性使基金会难以将其与普通的关注团体区分开来。\n\n绯红之王的真实本质尚不明确，甚至无法确定它是否真实存在。"
+ },
+ "notes": [
+  {
+   "en": "The brief is short and gives no leaders, locations or specific beliefs, so the entry covers only what it states.",
+   "zh": "原文较为简略，未给出领导者、地点或具体信仰，因此本条目仅涵盖原文所述内容。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

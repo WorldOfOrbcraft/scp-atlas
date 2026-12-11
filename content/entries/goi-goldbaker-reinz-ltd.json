@@ -1,0 +1,19 @@
+{
+ "id": "goi-goldbaker-reinz-ltd",
+ "type": "group",
+ "name": {
+  "en": "Goldbaker-Reinz Ltd.",
+  "zh": "金贝克-莱因茨有限公司"
+ },
+ "summary": {
+  "en": "A leading insurer for the anomalous world, respected for keeping to its agreements. It sits on the Council of 108, the GOC's leadership body, and holds long-standing contracts with the Foundation, through which the Foundation tries to learn about its inner workings.",
+  "zh": "服务于异常世界的顶尖保险公司之一，以恪守合同著称，在第108人理事会中占有席位，与基金会有长期合约，基金会也借此了解其内部运作。"
+ },
+ "body": {
+  "en": "Goldbaker-Reinz Ltd. ranks among the top insurers serving the anomalous world. Besides insuring people and organisations, it sells reinsurance, trades in data, analyses risk, and provides forensic and enforcement work. It is trusted for keeping to its contracts in good faith. Its seat on the Council of 108 reflects the trust its predecessors earned through recovery services after the Seventh Occult War.\n\nThe modern firm was formed in 1981 when Goldbaker Ltd., led by a figure known simply as Goldbaker, merged with a company run by Werner Reinz, after several other Reinz founders vanished. The origins of Goldbaker are lost, though people with similar names or titles have offered similar services since the dawn of civilisation, and possibly before.\n\nThe Foundation holds many contracts with the firm, covering everything from staff health and life insurance to fixed-price supplies of beryllium bronze in the event of containment failure, and algae for a GH-Class Dead Greenhouse scenario. Some policies duplicate the Foundation's own contingencies, which both sides consider reassuring. The Foundation also uses these contracts to understand Goldbaker-Reinz better, aiming to give away as little money and information as possible while receiving as much as it can. Despite this long contest, the two organisations still regard each other as trustworthy enough to do business.",
+  "zh": "金贝克-莱因茨有限公司是服务异常世界的顶尖保险商之一，为个人与机构提供保险，同时也提供再保险、数据贩卖、风险分析以及鉴识与执法服务。公司以善意履约而备受信赖。它在理事会中的席位，源于其前身在第七次神秘战争后提供回收服务所赢得的信任。\n\n现代公司成立于1981年，当时由一位仅以“金贝克”为名的人物领导的金贝克有限公司，与一家由维尔纳·莱因茨经营的公司合并，此前莱因茨的几位创始人已神秘失踪。金贝克的起源已无从考证，不过类似名字或头衔的人自人类文明之初就提供着类似服务，甚至可能更早。\n\n基金会与金贝克-莱因茨持有大量合约，内容从员工医疗与人寿保险，到收容失效时以固定价格供应的铍青铜，以及GH级“死亡温室”情景所需的藻类不等。部分保单与基金会自身的应急方案重复，双方都认为这样的重复令人安心。基金会也借助这些合约更深入地了解金贝克-莱因茨，力求少付出金钱与情报，多获取有用信息。尽管这场较量旷日持久，双方仍彼此视为可以开展业务的可信伙伴。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-2845-pacific-impact-2011",
+ "kind": "incident",
+ "title": {
+  "en": "Comet fragment strikes the Pacific",
+  "zh": "彗星碎片撞入太平洋"
+ },
+ "summary": {
+  "en": "A fragment of Comet C/2011 W3 struck the Pacific about 124 kilometres off the western American coast, causing a tsunami with very high casualties; SCP-2845 is believed to have come ashore afterwards.",
+  "zh": "彗星C/2011 W3的一块碎片撞入美国西岸以西约124千米的太平洋，引发伤亡极其惨重的海啸；SCP-2845据信随后登陆。"
+ },
+ "date": {
+  "from": 2011,
+  "to": 2011,
+  "stated": "December 21st, 2011"
+ },
+ "place": {
+  "stated": "Pacific Ocean, 124 km off the western American coast",
+  "label": {
+   "en": "Pacific Ocean, off the western US coast",
+   "zh": "太平洋（美国西岸外海）"
+  },
+  "position": [
+   -124.8,
+   37.5
+  ],
+  "precision": "sea",
+  "country": null,
+  "sources": [
+   "scp-2845"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-2845",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-2845",
+   "says": {
+    "en": "The page's timeline dates the impact to 21 December 2011 and gives its distance from the coast; the tsunami casualty estimate is reported as very high.",
+    "zh": "页面的时间线将撞击日期定为2011年12月21日并给出了离岸距离；海啸伤亡估计被称为极其惨重。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

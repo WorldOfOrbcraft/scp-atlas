@@ -1,0 +1,45 @@
+{
+ "id": "scp-1981",
+ "type": "anomaly",
+ "designation": "SCP-1981",
+ "name": {
+  "en": "SCP-1981",
+  "zh": "SCP-1981"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-1981 is a Betamax tape that shows a former US president giving speeches. Each playback produces a different and increasingly disturbing speech, and the tape is kept sealed in a secure unit.",
+  "zh": "SCP-1981是一盘贝塔格式录像带，画面是一位前美国总统发表演讲。每次播放都会出现不同的演讲内容，且日益令人不安。录像带被封存在安全存储单元中。"
+ },
+ "body": {
+  "en": "SCP-1981 is an ordinary Betamax cassette with a handwritten label. Its serial numbers match tapes made in 1980. A filing clerk at the Ronald Reagan Presidential Library found it in 1991 and alerted the police, and the Foundation took it over after a low-level investigation. The recording opens with a familiar speech by Ronald Reagan, but after about a minute it departs from the original text and shows the speaker being injured, and the injuries continue until the signal fails.\n\nEach rewind and replay produces a new speech, often incoherent and built from anecdotes, and some lines refer to events that the speaker could not have known about. In about one viewing in seven, a hooded figure appears among the press staff; it is designated SCP-1981-1. Its last recorded appearance is in a 2005 recording, and staff are told not to communicate with it if they see it again.\n\nContainment requires the tape to stay in its casing, away from magnetic fields. Each playback must be filmed on a camcorder and sent for review. Surveillance of Reagan at the time found no connection, and the file notes that he was alive and complaining of nightmares when the tape was contained.\n\nThe entry is a set of dated transcripts with timecodes, plus a note on the last sighting. One recording is restricted to O5-level clearance and its content is not reproduced.",
+  "zh": "SCP-1981是一盘普通的贝塔格式录像带，贴有手写标签，其序列号与1980年生产的录像带相符。1991年，罗纳德·里根总统图书馆的一名档案管理员发现了它并报警，经过一次低级别调查后，基金会接管了该录像带。录像开头是一段熟悉的里根演讲，但约一分钟后内容便偏离原稿，并出现演讲者受伤的画面，伤势持续到信号失效为止。\n\n每次倒带重播都会出现一段新的演讲，内容常常语无伦次，由轶事拼凑而成，其中有些言辞提及演讲者不可能得知的事件。大约每七次播放中就有一次，一个戴着兜帽的身影会出现在随行人员之中，编号为SCP-1981-1。它最后一次出现的记录来自2005年的录像，之后若再次看到它，工作人员须避免与其交流。\n\n收容要求录像带必须留在外壳内，远离磁场。每次播放都须用摄像机拍摄，并送交审阅。当时对里根本人的监控未发现与录像带之间存在任何联系；档案指出，录像带被收容时，他仍在世，并一再抱怨噩梦。\n\n本条目由若干带时间码的、注明日期的文字记录，以及一份关于最后一次目击的注记组成。其中一段录像仅限O5级权限查阅，其内容未在此转载。"
+ },
+ "places": [
+  {
+   "stated": "Ronald Reagan Presidential Library",
+   "label": {
+    "en": "Ronald Reagan Presidential Library",
+    "zh": "罗纳德·里根总统图书馆"
+   },
+   "position": [
+    -118.796,
+    34.254
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "scp-1981"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page says the tape was found in the library, and the point marks the library itself. The Foundation site that holds the tape is masked, so no facility is listed.",
+   "zh": "页面称录像带是在该图书馆中被发现的，因此坐标标记的是图书馆本身。收容该录像带的基金会站点已被遮盖，故未列入任何设施。"
+  }
+ ],
+ "sources": [
+  "scp-1981"
+ ]
+}

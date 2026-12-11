@@ -1,0 +1,19 @@
+{
+ "id": "goi-shark-punching-center",
+ "type": "group",
+ "name": {
+  "en": "Shark Punching Center",
+  "zh": "鲨鱼殴击中心"
+ },
+ "summary": {
+  "en": "GoI-18153: an organisation in one or more parallel universes that appears to be an alternate-universe counterpart of the Foundation. Its tone is militaristic and it focuses on hand-to-hand combat against selachian entities.",
+  "zh": "GoI-18153，位于一个或多个平行宇宙中的组织，看似是基金会在另一宇宙中的对应机构。其风格尚武，专注于以徒手格斗对付鲨类实体。"
+ },
+ "body": {
+  "en": "The Shark Punching Center (GoI-18153) is said to exist in one or more parallel universes and seems to be an alternate-universe counterpart of the Foundation. The Foundation has known of it for several decades, but its structure, paperwork and tone vary widely, which suggests that the universes involved are unstable.\n\nRecovered documents are more militaristic and unpredictable in tone than Foundation writing. The centre concentrates on hand-to-hand fighting as a means of neutralising selachian entities, although some documents do not separate “selachian” from “aquatic”.\n\nIt is unclear whether the centre knows of, or pays attention to, Foundation activities.",
+  "zh": "鲨鱼殴击中心（GoI-18153）据称存在于一个或多个平行宇宙之中，看起来是基金会在另一宇宙中的对应机构。基金会已经知晓其存在数十年，但它的结构、文件格式与语气变化很大，这表明相关的宇宙可能并不稳定。\n\n已回收的相关文件在语气上比基金会文件更加尚武，也更难预料。该中心的重心是徒手格斗，以此压制鲨类实体，不过部分文件并未将“鲨类”（selachian）与“水生”区分开来。\n\n目前尚不清楚该中心是否了解或关注基金会的活动。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

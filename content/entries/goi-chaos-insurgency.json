@@ -1,0 +1,25 @@
+{
+ "id": "goi-chaos-insurgency",
+ "type": "group",
+ "name": {
+  "en": "The Chaos Insurgency",
+  "zh": "混沌分裂者"
+ },
+ "summary": {
+  "en": "A decentralised network of cells that split from the Foundation in the 20th century. It aims to destroy the Foundation and its normalcy doctrine, using sabotage and, at times, extreme violence.",
+  "zh": "一个去中心化的网络，由20世纪从基金会中分裂出去的力量组成。它的目标是摧毁基金会及其正常化原则，手段包括破坏活动，有时还包括极端暴力。"
+ },
+ "body": {
+  "en": "In the 1900s, several valuable assets and staff members splintered off from the Foundation to form the Chaos Insurgency. Its goal is to tear the Foundation down and dismantle the Veil of Normalcy with it. It will use extreme violence or terrorism when it judges this necessary. Its approach is to overwhelm the Foundation with more crises than it can handle, and it constantly sabotages the Foundation to expose its weak points.\n\nThe Insurgency is a decentralised network of cells: rebel groups, liberation fighters, research bodies and intelligence hubs. At its core is a secret body called Delta Command, led by an anonymous figure known as \"The Engineer\". Its base of operations is unknown. Its ideology is murky, partly because of its own disinformation. It presents itself as a force freeing ordinary people, and its core politics appear to lean towards anarchism, opposition to the state and the far left, although its cells come from every political background. Members also use anomalous items, especially ones stolen from the Foundation.\n\nFoundation personnel are warned to be wary of raids, terrorism and infiltrators from the Insurgency. They must report colleagues whose behaviour fits the Insurgency's profile.",
+  "zh": "20世纪期间，一批高价值资产与人员脱离基金会，组成了混沌分裂者。其目标是摧毁基金会，并一同拆除常态帷幕。在它认为必要时，会诉诸极端暴力或恐怖手段。它的做法是用超出基金会处理能力的危机将其压垮，并不断破坏基金会的设施以暴露其弱点。\n\n混沌分裂者是一个去中心化的网络，由革命者、自由战士、研究机构和情报中心组成。核心是一个名为“Delta指挥部”（Delta Command）的秘密机构，由一位名为“工程师”的匿名人物领导，其行动基地未知。其意识形态模糊不清，部分原因在于它自己散布的假信息。它自称是解放普通民众的力量，其核心政治立场似乎是无政府主义、反国家与激进左翼，但其分支来自各种政治背景。成员也会使用异常物品，尤其是从基金会偷来的物品。\n\n基金会人员应警惕该组织的突袭、恐怖行动与渗透者，并须举报行为符合其特征的同事。"
+ },
+ "notes": [
+  {
+   "en": "The page does not give the Insurgency's base of operations, so no place is recorded.",
+   "zh": "原文未给出该组织的行动基地，因此未记录任何地点。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

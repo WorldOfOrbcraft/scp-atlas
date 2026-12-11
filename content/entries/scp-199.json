@@ -1,0 +1,197 @@
+{
+ "id": "scp-199",
+ "type": "anomaly",
+ "designation": "SCP-199",
+ "name": {
+  "en": "SCP-199",
+  "zh": "SCP-199"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-199 is a pollution-tolerant fern that grows on urban surfaces. Its fronds form hydrogen-filled bladders that drift upward, broadcast radio reports, and then burst, sometimes releasing seeds that start new plants.",
+  "zh": "SCP-199是一种耐污染的蕨类植物，常生长于城市环境中。它的羽叶会形成充满氢气的囊体，囊体升空后播放无线电报告，随后破裂，偶尔释放的种子会长成新的植株。"
+ },
+ "body": {
+  "en": "SCP-199 is a fern related to filmy ferns, but tougher against temperature, humidity, pollution and damage. Its rhizomes attach to most solid surfaces, and it is most often found on chimneys, in city gardens and inside factories. Its fronds can form bladders about ten centimetres across, which fill with hydrogen, break free and rise to roughly one mile above sea level. There they ripen while broadcasting radio signals, and then burst. Most bladders are empty; occasionally a burst releases seeds.\n\nContainment is a ventilated, lit chamber with automatic watering at Site-19. The ceiling carries an electrified grate to destroy bladders, and the chamber is wrapped in a Faraday cage to block the signals. Any plant or bladder found outside containment is to be burned or treated with pesticide.\n\nThe signals are reports in a high-pitched male voice speaking Mandarin, describing observations and the status of the bladder. Tests in 2017 used a converted containment cell at Site-9 as a simulated city. The bladders appeared to drift over simulated crowds and avoided balconies after one encounter. The reports include many phrases, some alarming and some unintelligible, and the transcript is partly redacted. Analysis found that the source of the voice does not exist.\n\nThe plant was first noticed when people in Xi'an, China, described balloon-like objects hitting hotels and disrupting radio equipment. Patches have since been found in several large cities. In 2018, more than fifty bladders burst at once over Istanbul, releasing an acidic slime that damaged a road junction and caused three casualties, and a disinformation campaign blamed a bioterror attack. A patch on the outskirts was burned, which released acid and injured five agents. Soil analysis showed the patch had been planted four weeks earlier. A variant, SCP-199-B, has been reported in other cities, and a buried seed packet near one of those sites carried a symbol resembling the Foundation's logo.",
+  "zh": "SCP-199是一种与膜蕨相近的蕨类植物，但对温度、湿度、污染和外力损伤的耐受性更强。它的根状茎能附着在大多数固体表面上，最常见于烟囱、大城市的花园和工厂之中。其羽叶可以形成直径约十厘米的囊体，囊体充满氢气后脱离母株，上升至海拔约一英里的高度。在那里它一边成熟一边播放无线电讯号，最终破裂。多数囊体是空的，偶尔破裂时会释放种子。\n\n在Site-19，它被收容于一间通风并有照明的房间，配备自动浇水系统。天花板设有带电的格栅用于消灭囊体，房间外围以法拉第笼屏蔽讯号。任何在收容之外发现的植株或囊体，都应以火焚烧或使用杀虫剂处理。\n\n讯号内容是一个尖细的男声用普通话进行的报告，描述囊体的观测情况和自身状态。2017年的测试将Site-9的一间收容舱改造为模拟城市。囊体似乎会飘向模拟的人群上方，并在一次遭遇之后避开阳台。报告中包含大量短语，有些令人不安，有些无法辨识，部分内容已被遮蔽。分析认为，发出声音的来源并不存在。\n\n这种植物最早被注意到，是因为中国西安的居民报告有气球状的物体撞上酒店并干扰无线电设备。此后，多座大城市也发现了它的群落。2018年，伊斯坦布尔上空有超过五十个囊体同时破裂，释放出酸性黏液，损毁了一个路口，造成三人伤亡，并引发了一场称其为生物恐怖袭击的假消息行动。城郊的一处群落被焚烧，释放出的酸液导致五名特工受伤。土壤分析显示，该群落是四周前种下的。一种变体SCP-199-B在其他城市也有报告，其中一处群落附近的一个埋藏种子包上印有类似基金会徽标的图案。"
+ },
+ "places": [
+  {
+   "stated": "Xi'an, China",
+   "label": {
+    "en": "Xi'an",
+    "zh": "西安"
+   },
+   "position": [
+    108.94,
+    34.264
+   ],
+   "precision": "city",
+   "country": "China",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "New York City",
+   "label": {
+    "en": "New York City",
+    "zh": "纽约市"
+   },
+   "position": [
+    -74.006,
+    40.713
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Los Angeles",
+   "label": {
+    "en": "Los Angeles",
+    "zh": "洛杉矶"
+   },
+   "position": [
+    -118.244,
+    34.052
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "San Francisco",
+   "label": {
+    "en": "San Francisco",
+    "zh": "旧金山"
+   },
+   "position": [
+    -122.419,
+    37.775
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Beijing",
+   "label": {
+    "en": "Beijing",
+    "zh": "北京"
+   },
+   "position": [
+    116.407,
+    39.904
+   ],
+   "precision": "city",
+   "country": "China",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Tokyo",
+   "label": {
+    "en": "Tokyo",
+    "zh": "东京"
+   },
+   "position": [
+    139.692,
+    35.69
+   ],
+   "precision": "city",
+   "country": "Japan",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Istanbul, Turkey",
+   "label": {
+    "en": "Istanbul",
+    "zh": "伊斯坦布尔"
+   },
+   "position": [
+    28.978,
+    41.009
+   ],
+   "precision": "city",
+   "country": "Turkey",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Mumbai",
+   "label": {
+    "en": "Mumbai",
+    "zh": "孟买"
+   },
+   "position": [
+    72.878,
+    19.076
+   ],
+   "precision": "city",
+   "country": "India",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Lagos",
+   "label": {
+    "en": "Lagos",
+    "zh": "拉各斯"
+   },
+   "position": [
+    3.392,
+    6.524
+   ],
+   "precision": "city",
+   "country": "Nigeria",
+   "sources": [
+    "scp-199"
+   ]
+  },
+  {
+   "stated": "Mexico City",
+   "label": {
+    "en": "Mexico City",
+    "zh": "墨西哥城"
+   },
+   "position": [
+    -99.133,
+    19.433
+   ],
+   "precision": "city",
+   "country": "Mexico",
+   "sources": [
+    "scp-199"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-19",
+  "site-9"
+ ],
+ "notes": [
+  {
+   "en": "The page lists Object Class as Plant and Containment Class as Euclid; the Euclid class is used here. The page does not give a year for the first discovery in Xi'an, so no event is made for it.",
+   "zh": "页面的物件等级为“植物”，收容等级为Euclid；此处采用Euclid。页面没有给出西安首次发现的年份，故未为其制作事件。"
+  },
+  {
+   "en": "The Site-9 test used a simulated urban area, not a real city, and the Site-19 facility is not placed on the map.",
+   "zh": "Site-9的测试使用的是模拟城区，而非真实城市；Site-19设施未在地图上标注。"
+  }
+ ],
+ "sources": [
+  "scp-199"
+ ]
+}

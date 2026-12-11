@@ -1,0 +1,45 @@
+{
+ "id": "scp-177",
+ "type": "anomaly",
+ "designation": "SCP-177",
+ "name": {
+  "en": "SCP-177",
+  "zh": "SCP-177"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-177 is an ivory chess set that plays autonomously once a legal opening move is made with the white pieces. Its play has improved over the test series, and it has beaten several human and computer opponents.",
+  "zh": "SCP-177 是一副象牙制成的国际象棋。只要白方走出一步合法的开局，它便会自主下棋。在整个测试系列中，它的棋艺不断提高，并战胜过多名人类与电脑对手。"
+ },
+ "body": {
+  "en": "SCP-177 is a chessboard with sixteen black and sixteen white pieces, all carved from ivory. Only the white pieces can be moved by people, and the black pieces cannot be moved by any outside force. Once a legal opening move is made, the set becomes active and plays a game under standard rules. Black moves on its own, and captured pieces are removed from the board automatically. The set celebrates a win for black with a dance, and resets after a stalemate.\n\nThe file's test log lists games against human players, a former national champion, a world champion and several chess computers. Early games were mostly won by the human players, but the set's results improved. Several later games were played under time controls because a long pause between moves was seen as a problem. A test against a computer built to break the rules caused an incident, after which the protocol was changed so that cheating is not allowed during tests.\n\nThe file records that the set was found in an antique shop in London, and that the shop was otherwise ordinary. Its chief researcher, Dr. Calib, played many games against it, and the file quotes his comments on the quality of its play. The set is held in a locker and may only be moved on the authority of a senior administrator.\n\nThe file is a containment record followed by a partial test log, with each test numbered and summarised. Some opponents are identified only by partial names or redacted nationalities.",
+  "zh": "SCP-177 是一副棋盘，包含十六枚黑子与十六枚白子，全部以象牙雕成。只有白子可以被人移动，黑子则无法被任何外力移动。白方走出合法的开局后，它便会启动，按标准规则下完整局棋。黑方自行走子，被吃掉的棋子会自动移出棋盘。若黑方获胜，棋子会“跳舞”庆祝；若出现和棋，所有棋子会倒下再回到原位。\n\n档案的测试记录列出了与人类棋手、一位前国家冠军、一位世界冠军以及多台国际象棋电脑的对局。早期对局中，人类棋手大多获胜，但这副棋的成绩逐步提高。之后的部分对局设置了时间限制，因为档案认为对局中的长时间停顿是一个问题。一次与专为打破规则而设计的电脑的对局引发了事故，此后测试规程规定禁止作弊。\n\n档案称，这副棋是在伦敦的一家古董店中发现的，该店其余部分并无异常。主要研究人员 Calib 博士与它进行过多局对弈，档案引述了他对其棋艺的评价。这副棋存放于储物柜中，只有高级管理人员授权后才能移动。\n\n本文件为收容记录，其后是部分测试记录，每次测试均有编号与摘要。部分对手仅以残缺姓名或已删改的国籍标识。"
+ },
+ "places": [
+  {
+   "stated": "London, England",
+   "label": {
+    "en": "London",
+    "zh": "伦敦"
+   },
+   "position": [
+    -0.128,
+    51.507
+   ],
+   "precision": "city",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-177"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The year of the Foundation's acquisition is masked as 199█, and the day and month are redacted. The page gives several test opponents only by partial names, and the location of the testing is not stated.",
+   "zh": "基金会取得该物体的年份以 199█ 表示，月日亦已删节。页面中多名测试对手仅以残缺姓名标识，测试地点未予说明。"
+  }
+ ],
+ "sources": [
+  "scp-177"
+ ]
+}

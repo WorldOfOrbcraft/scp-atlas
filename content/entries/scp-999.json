@@ -1,0 +1,30 @@
+{
+ "id": "scp-999",
+ "type": "anomaly",
+ "designation": "SCP-999",
+ "name": {
+  "en": "SCP-999",
+  "zh": "SCP-999"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-999 is a playful, shape-shifting mass of orange gel that seems to lift the spirits of people who are unhappy. An experiment that paired it with SCP-682 ended in a serious breach.",
+  "zh": "SCP-999 是一团活泼、会变形的橙色胶状生物，似乎能让心情低落的人振作起来。一次将它与 SCP-682 放在一起的实验以严重的收容失效告终。"
+ },
+ "body": {
+  "en": "SCP-999 is a translucent orange mass of gelatinous material weighing roughly 54 kg. It can reshape itself at will and, when resting, forms a low dome about two metres across. Its temperament is playful and affectionate, more like an excitable pet than a threat. Contact with its surface brings a mild sense of well-being that grows with longer exposure and lingers afterwards. Its diet is made up almost entirely of sweets, and caffeinated drinks must never be given to it.\n\nThe containment procedures are relaxed. SCP-999 may roam the facility when it wishes, but it must return to its pen for a sleep period between 8 pm and 9 pm and during emergency lockdowns. It may not leave the pen at night or leave the grounds. Staff keep the pen clean, replace its food twice a day, and may visit its holding area when they are free to play with it and speak to it calmly.\n\nSome people with depression or PTSD have reported a brighter outlook after repeated contact with it, and the possibility of making medicine from its material has been raised. Addendum A is a staff reminder that caffeinated soft drinks must never be given to SCP-999, after a single can left it hyperactive and then queasy and inactive for a day.\n\nAddendum B records an experiment in which SCP-999 was placed with SCP-682 in the hope that its warmth would reduce that creature's hostility. The creature at first appeared calmed and began to laugh uncontrollably. When SCP-999 was removed, SCP-682 released a wave of laughter that disabled those nearby, allowed it to escape, and caused heavy casualties. SCP-999 then helped move affected people to safety before SCP-682 was contained again.\n\nThe page is an article with a containment section, a description, and two addenda. Addendum B is a transcript in script form with stage notes, followed by a memo praising the test's comic value despite its outcome. Staff names are redacted, and parts of the transcript are expunged.",
+  "zh": "SCP-999 是一团半透明的橙色胶状物，体重约 54 公斤，可以随意改变形状。静止时它大致呈一个宽约两米的低矮圆顶。它性格活泼、亲近人，更像一只兴奋的宠物，而不是威胁。接触它的表面会产生轻微的愉悦感，接触越久越强烈，并且会持续一段时间。它的食物几乎全是甜食，并且绝不能给它喝含咖啡因的饮料。\n\n收容措施相当宽松。SCP-999 可以在设施内自由活动，但必须在晚上 8 点至 9 点的睡眠时段以及紧急封锁期间回到收容间。它不得在夜间离开收容间，也不得离开设施场地。工作人员负责保持收容间清洁，每天更换两次食物，并可在空闲时前往其活动区域陪它玩耍、用平静的语气与它交谈。\n\n有抑郁症或创伤后应激障碍的人在多次接触后，据报告心态有所好转，也有人提出可以用它的组织制作药物。附录 A 是一份员工提醒，禁止向 SCP-999 提供含咖啡因的碳酸饮料：曾有一罐饮料令它过度兴奋，随后又出现不适，整天停止活动。\n\n附录 B 记录了一次实验，将 SCP-999 与 SCP-682 放在一起，希望它的温和能缓和后者的敌意。起初 SCP-682 似乎平静下来，并开始不受控制地大笑。SCP-999 被移开后，SCP-682 释放出一股笑声冲击波，使附近人员失去行动能力，它因此得以逃脱，并造成大量伤亡。随后，SCP-999 帮助受影响的人员转移到安全处，SCP-682 重新被收容。\n\n本文档为条目式文章，包括收容措施、描述和两份附录。附录 B 是带舞台说明的剧本式记录，其后附有一份备忘录，称赞实验的喜剧效果，尽管结果很糟糕。工作人员姓名已遮盖，部分记录已被删除。"
+ },
+ "related": [
+  "scp-682"
+ ],
+ "notes": [
+  {
+   "en": "Staff names are redacted and parts of the SCP-682 experiment transcript are expunged. The page gives no date and no facility for SCP-999, so no place or dated event is recorded.",
+   "zh": "工作人员姓名已被遮盖，SCP-682 实验记录的部分内容已被删除。页面未给出 SCP-999 的日期或设施，因此未记录地点或有日期的事件。"
+  }
+ ],
+ "sources": [
+  "scp-999"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-031-windows",
+ "kind": "incident",
+ "title": {
+  "en": "Windows fitted to conceal the infestation",
+  "zh": "加装窗户以掩盖感染"
+ },
+ "summary": {
+  "en": "In 2008 the regime had windows fitted to the hotel to hide the infestation. More workers were lost, and outsiders took the work to mean the hotel would soon open.",
+  "zh": "2008年，当地政权下令在饭店加装窗户以掩盖感染。又有施工人员丧生，外界则误以为饭店即将开放。"
+ },
+ "date": {
+  "from": 2008,
+  "to": 2008,
+  "stated": "2008"
+ },
+ "place": {
+  "stated": "Ryugyong Hotel, Pyongyang",
+  "label": {
+   "en": "Ryugyong Hotel, Pyongyang",
+   "zh": "平壤柳京饭店"
+  },
+  "position": [
+   125.763,
+   39.02
+  ],
+  "precision": "site",
+  "country": "North Korea",
+  "sources": [
+   "scp-031"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-031",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-031",
+   "says": {
+    "en": "The file says that in 2008, as the infestation spread further into the building's infrastructure, the regime ordered windows installed. The number of workers lost in the process is redacted.",
+    "zh": "档案称，2008年，随着感染进一步蔓延至建筑的基础设施，当地政权下令加装窗户。过程中丧生的施工人员人数已被编辑。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

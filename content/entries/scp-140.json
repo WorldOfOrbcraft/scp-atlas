@@ -1,0 +1,116 @@
+{
+ "id": "scp-140",
+ "type": "anomaly",
+ "designation": "SCP-140",
+ "name": {
+  "en": "SCP-140",
+  "zh": "SCP-140"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-140 is a book that describes an ancient Siberian civilisation. Its text grows whenever writing fluid such as ink or blood touches it, and it is kept sealed in a vault at Site-76.",
+  "zh": "SCP-140是一本描述古代西伯利亚文明的书。每当墨水或血液等可书写液体接触到它，其内容就会增加，目前被封存于Site-76的保险库中。"
+ },
+ "body": {
+  "en": "SCP-140 is a modern hardback with a plain black binding and more pages than the binding should hold. Its content is a detailed account of the Daevites, an ancient civilisation said to have arisen in south-central Siberia. Military conquest, ancestor worship, ritual sacrifice and thaumaturgy recur across its periods, and the book reads more like a biography than a historical text. Readers often report unease, nausea or a faint smell of blood, but still find it compelling.\n\nWhen writing fluid touches the book, new material appears, including altered battles, new rulers and recent events. Blood has the strongest effect. Foundation archaeologists have repeatedly found matching artefacts at real sites across Siberia, northern Iran, Mongolia and the wider region, sometimes at digs that had already been explored. The account suggests the daeva were unusually long-lived, and some researchers think they were a separate subspecies.\n\nThe book is kept in a single-desk vault at Site-76. No original research is permitted. Readers use approved copies that lack the author's signature and the book's properties. Staff who show obsession are given amnestics and transferred to other projects. Addenda describe how a historian's copy was found beside his body, how a batch of self-published copies was drained of ink, and how the book expanded while it had not been touched. The author is still unidentified and at large, and several copies remain missing.\n\nThe Foundation considers the revival of a hostile Daevite power a serious threat, and a later addendum describes an incident at a dig site that caused many casualties and ended with a cruise missile strike. Excavators are now accompanied by armed security. The author's publisher is under investigation, and the entry includes redacted dates and data.",
+  "zh": "SCP-140是一本现代精装书，黑色封面朴素，页数远超其装订所能容纳的范围。书中详细记录了达伊瓦人（Daevites）的历史，这是一个据称起源于西伯利亚中南部的古老文明。军事征服、祖先崇拜、以活人献祭和法术为特征的仪式在各个时期反复出现，全书与其说是历史文本，不如说更接近一部人物传记。读者常报告感到不安、恶心或闻到淡淡的血腥味，但仍然觉得它引人入胜。\n\n当可书写的液体接触到书本时，书中会出现新的内容，包括改写的战役、新的统治者和近期的事件。血液的效果最为显著。基金会考古学家曾多次在西伯利亚、伊朗北部、蒙古及周边地区的真实遗址中发现与之吻合的文物，有时甚至是在已经发掘过的地点。书中的记载显示，达伊瓦人的寿命异常漫长，部分研究者认为他们可能是另一个亚种。\n\n本书保存在Site-76的一间仅有一张书桌的保险库中。禁止对原书进行研究，研究人员只能阅读不带作者签名、不具备该书特性的经核准副本。出现执念迹象的人员会被施用一级遗忘剂，然后调往其他项目。附录记录了一名历史学家的副本在其尸体旁被发现、一批自费出版的副本被墨水抽干，以及书本在未接触的情况下自行扩充的情况。作者至今未能确认，仍在逃，若干副本亦下落不明。\n\n基金会认为，达伊瓦势力的复兴是严重威胁。一则后期附录描述了一场发掘现场的事件，造成大量伤亡，最终以巡航导弹袭击收场。此后发掘人员必须有武装安保随行。作者的出版商目前仍在调查之中，条目中的部分日期和数据已被遮蔽。"
+ },
+ "places": [
+  {
+   "stated": "south-central Siberia",
+   "label": {
+    "en": "South-central Siberia",
+    "zh": "西伯利亚中南部"
+   },
+   "position": [
+    92,
+    54
+   ],
+   "precision": "region",
+   "country": "Russia",
+   "sources": [
+    "scp-140"
+   ]
+  },
+  {
+   "stated": "northern Iran",
+   "label": {
+    "en": "Northern Iran",
+    "zh": "伊朗北部"
+   },
+   "position": [
+    51,
+    36.5
+   ],
+   "precision": "region",
+   "country": "Iran",
+   "sources": [
+    "scp-140"
+   ]
+  },
+  {
+   "stated": "Mongolia",
+   "label": {
+    "en": "Mongolia",
+    "zh": "蒙古"
+   },
+   "position": [
+    103.8,
+    46.9
+   ],
+   "precision": "country",
+   "country": "Mongolia",
+   "sources": [
+    "scp-140"
+   ]
+  },
+  {
+   "stated": "Carpathian Mountains",
+   "label": {
+    "en": "Carpathian Mountains",
+    "zh": "喀尔巴阡山脉"
+   },
+   "position": [
+    24.5,
+    48.5
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-140"
+   ]
+  },
+  {
+   "stated": "northern Pakistan",
+   "label": {
+    "en": "Northern Pakistan",
+    "zh": "巴基斯坦北部"
+   },
+   "position": [
+    74,
+    35.9
+   ],
+   "precision": "region",
+   "country": "Pakistan",
+   "sources": [
+    "scp-140"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-76"
+ ],
+ "notes": [
+  {
+   "en": "The Carpathian point is a central point of a range that spans several countries, so no country is given. The page names northern Pakistan and China as the eastern limit of finds; only northern Pakistan is placed, because China is not narrowed to a region on the page.",
+   "zh": "喀尔巴阡山脉标注点是跨越多国山脉的中心点，故未给出国家。页面称文物发现地“东至巴基斯坦北部和中国”；此处只标注巴基斯坦北部，因为页面未将中国的范围缩小到某一区域。"
+  },
+  {
+   "en": "The author's identity, the dig-site location and the date of the casualty incident are redacted, so they are not placed.",
+   "zh": "作者身份、发掘地点及伤亡事件的日期均被遮蔽，故未标注。"
+  }
+ ],
+ "sources": [
+  "scp-140"
+ ]
+}

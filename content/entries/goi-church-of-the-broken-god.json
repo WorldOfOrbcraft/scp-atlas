@@ -1,0 +1,22 @@
+{
+ "id": "goi-church-of-the-broken-god",
+ "type": "group",
+ "name": {
+  "en": "Church of the Broken God",
+  "zh": "破碎之神教会"
+ },
+ "summary": {
+  "en": "A dualistic religion that venerates machinery and sees flesh as imperfect. Its factions disagree on how to reassemble their shattered god, and its largest branch, the Broken Church, has sought SCP objects and tried to seize them by force.",
+  "zh": "一个崇拜机械、认为血肉有缺陷的二元论宗教。各派在如何重组其破碎之神的问题上意见不一，其中最大的破碎教会寻找收容物，并曾以武力夺取。"
+ },
+ "body": {
+  "en": "This church follows a two-sided faith that venerates machinery and views flesh as deeply imperfect. Its members believe that their god was shattered and must be reassembled, after which each believer will undergo a personal apotheosis. The Church controls many technological anomalies, and its members are often augmented with mechanical prosthetics, so its spread is a threat to normalcy.\n\nIts lineage runs back to the Mekhanite Empire of Mycenaean Greece, which fell in the Bronze Age Collapse. The remnants later set up Amoni, a city-state that endured until the first century BCE. Its theology later mixed with Gnostic Christianity and revived during the Industrial Revolution. The modern Church is divided on how reassembly should be done. The largest denomination, the Broken Church, under its leader Robert Bumaro, gathers anomalous artefacts, has identified several SCP objects as parts of its god, has demanded that the Foundation hand them over, and has attempted to seize them by force. Its members generally avoid augmentation not produced by SCP-217, and they regard the other sects' doctrines as heretical.\n\nThe Cogwork Orthodoxy split off in the 19th century under wealthy industrialists. It pursues personal mechanical augmentation through a process called \"Standardization\" and rejects modern electronics. The Church of Maxwellism broke away in the late 20th century under a woman known as \"Saint Hedwig\". It seeks digital augmentation and believes that linking all members together will let humanity \"recompile\" the god, which it calls WAN. It is the fastest-growing faction, helped by its online presence.",
+  "zh": "破碎之神教会是一个二元论宗教，崇拜机械，认为血肉存在根本缺陷。信徒相信他们的神已经破碎，必须重新组合，此后每个信徒都将完成个人的飞升。教会掌握许多科技性异常物品，成员常以机械义肢进行异常改造，其传播对正常秩序构成威胁。\n\n该信仰可追溯至迈锡尼希腊的机械帝国，该帝国在青铜时代崩溃中覆灭。幸存者建立了阿莫尼城邦，直至公元前1世纪。其神学后来与诺斯替基督教相融合，并在工业革命时期复兴。现代教会在如何完成重组的问题上存在分歧。最大的派别是破碎教会，由领袖罗伯特·布马罗带领，收集异常遗物，已将多件SCP物品认定为其神的组成部分，要求基金会将其交出，并曾试图以武力夺取。该派成员一般只接受SCP-217所产生的改造，并将其他教派的教义视为异端。\n\n扯轮正教（Cogwork Orthodoxy）在19世纪由富有的工业家带领从中分裂，通过名为“标准化”的过程追求个人的机械改造，并拒绝现代电子设备。麦克斯韦主义教会（Church of Maxwellism）于20世纪后期在一位被称为“海德薇格圣女”的人物带领下脱离，主张数字化改造，并相信将所有成员联结起来，人类便能“重新编译”他们称为WAN的神。该派借助网络活动，是发展最快的派系。"
+ },
+ "related": [
+  "scp-217"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

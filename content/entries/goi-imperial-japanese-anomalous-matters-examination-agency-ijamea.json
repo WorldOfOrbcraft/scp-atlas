@@ -1,0 +1,37 @@
+{
+ "id": "goi-imperial-japanese-anomalous-matters-examination-agency-ijamea",
+ "type": "group",
+ "name": {
+  "en": "Imperial Japanese Anomalous Matters Examination Agency (IJAMEA)",
+  "zh": "大日本帝国异常事例调查局（IJAMEA）"
+ },
+ "summary": {
+  "en": "Japan's main official body for anomalies from 1868 to 1945. After its formal dissolution it survived as a clandestine nationalist network that seeks to use its anomalies to restore Japan's power.",
+  "zh": "1868年至1945年间日本主要的官方异常事务机构。正式解散后，它以秘密的民族主义网络形式延续下来，企图利用手中的异常物品恢复日本的国力。"
+ },
+ "body": {
+  "en": "IJAMEA (GoI-28) was Japan's principal official agency for anomalies from the Meiji Restoration of 1868 until 1945. It was founded to bring Japan level with Western esoteric scholarship and to replace older groups regarded as backward. It catalogued hundreds of anomalies across the home islands and the colonies, studied them, and ran projects that sought to put them to use for the empire.\n\nIn the Second World War the agency tried to weaponise several anomalies for the armed forces, but hasty planning and little funding meant few of these programmes produced results. It was formally dissolved under the 1951 Treaty of San Francisco. Some of its assets passed to the GOC, and others were secretly taken over by the Foundation.\n\nImperial loyalists and nationalists kept the agency running in secret after the war, with a focus on halting communist influence in Japan and East Asia. It now presents itself as the guardian of Japan's fragile anomalous ecology while backing nationalist causes through ties with politicians, businesspeople and cultural figures. Its stated aims include returning political power to the Imperial family and restoring Japan's status as a great power. The Foundation is treated as a rival, and agents should be careful when dealing with its staff.",
+  "zh": "大日本帝国异常事例调查局（IJAMEA，GoI-28）是1868年明治维新至1945年间日本主要的官方异常事务机构。它的设立目的，是让日本在西方神秘学研究方面迎头赶上，取代当时被视为“落后”的旧有团体。该局在本土与殖民地编目了数百种异常，加以研究，并推动多项将其用于帝国利益的计划。\n\n二战期间，该局曾试图把若干异常武器化，以支援军方，但仓促的规划与匮乏的资金使大多数计划一无所获。1951年《旧金山和约》签订后，该局被正式解散。其部分资产转交全球超自然联盟，另一部分则被基金会暗中接收。\n\n战后，帝国忠诚派与民族主义者在暗中维系着该机构，工作重心转为遏制共产主义在日本及东亚的影响。如今它自称是日本脆弱异常生态的守护者，同时通过与政界、商界与文化界人士的联系，支持民族主义议程。其目标包括让皇室重新掌握一定政治权力，并使日本重返大国地位。基金会被视为对手，特工与其人员接触时须格外谨慎。"
+ },
+ "places": [
+  {
+   "stated": "Japan",
+   "label": {
+    "en": "Japan",
+    "zh": "日本"
+   },
+   "position": [
+    138.25,
+    36.2
+   ],
+   "precision": "country",
+   "country": "Japan",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

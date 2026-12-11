@@ -1,0 +1,37 @@
+{
+ "id": "goi-unusual-incidents-unit-uiu",
+ "type": "group",
+ "name": {
+  "en": "Unusual Incidents Unit (UIU)",
+  "zh": "美国超常事件调查局（UIU）"
+ },
+ "summary": {
+  "en": "A small FBI division created early in the Cold War to respond quickly to anomalous events. Underfunded and understaffed, it is generally well meaning but is often seen as ineffective.",
+  "zh": "冷战初期组建的一个小型联邦调查局部门，负责快速应对异常事件与相关犯罪。由于经费与人手不足，它的工作效率常被质疑，异常界甚至以“X档案”与“UIU无用”等称谓讥讽它。"
+ },
+ "body": {
+  "en": "The Unusual Incidents Unit (FBI UIU) is a division of the US Federal Bureau of Investigation. It was formed as the Cold War began, when American government effort went into using anomalies and into stopping communists from doing the same. J. Edgar Hoover was personally involved in creating the division, which was meant to respond rapidly to paranormal events and crimes.\n\nThe unit had significant funding and resources at first, but after the Cold War ended and rival organisations such as the GRU-P were dissolved, it declined over many years. Its agents are generally well meaning, but with little money or staff and facing bureaucratic obstruction from the US government, it is widely seen as ineffective. Influence held by the Foundation and the Global Occult Coalition within government has kept the UIU, along with other US anomalous units such as the US Air Force's 616th Squadron and a Navy SEAL team, from being dissolved outright.\n\nAgents who join often have backgrounds in psychology, scientific or technical fields, or the arts. Under the PATRIOT Act, agents must be given Personalized Memetic Silencing Agents (PMSA), which they call “gag orders”, to prevent leaks.\n\nThe unit has fought alongside and against other anomalous organisations, including Foundation-supervised operations decades ago and the 1976 “Black Mamba” clash in Afghanistan between UIU agents and GRU-P. A division of the UIU now oversees the autonomous anomalous state of Three Portlands. Its only remaining division, in the US Midwest, shows how badly it is underfunded and understaffed.",
+  "zh": "美国联邦调查局（FBI）的异常事件调查局（UIU）成立于冷战初期，当时美国政府一方面致力于利用异常，另一方面又要阻止共产主义阵营这样做。J. 埃德加·胡佛（J. Edgar Hoover）亲自参与了该部门的创建，其任务是快速应对超自然事件与相关犯罪。\n\n该局在初期获得了大量经费与资源，但冷战结束、GRU-P等敌对组织解散之后，它在多年间逐渐衰落。其特工大多出于善意，但由于资金与人手匮乏，又受到美国政府官僚体制的掣肘，外界普遍认为它效率低下。基金会与全球超自然联盟在政府中的影响力，使该局以及美国空军第616中队、美国海军海豹突击队的一支部队等其他涉异机构，免于被彻底撤销。\n\n加入该局的探员通常具有心理学、理工科或艺术研究背景。依据《爱国者法案》，探员必须接受“个人化记忆沉默剂”（PMSA）处理，以防止泄密，探员们将其戏称为“封口令”。\n\n该局曾与其他异常组织并肩或对立作战，包括数十年前在基金会监督下进行的行动，以及1976年阿富汗的“黑曼巴”事件，即UIU探员与GRU-P之间的交火。目前该局的一个分支负责监督“三波特兰”这一自治的异常状态区域；而其在美国中西部仅剩的一个分支，则说明了它在经费与人员上的窘境。"
+ },
+ "places": [
+  {
+   "stated": "United States",
+   "label": {
+    "en": "United States",
+    "zh": "美国"
+   },
+   "position": [
+    -98.58,
+    39.83
+   ],
+   "precision": "country",
+   "country": "United States of America",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "goi-totleighsoft",
+ "type": "group",
+ "name": {
+  "en": "TotleighSoft",
+  "zh": "TotleighSoft"
+ },
+ "summary": {
+  "en": "A North Dakota company that makes anomalous video games and related products. Its founder is an extraterrestrial lifeform that sees the company as a model of immigrant success, and its low-quality products still reach the public.",
+  "zh": "一家位于北达科他州的公司，制作具有异常性质的电子游戏及相关产品。其创办人是一个外星生命体，自认为这家公司是移民创业的成功范例。其粗制滥造的产品仍会流入公众之中。"
+ },
+ "body": {
+  "en": "TotleighSoft is a consumer electronics and software company based in North Dakota. It mainly makes anomalous video games but has recently moved into home video and artificial intelligence. Its founder, chief executive and arguably only employee is an enormous alien organism that goes by SCP-2803-A and also by the name “P. Hudson Gock”.\n\nDespite its immense reality-warping abilities, the entity is preoccupied with the American Dream. It set up TotleighSoft as its route to that dream and presents the firm as a proud immigrant success story.\n\nThe company's products are known for poor quality, harmful anomalous effects and frequent spelling errors. The founder does not seem to notice, out of stubborn naivety rather than malice.\n\nThe Foundation keeps an uneasy relationship with the company, monitoring, suppressing and containing its products where it can. Even so, its content keeps reaching the public by possibly anomalous routes and has built a sizeable cult following.",
+  "zh": "TotleighSoft是一家总部位于北达科他州的消费电子与软件公司。它主要制作具有异常性质的电子游戏，近来也涉足家庭影音与人工智能领域。其创办人、首席执行官兼（可以说）唯一员工，是一个体型巨大的外星生命体，同时以SCP-2803-A与“P. Hudson Gock”两个身份出现。\n\n尽管SCP-2803-A拥有巨大的现实扭曲能力，它却执着于“美国梦”。它创立了这家公司，作为通往美国梦的途径，并自诩为移民创业的成功典范。\n\n该公司的产品以质量低劣、异常效果有害、拼写错误频出而闻名。创办人似乎对此毫无察觉，其原因更多是顽固的天真，而非恶意。\n\n基金会与该公司保持着微妙的关系，尽可能监视、压制并收容其产品。尽管如此，其内容仍会通过可能具有异常性质的途径流入公众之中，并已积累起相当规模的拥趸。"
+ },
+ "places": [
+  {
+   "stated": "North Dakota",
+   "label": {
+    "en": "North Dakota",
+    "zh": "北达科他州"
+   },
+   "position": [
+    -100.47,
+    47.53
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "related": [
+  "scp-2803-a"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

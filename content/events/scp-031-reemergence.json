@@ -1,0 +1,50 @@
+{
+ "id": "scp-031-reemergence",
+ "kind": "discovery",
+ "title": {
+  "en": "Re-emergence at the Ryugyong Hotel",
+  "zh": "SCP-031在柳京饭店重现"
+ },
+ "summary": {
+  "en": "Foundation staff learned that SCP-031 had returned when construction at the hotel halted and a task force sent to investigate was lost.",
+  "zh": "饭店施工停工，派去调查的特遣队全部失踪，基金会由此察觉SCP-031已经重新出现。"
+ },
+ "date": {
+  "from": 1992,
+  "to": 1992,
+  "stated": "1992"
+ },
+ "place": {
+  "stated": "Ryugyong Hotel, Pyongyang",
+  "label": {
+   "en": "Ryugyong Hotel, Pyongyang",
+   "zh": "平壤柳京饭店"
+  },
+  "position": [
+   125.763,
+   39.02
+  ],
+  "precision": "site",
+  "country": "North Korea",
+  "sources": [
+   "scp-031"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-031",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-031",
+   "says": {
+    "en": "The file says the re-emergence was first noticed in 1992, when work on the hotel stopped and every member of the investigating task force was lost.",
+    "zh": "档案记载，SCP-031的重现于1992年首次被察觉：饭店工程停止，负责调查的特遣队全员失踪。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

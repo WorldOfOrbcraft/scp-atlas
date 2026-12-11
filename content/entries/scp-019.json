@@ -1,0 +1,27 @@
+{
+ "id": "scp-019",
+ "type": "anomaly",
+ "designation": "SCP-019",
+ "name": {
+  "en": "SCP-019",
+  "zh": "SCP-019"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-019 is an unbreakable ceramic vase of apparently Classical Greek style. Small, hostile humanoid entities emerge from it at a rate that depends on temperature, disturbance and other conditions, and the entities have grown more resistant to incineration over time.",
+  "zh": "SCP-019 是一只无法破坏的陶瓷大瓶，风格看似古希腊。它会不断涌出体型较小、充满敌意的类人生物，涌出速度取决于温度、扰动及其他条件。随着时间推移，这些生物对焚烧的抵抗力逐渐增强。"
+ },
+ "body": {
+  "en": "SCP-019 is a very large ceramic vase, about 1.8 m across at the mouth and 2.4 m tall. Its style and decoration suggest it was made in Classical Greece, but dating is not conclusive because its surface cannot be broken by any known method. The object is kept upright on a grate in a reinforced room at zero degrees, and it is watched through a glass window. Periodically, small and vaguely humanoid entities emerge from it. They are fragile and flammable, but strong and hostile, and in large numbers they are a serious threat.\n\nWhen the vase is kept still and cold, about one entity emerges each hour. Extreme temperatures and sudden changes in the surroundings can alter the rate, as can objects placed inside it. Tipping or tilting the vase triggers a sudden release as if it were full, although looking inside from above reveals only darkness. The internal volume appears to be larger than the outside measurements would suggest. Other factors, such as the presence of people nearby, the weather and certain individuals, may also influence the rate of emergence.\n\nResearchers kept one entity alive for less than two days. It made continuous vocalisations, which the researchers judged to resemble ancient Greek, and it had an unstable anatomy with few internal organs. Later, the entities began to resist incineration, and the file says the monitoring teams suspect a defence mechanism. The containment plan has been reconsidered as a result, and an acid bath is being considered in place of the incinerator. The file raises the possibility that the vase is sentient.\n\nThe file is a containment record followed by a set of dated researcher notes, presented in a log format. The notes record the specimen's behaviour and the changes in the monitoring findings over time.",
+  "zh": "SCP-019 是一只非常大型的陶瓷大瓶，瓶口直径约 1.8 米，高约 2.4 米。其造型与纹饰显示它可能制作于古希腊，但由于表面无法被任何已知方式破坏，年代无法确定。该物体在零摄氏度的加固房间中，置于格栅上保持直立，并通过玻璃窗进行观察。它会周期性地涌出体型较小、外形略似人类的生物。这些生物身体脆弱且易燃，但力量很强、充满敌意，大量出现时会构成严重威胁。\n\n瓶子保持静止、低温时，大约每小时涌出一个生物。极端温度与周围环境的突然变化会改变涌出速度，放入瓶内的物体也会有同样的影响。倾斜或翻转瓶子会导致如同满溢般的大量涌出，但从上方向瓶内看去只能看到一片黑暗。其内部容积似乎大于外部测量所显示的尺寸。附近有人、天气以及某些特定个体等因素，也可能影响涌出的速度。\n\n研究人员曾让一只生物存活了不到两天。它持续发出呼声，研究人员认为其音节接近古希腊语，其身体结构不稳定，内脏器官极少。之后，生物开始抵抗焚烧，档案称监测小组怀疑这是一种防御机制。收容方案因此被重新考虑，并在考虑以酸浴取代焚化炉。档案提出，该瓶子可能具有某种意识。\n\n本档案先是收容记录，其后是一组按日期排列的研究人员笔记，采用日志形式。笔记记录了生物的行为，以及随时间推移监测结果的变化。"
+ },
+ "notes": [
+  {
+   "en": "The page gives no location of the vase, and its date of origin is only inferred from its style. The dates in the researcher notes are masked as ██/██/████. The notes' claim that the entities may indicate sentience is a hypothesis in the file, not a conclusion.",
+   "zh": "页面未给出该瓶子的位置，其年代仅依据风格推断。研究人员笔记中的日期以 ██/██/████ 形式遮蔽。笔记中提出的生物可能显示意识一说，在档案中仅为假说，并非结论。"
+  }
+ ],
+ "sources": [
+  "scp-019"
+ ]
+}

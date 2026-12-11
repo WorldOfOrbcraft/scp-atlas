@@ -1,0 +1,42 @@
+{
+ "id": "scp-031",
+ "type": "anomaly",
+ "designation": "SCP-031",
+ "name": {
+  "en": "SCP-031",
+  "zh": "SCP-031"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-031 is an amorphous organism that has spread through the plumbing and ducts of the unfinished Ryugyong Hotel in Pyongyang. Its pod-like sporocarps can take the shape of someone a victim once loved, drawing the victim in to be absorbed.",
+  "zh": "SCP-031是一种无定形生物，已蔓延至平壤柳京饭店未完工建筑的管道与通风系统中。它的孢子体能够变成受害者记忆中所爱之人的模样，将其引诱过去并加以同化。"
+ },
+ "body": {
+  "en": "SCP-031 is a mass of more than 7,500 kg that has worked its way into the maintenance infrastructure of the Ryugyong Hotel, reaching all 105 floors. Its tendrils end in sporocarps, which can appear to a subject as someone they were close to and are then used to absorb the body. The file says the brain is kept alive inside the network, and footage suggests many of these brains may still be conscious. At its peak more than three quarters of the hotel's rooms were affected.\n\nContainment depends on the building itself. Three secondary spires carry locally made disruption equipment that keeps its psychic effects from reaching people outside. Local forces decontaminate the structure with flame and chemical sprayers, but the file says this work is far behind schedule. The local government cooperates with the Foundation, provided nothing gets in the way of broader Foundation objectives.\n\nThe history runs from a 1948 recovery of a much smaller form, to the loss of the Foundation's Pyongyang site during the Korean conflict, to the object's reappearance in 1992, when construction of the hotel halted and a task force sent to investigate was lost. In 2008 the regime had windows fitted to hide the infestation, which led outsiders to expect the hotel to open. The file's appendix is a set of internal emails about a conflicting record for SCP-1427, which two teams could not verify, and it ends with a reassignment of staff.",
+  "zh": "SCP-031是一团质量超过7500千克的无定形生物，已渗入柳京饭店的维护基础设施，遍布全部105层。其触须末端是孢子体，可能会以受害者亲近之人的样貌出现，随后将其身体吸收。档案称，被吸收者的大脑会在网络中被维持存活，录像显示其中许多大脑可能仍有意识。在最严重时，饭店超过四分之三的房间都受到了感染。\n\n收容主要依靠建筑本身。三座副塔楼上装有本地制造的干扰设备，以防止其心灵作用波及外部人员。当地力量以火焰与化学喷洒设备对建筑进行去污，但档案指出，这项工作远远落后于计划。当地政府与基金会合作，但仅限于不妨碍基金会更大目标的范围内。\n\n其历史从1948年回收一个小得多的形态开始，经历朝鲜战争期间平壤站点的失守，直到1992年该物体重现：饭店施工停止，派去调查的特遣队也全部失踪。2008年，当地政权下令加装窗户以掩盖感染，这反而让外界以为饭店即将开放。档案附录收录了一组内部邮件，内容是两个团队对SCP-1427的记录互相矛盾且无法核实，最后以人员调配收尾。"
+ },
+ "places": [
+  {
+   "stated": "Ryugyong Hotel, Pyongyang",
+   "label": {
+    "en": "Ryugyong Hotel, Pyongyang",
+    "zh": "平壤柳京饭店"
+   },
+   "position": [
+    125.763,
+    39.02
+   ],
+   "precision": "site",
+   "country": "North Korea",
+   "sources": [
+    "scp-031"
+   ]
+  }
+ ],
+ "related": [
+  "scp-1427"
+ ],
+ "sources": [
+  "scp-031"
+ ]
+}

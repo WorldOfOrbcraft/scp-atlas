@@ -1,0 +1,52 @@
+{
+ "id": "scp-3000",
+ "type": "anomaly",
+ "designation": "SCP-3000",
+ "name": {
+  "en": "SCP-3000 (\"Anantashesha\")",
+  "zh": "SCP-3000（“阿难多舍沙”）"
+ },
+ "objectClass": "Thaumiel",
+ "summary": {
+  "en": "SCP-3000 is a vast, eel-like cognitohazardous entity whose body lies mostly beneath the Bay of Bengal. Perceiving it causes severe mental harm, and the grey compound it secretes, Y-909, is collected under the Atzak Protocol for use in Foundation amnestics.",
+  "zh": "SCP-3000是一条巨大的鳗鲡状认知危害实体，身体大部分位于孟加拉湾海底。感知它会造成严重的精神伤害；它分泌的灰色化合物Y-909依“阿扎克协议”定期采集，用于基金会的记忆消除药剂。"
+ },
+ "body": {
+  "en": "SCP-3000 is a sedentary creature that lies mostly in and around the Ganges Fan, below the Bay of Bengal. Its full length is unknown and is estimated at hundreds of kilometres. It moves its head mainly to feed or to respond to stimuli, but it can strike quickly at prey. While digesting, it releases a thick grey compound, Y-909, through its skin.\n\nThe entity is a Class VIII cognitohazard. Anyone who looks at it, and some who are merely nearby, suffer headaches, paranoia, fear and changes to their memories. The entry includes a dive log from the first deep-sea contact, in which the divers lost their sense of identity and call signs, one diver was taken by the entity, and the others were recalled or lost contact. Anyone exposed is held in containment indefinitely, because there is no known cure.\n\nThe entity was discovered in 1971, after two fishing boats and their crews went missing off the Indian coast. Foundation searches found the boats and an unknown mass far below the Bay. The area was quarantined, naval patrols were set up, and containment procedures followed in 1972. The Atzak Protocol, adapted in 1998, governs the way Y-909 is collected from the entity by a submarine's divers and forbids anyone to leave the vessel without authorisation.\n\nThe compound is important because several Foundation amnestics now include a refined Y-909, which reduces side-effects and intrusive memories and slows the decay of the drugs. The protocol is therefore strategically important, since no synthetic version is known. The entry is Level 5 classified, and parts of the protocol, the procedures and the psychological records are redacted.",
+  "zh": "SCP-3000是一个几乎不移动的生物，大部分身体位于孟加拉湾之下的恒河扇形海底沉积体（Ganges Fan）及其周围。它的全长尚不明确，推测有数百千米。它主要靠移动头部进食或回应刺激，但能迅速攻击猎物。消化期间，它会通过皮肤分泌一层粘稠的灰色物质Y-909。\n\n该实体属于Class VIII认知危害级别。任何直视它的人，以及部分在附近的人员，都会出现头痛、偏执、恐慌和记忆丧失或错乱等症状。条目收录了首次深海接触时的潜水记录：潜水员们逐渐失去身份认同与呼号，一名潜水员被实体吞没，其余人员则被召回或失去联络。所有接触者都会被无限期收容，因为目前没有已知的治疗方法。\n\n该实体于1971年被发现，起因是两艘渔船及其船员在印度沿岸附近失踪。基金会的搜索找到了渔船，并在孟加拉湾深处发现一团未知的巨大物体。该区域随即被隔离，设立了海军巡逻，并于1972年制定收容程序。“阿扎克协议”于1998年修订，规范了如何由潜艇上的潜水员采集Y-909，并禁止未经授权的人员离开船只。\n\n此物质之所以重要，是因为基金会的多种记忆消除药剂现已采用精炼的Y-909，它能减少副作用和侵入性记忆，并延长药剂的保存期。由于目前尚未发现人工合成的替代品，该协议具有重要的战略意义。本条目为五级机密，协议、流程与心理记录的部分内容已被遮蔽。"
+ },
+ "places": [
+  {
+   "stated": "Bay of Bengal",
+   "label": {
+    "en": "Bay of Bengal",
+    "zh": "孟加拉湾"
+   },
+   "position": [
+    88,
+    15
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-3000"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-151"
+ ],
+ "notes": [
+  {
+   "en": "The page places the quarantined area as roughly 300 km across beneath the Bay of Bengal, and the leading section in the Ganges Fan; the point given is a central point of the Bay. Site-151 is listed as the responsible site and as the processing site.",
+   "zh": "页面称隔离区约为直径300千米，位于孟加拉湾之下，前端位于恒河扇形海底沉积体；此处标注点为孟加拉湾的中心点。Site-151为负责站点，也是处理站点。"
+  },
+  {
+   "en": "The page's dive log contains a diver's death and some names and call signs; these are summarised only in general terms here.",
+   "zh": "页面的潜水记录中有潜水员死亡及若干人员的姓名与呼号，此处仅概括描述。"
+  }
+ ],
+ "sources": [
+  "scp-3000"
+ ]
+}

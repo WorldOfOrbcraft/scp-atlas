@@ -1,0 +1,27 @@
+{
+ "id": "scp-096",
+ "type": "anomaly",
+ "designation": "SCP-096",
+ "name": {
+  "en": "SCP-096",
+  "zh": "SCP-096"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-096 is a pale humanoid creature that is usually docile but becomes pursuit-driven once anyone sees its face, including in photographs or video. It is held in a sealed steel cell, and the file records an approved termination order.",
+  "zh": "SCP-096 是一种皮肤苍白的人形生物，平时温顺，但只要有人看到它的脸（包括照片和影像），它便会开始追杀此人。它被关在密封的钢制囚室中，文件记载已批准对其执行终止命令。"
+ },
+ "body": {
+  "en": "SCP-096 is a humanoid roughly 2.4 metres tall, with a thin frame, unusually long arms, depigmented skin and a jaw that opens far wider than a human's. It is not regarded as sapient. Most of the time it paces its cell, but if anyone views its face, directly or through a recording, it becomes distressed and then runs at that person, who is then designated SCP-096-1. Artistic depictions do not trigger this response. Documented speeds reach at least 35 km/h, and nothing tested has slowed it. The attack ends with the viewer's death, and the file says no trace of them has ever been found.\n\nContainment is a 5-metre airtight steel cube. It is checked weekly for cracks, and cameras and optical tools are forbidden inside. Staff rely on pressure sensors and laser detectors to confirm where it is. Any photograph, video or recording of it requires approval from named officials. Because a single viewing could start a chain of breaches, the disclosure of Foundation secrets and civilian deaths, retrieval is ranked the highest priority.\n\nThe file includes a transcript of an interview with a former retrieval commander. His team approached the creature in sub-zero cold, where it was naked and did not shiver. A squad member saw its face and was killed. The team fired heavily, including with an anti-tank weapon, with little effect; a bag placed over its head finally made it sit down. The interviewer asked for termination, and the file records that the order was approved.",
+  "zh": "SCP-096 是一种身高约 2.4 米的人形生物。它身形消瘦，手臂异常修长，皮肤没有色素，下颌能张开到人类的数倍。文件认为它不具备智慧。平时它大多在囚室中踱步，但只要有人看到它的脸，无论是亲眼所见、录像还是照片，它便会陷入剧烈的痛苦，随后向此人（被称为 SCP-096-1）冲去。艺术作品中的形象不会引发这一反应。它的速度至少可达每小时 35 公里，目前没有任何材料或方法能够阻挡它。每次袭击都以观看者死亡告终，且从未找到遗留的痕迹。\n\n收容于 5 米见方的密封钢制立方体中，每周检查有无裂缝或孔洞。囚室内禁止设置摄像设备或任何光学仪器，人员依靠压力传感器和激光探测器确认其位置。任何关于它的照片、影像或录音都需要获得指定负责人的批准。由于一次观看就可能引发连锁失控，包括基金会机密泄露和平民伤亡，取回该物体被列为最高优先级。\n\n文件收录了一名前取回行动指挥官的访谈记录。他的小队在零下的低温中接近它，而它赤身裸体却不发抖。一名队员看到了它的脸，随后遇害。小队猛烈开火，甚至使用了反坦克武器，却收效甚微；最终是用袋子罩住它的头，它才坐了下来。访谈者提出终止请求，文件记载终止命令已获批准。"
+ },
+ "notes": [
+  {
+   "en": "The location, the dates and several names are redacted, and the page does not say where the creature's natural habitat is.",
+   "zh": "文件中的地点、日期及若干人员姓名均已涂黑，且未说明该生物的原生栖息地。"
+  }
+ ],
+ "sources": [
+  "scp-096"
+ ]
+}

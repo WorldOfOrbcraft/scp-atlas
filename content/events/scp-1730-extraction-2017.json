@@ -1,0 +1,50 @@
+{
+ "id": "scp-1730-extraction-2017",
+ "kind": "operation",
+ "title": {
+  "en": "Extraction operations and reclassification",
+  "zh": "撤离行动与重新归类"
+ },
+ "summary": {
+  "en": "Mobile Task Forces were sent to the complex in May 2017 for extraction; the complex was reclassified as Neutralized in June 2017 after the events of a later addendum.",
+  "zh": "2017年5月，特遣队被派往建筑群执行撤离任务；2017年6月，在后续附录所述事件之后，该建筑群被重新归类为已中和。"
+ },
+ "date": {
+  "from": 2017,
+  "to": 2017,
+  "stated": "05/15/2017 – 06/22/2017"
+ },
+ "place": {
+  "stated": "Big Bend Ranch State Park, TX, USA",
+  "label": {
+   "en": "Big Bend Ranch State Park, Texas",
+   "zh": "德克萨斯州大弯牧场州立公园"
+  },
+  "position": [
+   -104,
+   29.6
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-1730"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-1730",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-1730",
+   "says": {
+    "en": "The containment updates date the activation of two task forces to 15 May 2017 and the reclassification to 22 June 2017.",
+    "zh": "收容更新记录显示，两支特遣队于2017年5月15日启动，建筑群于2017年6月22日被重新归类。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

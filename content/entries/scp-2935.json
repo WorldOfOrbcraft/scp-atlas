@@ -1,0 +1,45 @@
+{
+ "id": "scp-2935",
+ "type": "anomaly",
+ "designation": "SCP-2935",
+ "name": {
+  "en": "SCP-2935 (\"O, Death\")",
+  "zh": "SCP-2935（“哦，死亡”）"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-2935 is a space-time anomaly in a limestone cave beneath a cemetery in Indiana. It leads to a replica of Earth in 2016 in which all life ended on 20 April 2016, and the cave entrance is sealed with concrete.",
+  "zh": "SCP-2935是位于印第安纳州一处墓地之下石灰岩洞穴中的时空异常。它通向一个2016年的复制地球，那里所有生命都已于2016年4月20日终结。洞口已用混凝土封死。"
+ },
+ "body": {
+  "en": "SCP-2935 is a space-time anomaly located in a cave of limestone below a graveyard close to Joppa, Indiana. Through it lies a near-exact copy of Earth in 2016, except that every living thing there, including machines and computers, ended within the same hours on 20 April 2016. The cause is unknown. The opening has been closed off with concrete, and entry is banned.\n\nThe anomaly was discovered on 28 April 2016, when Foundation communications staff picked up a distorted signal that was traced to the Joppa area. The source turned out to be an automated emergency broadcast from a Foundation site inside the replica world, which had been repeating since 20 April and ordered citizens to stay indoors. Task forces then explored the replica world over four missions.\n\nThe exploration logs describe bodies seated at tables with food that had not decayed, a television still showing a date, roads full of stopped vehicles, and aircraft wrecks. The first team noticed that the land had no birds, insects or traffic noise. A larger recovery team reached the replica's Site-81, found its staff dead at their posts, and tried to understand why its lockdown had been triggered by a failed vital-signs check. Some staff logs were also recovered, and the replica's own Foundation seems to have been unable to respond.\n\nThe entry is organised as a discovery account followed by addenda: the mission logs, and a list of artefacts and information recovered, which is held in a separate addendum. The team's uncertainty about what it had seen is stated clearly, and the page leaves the cause of the replica's collapse unexplained.",
+  "zh": "SCP-2935是位于印第安纳州乔帕（Joppa）附近一处墓地之下石灰岩洞穴中的时空异常。穿过它，是一个几乎完全相同的2016年地球复制品，只是那里的所有生命，包括机器和计算机，都于2016年4月20日的同一段时间内终结。原因不明。洞口已用混凝土封住，禁止进入。\n\n该异常发现于2016年4月28日，当时基金会通讯人员接收到一段失真的讯号，追踪显示其来自乔帕一带。讯号源头是复制世界里一座基金会站点发出的自动紧急广播，自4月20日起不断重复，命令市民留在室内。随后，特遣队分四次任务探索了这个复制世界。\n\n探索记录描述了：桌旁的尸体与没有腐烂的食物、仍在播放日期的电视、堵塞的公路上停驻的车辆，以及飞机残骸。第一支小队注意到当地没有鸟、昆虫或车辆的声音。规模更大的回收队抵达复制品中的Site-81，发现员工已死在各自的岗位上，并试图弄清其封锁为何因生命体征检查失败而被触发。部分员工记录也被回收，而复制品中的基金会似乎无法做出任何回应。\n\n条目以发现经过为主，随后是附录：任务记录，以及另一份附录中的遗物与情报清单。小队对所见事物的不确定性被明确写出，页面也未解释复制世界崩溃的原因。"
+ },
+ "places": [
+  {
+   "stated": "Joppa, Indiana",
+   "label": {
+    "en": "Indiana",
+    "zh": "印第安纳州"
+   },
+   "position": [
+    -86.28,
+    39.9
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-2935"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page places the cave near Joppa, Indiana, an unincorporated area near US Interstate 70. The point is a central point of the state, because the page does not give coordinates for Joppa. The page's replica Site-81 and the real Indiana locations it mentions are not placed separately.",
+   "zh": "页面称洞穴位于印第安纳州乔帕附近，靠近美国70号州际公路，该地为非建制社区。因页面未给出乔帕的坐标，此处标注点为该州的中心点。页面中复制世界的Site-81及其提及的其他印第安纳地点未另行标注。"
+  }
+ ],
+ "sources": [
+  "scp-2935"
+ ]
+}

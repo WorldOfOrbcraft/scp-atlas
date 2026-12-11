@@ -1,0 +1,19 @@
+{
+ "id": "goi-parawatch",
+ "type": "group",
+ "name": {
+  "en": "Parawatch",
+  "zh": "超常观察网"
+ },
+ "summary": {
+  "en": "An online forum where conspiracy theorists, paranormal fans and amateur writers post stories of supposed encounters. It has no real knowledge of the Veil or the Foundation, and the Foundation leaves it running because it misleads other investigations.",
+  "zh": "一个由阴谋论者、超自然爱好者与业余作者组成的网络论坛，发布所谓的超自然遭遇故事。它对帷幕与基金会一无所知，基金会暂任其运作，因为它能误导其他针对异常的调查。"
+ },
+ "body": {
+  "en": "Parawatch (GoI-1109) is a web forum on the internet. Its members, who include conspiracy theorists, paranormal fans and amateur writers, aim to investigate and expose anomalous phenomena. Most of its output is short stories posted on the forum that describe encounters, historical cases and unusual events reported by its users.\n\nIts users are spread across many places and there is little central coordination, which limits the group's influence. It has no real understanding of anomalies, the Veil or the Foundation's existence. Its low public profile means it poses little risk to the Veil.\n\nThe Foundation has chosen to leave the forum running, because the misinformation it spreads can lead other investigations into the anomalous astray.",
+  "zh": "超常观察网（Parawatch，GoI-1109）是一个由阴谋论者、超自然爱好者与业余作者组成的网络论坛，目的在于调查并揭露异常现象。论坛上的内容主要是短篇故事，讲述用户的超自然遭遇、历史案例以及各种不寻常的经历。\n\n其用户分散各地，缺乏统一协调，因此该组织的实际影响有限。它对异常、帷幕以及基金会的存在一无所知，公众知名度又低，因而对帷幕几乎不构成威胁。\n\n基金会目前任由该论坛继续运作，因为它散布的错误信息能够把其他针对异常的调查引入歧途。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

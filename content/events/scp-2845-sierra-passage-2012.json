@@ -1,0 +1,50 @@
+{
+ "id": "scp-2845-sierra-passage-2012",
+ "kind": "incident",
+ "title": {
+  "en": "Passage through the Sierra Nevada",
+  "zh": "穿越内华达山脉"
+ },
+ "summary": {
+  "en": "SCP-2845 cut a passage through the Sierra Nevada under heavy bombardment during early January 2012, on its way to a containment area.",
+  "zh": "2012年1月初，SCP-2845在猛烈炮击下穿越内华达山脉，前往预定的收容区域。"
+ },
+ "date": {
+  "from": 2012,
+  "to": 2012,
+  "stated": "January 1st – 14th, 2012"
+ },
+ "place": {
+  "stated": "Sierra Nevada Mountains",
+  "label": {
+   "en": "Sierra Nevada",
+   "zh": "内华达山脉"
+  },
+  "position": [
+   -119,
+   37.5
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-2845"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-2845",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-2845",
+   "says": {
+    "en": "The page's timeline states that SCP-2845 carved a passage through the Sierra Nevada between 1 and 14 January 2012 under heavy bombardment.",
+    "zh": "页面的时间线称，2012年1月1日至14日间SCP-2845在猛烈炮击下开辟了穿越内华达山脉的通道。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

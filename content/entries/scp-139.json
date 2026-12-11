@@ -1,0 +1,97 @@
+{
+ "id": "scp-139",
+ "type": "anomaly",
+ "designation": "SCP-139",
+ "name": {
+  "en": "SCP-139",
+  "zh": "SCP-139"
+ },
+ "objectClass": "eparch",
+ "summary": {
+  "en": "SCP-139 is the 1978 disappearance of Lucian Saxe, a former Foundation security specialist who had advised Site-97 on reanimation methods. The case was never solved, and the entry is kept open as a cold case.",
+  "zh": "SCP-139记录了前基金会安保专家卢西安·萨克斯（Lucian Saxe）于1978年的失踪事件。此人曾就复苏方法为Site-97提供咨询。案件从未破获，目前仍作为悬案保留。"
+ },
+ "body": {
+  "en": "SCP-139 is the case of Lucian Saxe, a former security specialist who had consulted for Site-97 on esoteric reanimation methods. On 5 March 1978, Saxe spent a shift making dozens of database searches on thaumaturgy, ley-line activity and ritual techniques, which was out of character and led sensor agents to follow up. That night Saxe left home on foot and was not seen by the Foundation again.\n\nThe trail runs through Topeka, Kansas, Salt Lake City, Utah, Lubbock, Texas and finally Tucson, Arizona. A letter removed from the mail in Tucson on 4 April is quoted in the entry. It expresses hostility toward the Foundation's surveillance and says the writer has gone where the Foundation cannot follow. The last public sighting is a police report from Tucson filed on 3 April 1978.\n\nNeither Saxe's whereabouts nor a body was found for years. In 1993, a structural failure at Site-97 revealed a sealed air-pocket in the foundation, containing a decayed body of Saxe's height and build, a Foundation keycard with its ID scratched out, a forbidden ritual text and a ley-line map with a circle drawn near Tucson. The death is believed to have come from dehydration after several days in the enclosure. A concealed chamber also held a large number of human eyes, arranged to watch the occupant from every side.\n\nThe entry is an investigation file: a timeline, a set of footnotes, a letter and an addendum on the 1993 excavation. The footnotes note that the case has gone cold, that the records end after April 1978 in a way that is itself treated as an infohazard, and that no sensitive employment data was found to have leaked.",
+  "zh": "SCP-139记录了卢西安·萨克斯的案件。此人曾是安保专家，为Site-97的超自然复苏方法提供咨询。1978年3月5日，萨克斯在一个班次中进行了数十次数据库检索，内容涉及法术、龙脉活动和仪式技术，与其平时的工作风格明显不同，于是感应特工对其展开跟进。当晚萨克斯步行离开住所，此后再未被基金会看到。\n\n线索经过堪萨斯州托皮卡、犹他州盐湖城、德克萨斯州拉伯克，最后到达亚利桑那州图森。4月初在图森邮件中被截获的一封信件在条目中有所引述，信中对基金会的监视表示敌意，并称写信者已前往基金会无法追踪的地方。最后一次公开目击是1978年4月3日图森警方提交的一份报告。\n\n多年来，萨克斯的下落和遗体都未找到。1993年，Site-97的一次结构事故揭露了地基中一个密封的空腔，其中有一具腐烂尸体，身高和体型与萨克斯相符，还有一张基金会门禁卡（编号被划去）、一份被禁止的仪式文本，以及一张标有龙脉节点的地图，图上一个圆圈标示在图森附近。死因被认为是在密闭空间中被困数日后脱水。另有一处隐藏的空间中存放着大量人眼，其排列方式可以从各个方向注视空间中的人。\n\n本条目是一份调查档案，包括时间线、脚注、信件，以及关于1993年挖掘的附录。脚注指出该案已成悬案，记录在1978年4月之后中断，而这种中断本身被视为信息危害，并称未发现与萨克斯任职相关的敏感数据泄露。"
+ },
+ "places": [
+  {
+   "stated": "Topeka, Kansas",
+   "label": {
+    "en": "Topeka, Kansas",
+    "zh": "堪萨斯州托皮卡"
+   },
+   "position": [
+    -95.678,
+    39.056
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-139"
+   ]
+  },
+  {
+   "stated": "Salt Lake City, Utah",
+   "label": {
+    "en": "Salt Lake City, Utah",
+    "zh": "犹他州盐湖城"
+   },
+   "position": [
+    -111.891,
+    40.761
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-139"
+   ]
+  },
+  {
+   "stated": "Lubbock, Texas",
+   "label": {
+    "en": "Lubbock, Texas",
+    "zh": "德克萨斯州拉伯克"
+   },
+   "position": [
+    -101.855,
+    33.578
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-139"
+   ]
+  },
+  {
+   "stated": "Tucson, Arizona",
+   "label": {
+    "en": "Tucson, Arizona",
+    "zh": "亚利桑那州图森"
+   },
+   "position": [
+    -110.974,
+    32.222
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-139"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The header gives the class as 'eparch' and the disruption class as 'dark'; the object class here is taken as the page gives it. Containment is marked as suspended.",
+   "zh": "页面标题给出的类别为“eparch”，干扰等级为“dark”；此处的物件等级依页面原文记录。收容状态标注为已暂停。"
+  },
+  {
+   "en": "The page mentions Saxe's residence in suburban Albany but does not give the state, so it is not placed. The location of Site-97 is not given.",
+   "zh": "页面提及萨克斯住在奥尔巴尼郊区，但未给出所在州，故未标注。页面也未给出Site-97的位置。"
+  }
+ ],
+ "sources": [
+  "scp-139"
+ ]
+}

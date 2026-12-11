@@ -1,0 +1,45 @@
+{
+ "id": "scp-064",
+ "type": "anomaly",
+ "designation": "SCP-064",
+ "name": {
+  "en": "SCP-064",
+  "zh": "SCP-064"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-064 is an ordinary-looking brick that multiplies when left on soft earth, building a large, stable brick structure. Its growth stops once it touches a significant obstacle, and it decays if the original brick is removed for too long.",
+  "zh": "SCP-064 是一块外观普通的砖，放置在松软的土地上时会不断增殖，逐步建成一座大型而稳定的砖结构。一旦接触到较大的障碍物，增长便会停止；若原始的砖被移走过久，整个结构便会开始崩解。"
+ },
+ "body": {
+  "en": "SCP-064 is a small earthenware brick, weighing about 1.6 kg and similar to common building brick. When it sits on a flat stretch of soft earth, fine silicon fibres appear in its shape, then fill with soil until the new brick has full mass. A single new brick takes roughly seventy minutes under the best soil conditions. Given enough open ground, the growth forms a large, interlocking brick structure with floors and ceilings, which the file suggests could eventually become a star-shaped form over ten kilometres across.\n\nThe growth depends on the original brick staying attached. Removing it causes the secondary bricks to crumble to dust, and replacing it within twenty minutes stops the decay. After that threshold the process is irreversible. Growth is also permanently halted by any solid object above a set mass that touches the structure. The file notes that the structure is oriented to a fixed set of compass directions, and that the original brick always sits at the northernmost point of the lowest level.\n\nThe object was discovered by chance when a satellite operator noticed a structure growing on a high plateau in the Andes. Field teams identified the original brick by its colour, since the secondary bricks carry more iron oxide from the local soil. The file describes an ongoing excavation of the original site to determine the structure's origin.\n\nThe file is an encyclopaedia-style entry, with a containment section that sets out a research aim to model the growth pattern and test it in other soils and climates. Proposed test sites are named in the containment section, but they are not places where the object was found.",
+  "zh": "SCP-064 是一块小型陶制砖，重约 1.6 千克，与常见建筑用砖相似。它放置在平坦的松软土地上时，会先在其形状中出现细密的硅纤维，随后纤维被土壤填满并凝固，直至新砖达到完整的质量。在最理想的土壤条件下，形成一块新砖约需七十分钟。如果有足够大的空地，增殖会形成一座由砖块彼此咬合的大型结构，其中包括楼板与天花板。档案推测，这一结构最终可能形成直径超过十公里的星形构造。\n\n增殖依赖于原始砖保持相连。一旦移走原始砖，次生的砖会碎裂成粉尘；若在二十分钟内放回，则会停止崩解。超过这一时限后，此过程便不可逆转。另外，若结构接触到超过一定质量的固体物体，增殖也会永久停止。档案指出，整个结构朝向固定的几个方位，而原始砖总是位于最底层的最北端。\n\n该物体是偶然被发现的：卫星操作员注意到安第斯山脉一处高原上有结构在生长。野外小组通过颜色识别出原始砖，因为次生的砖含有更多取自当地土壤的氧化铁。档案称，目前正在对原始遗址进行发掘，以查明该结构的来源。\n\n本档案为百科式条目。收容部分提出的研究目标是建立增殖模式的数学模型，并在其他土壤与气候条件下进行测试。收容部分列出了若干拟定试验地点，但这些地点并非该物体被发现之处。"
+ },
+ "places": [
+  {
+   "stated": "an elevated plateau in the Andes mountains",
+   "label": {
+    "en": "Andean plateau",
+    "zh": "安第斯山脉高原"
+   },
+   "position": [
+    -68.5,
+    -17
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-064"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page says the structure was found on an elevated plateau in the Andes, but does not name a country, so the point is placed in the plateau region and the country is left null. The current location of the object is classified. The Gobi Desert, the Australian Outback and salt flats are named only as possible test sites, and are not placed.",
+   "zh": "页面称该结构被发现于安第斯山脉的一处高原，但未指明国家，因此该点仅标注到高原区域，国家字段留空。该物体的现址已列为机密。戈壁沙漠、澳大利亚内陆及盐沼仅作为拟定试验地点被提及，未标注为地点。"
+  }
+ ],
+ "sources": [
+  "scp-064"
+ ]
+}

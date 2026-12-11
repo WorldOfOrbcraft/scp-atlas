@@ -1,0 +1,38 @@
+{
+ "id": "scp-5000",
+ "type": "anomaly",
+ "designation": "SCP-5000",
+ "name": {
+  "en": "SCP-5000",
+  "zh": "SCP-5000"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-5000 is a broken mechanical suit, named an \"Absolute Exclusion Harness\", that now serves only to store files. Its archive is a first-person journal of a technician who survived the collapse of the Foundation's exclusionary sites and the Foundation's declared war on humanity.",
+  "zh": "SCP-5000是一套已失去功能的机械装甲，内部铭文称其为“绝对排除挽具”，目前仅能存储文件。其档案是一名技术员的第一人称日记，他在基金会排除性站点崩溃、基金会对人类宣战的事件中幸存下来。"
+ },
+ "body": {
+  "en": "Its internal schematics name the device an Absolute Exclusion Harness, a Foundation design, and the suit no longer works as designed. It was once believed to have protected its occupant through several anomalous functions, but past damage has reduced it to basic file storage. It came into being in a burst of light in the holding room of another SCP at Site-62C, containing a corpse genetically identical to a Foundation employee. Mnestic therapy has confirmed that the employee has no memory of the events in the archive.\n\nThe archive is the diary of a technician who escaped from an exclusionary site after a task force attacked it, and who survived inside the harness. The diary records the attack, the journey to Site-19, and the Foundation's later message to the world that its mission had changed to the extermination of humanity. Downloaded news footage and recovered reports describe anomalies being released or used in the chaos, though the diarist cannot verify the causes or the order of events.\n\nThe account is first-person and often unreliable: the diarist admits memory gaps, deleted files and fragments of recordings they cannot explain. The later entries describe a long and dangerous journey, the decay of the world outside, and a briefcase the diarist feels bound to deliver to SCP-579. The final entries record arrival at Site-19, whose security is in disrepair.\n\nThe entry presents the archive's claims as recovered material, not as established fact. The archive also includes a timeline attributed to stolen database access, which is discussed as a record rather than a verified account.",
+  "zh": "SCP-5000是一套已失去功能的机械装甲，其内部结构图将其称为由基金会设计的“绝对排除挽具”。它曾被认为能凭借若干异常功能保护使用者，但过去的损伤使它只剩下基础的文件存储功能。它首次出现时，是在Site-62C另一个SCP的收容室中以一道光闪现，内有一具与某名基金会员工基因相同的尸体。据记忆疗法的检查，该员工对档案中的事件毫无记忆。\n\n档案是一名技术员的日记。他在一支特遣队袭击排除性站点后逃出，并在挽具中存活下来。日记记录了袭击、前往Site-19的旅程，以及基金会此后向全世界发出的消息，称其任务已改为消灭人类。下载的新闻影像和回收的报告描述了混乱中被释放或使用的异常，但日记作者无法核实其原因或事件顺序。\n\n这份记录以第一人称写成，且常有不可靠之处：作者承认自己有记忆空白，档案中有被删除的文件，还有无法解释的录音片段。后期的记录描述了漫长而危险的旅程、外部世界的衰败，以及作者感到必须送往SCP-579的一个公文包。最后的记录显示他抵达了Site-19，那里的安保已经损坏。\n\n条目将档案中的说法视为回收材料，而非已证实的事实。档案还包括一份据称通过窃取数据库权限整理的时间线，本条目将其作为记录加以讨论，而非经证实的叙述。"
+ },
+ "heldAt": [
+  "site-22"
+ ],
+ "related": [
+  "scp-579",
+  "scp-610"
+ ],
+ "notes": [
+  {
+   "en": "The archive mentions many real places (for example Paris, London, New York, Delhi and Trosa in Sweden) as scenes of other anomalies' actions in the chaos. These are not attributed to SCP-5000 itself, so no places are given for it.",
+   "zh": "档案中提到许多真实地点（例如巴黎、伦敦、纽约、德里和瑞典的特罗萨），它们是其他异常在混乱中行动的场景。这些地点并不归于SCP-5000本身，故此处未给出地点。"
+  },
+  {
+   "en": "Site-62C, Site-19, Site-06 and Site-22 are fictional Foundation facilities and are not placed. The page states that the suit is kept in a storage unit at Site-22.",
+   "zh": "Site-62C、Site-19、Site-06和Site-22均为虚构的基金会设施，未予标注。页面称该装甲保存于Site-22的一个储藏单元中。"
+  }
+ ],
+ "sources": [
+  "scp-5000"
+ ]
+}

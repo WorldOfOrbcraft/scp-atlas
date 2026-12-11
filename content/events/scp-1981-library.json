@@ -1,0 +1,50 @@
+{
+ "id": "scp-1981-library",
+ "kind": "discovery",
+ "title": {
+  "en": "Tape found at the Reagan library",
+  "zh": "录像带在里根图书馆被发现"
+ },
+ "summary": {
+  "en": "A filing clerk found the tape at the Ronald Reagan Presidential Library in 1991. After a police inquiry, the Foundation took it over.",
+  "zh": "1991年，一名档案管理员在罗纳德·里根总统图书馆发现该录像带，警方介入调查后，基金会接管了它。"
+ },
+ "date": {
+  "from": 1991,
+  "to": 1991,
+  "stated": "1991"
+ },
+ "place": {
+  "stated": "Ronald Reagan Presidential Library",
+  "label": {
+   "en": "Ronald Reagan Presidential Library",
+   "zh": "罗纳德·里根总统图书馆"
+  },
+  "position": [
+   -118.796,
+   34.254
+  ],
+  "precision": "site",
+  "country": "United States of America",
+  "sources": [
+   "scp-1981"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-1981",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-1981",
+   "says": {
+    "en": "The file says a filing clerk at the library found the tape in 1991 and alerted police, and that the Foundation then took it over.",
+    "zh": "档案称，图书馆的一名档案管理员于1991年发现该录像带并报警，之后基金会接管了它。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-186-battle",
+ "kind": "incident",
+ "title": {
+  "en": "Battle of Königsberg Forest",
+  "zh": "柯尼斯堡森林战役"
+ },
+ "summary": {
+  "en": "German and Russian forces fought in a forest northeast of Königsberg in July and August 1917 using anomalous weapons, and nearly everyone involved was killed or incapacitated.",
+  "zh": "1917年7月至8月，德军与俄军在柯尼斯堡东北的一片森林中交战，双方使用了异常武器，参战者几乎全部死亡或失去行动能力。"
+ },
+ "date": {
+  "from": 1917,
+  "to": 1917,
+  "stated": "July–August 1917"
+ },
+ "place": {
+  "stated": "about 90 km northeast of Königsberg",
+  "label": {
+   "en": "Königsberg Forest",
+   "zh": "柯尼斯堡森林"
+  },
+  "position": [
+   21.45,
+   55.25
+  ],
+  "precision": "region",
+  "country": "Lithuania",
+  "sources": [
+   "scp-186"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-186",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-186",
+   "says": {
+    "en": "The file says the engagement took place in a wooded area roughly 90 km northeast of Königsberg in July and August 1917, and that both sides used anomalous weapons.",
+    "zh": "档案称，这场战斗发生在柯尼斯堡东北约90公里的林地，时间为1917年7月至8月，交战双方都使用了异常武器。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

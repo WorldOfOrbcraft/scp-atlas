@@ -1,0 +1,45 @@
+{
+ "id": "scp-143",
+ "type": "anomaly",
+ "designation": "SCP-143",
+ "name": {
+  "en": "SCP-143",
+  "zh": "SCP-143"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-143 is a plantation of 300 cherry-like trees whose translucent petals and wood are harder than most known materials. The petals are shed twice a year, and their edges and the wind around the grove are dangerous.",
+  "zh": "SCP-143 是一片由 300 棵樱花状树木组成的人工林。它们的花瓣半透明，木材和花瓣都比大多数已知材料坚硬。花瓣每年脱落两次，锋利的花瓣边缘以及林间的风都具有危险性。"
+ },
+ "body": {
+  "en": "SCP-143 is a plantation of about 300 trees that look like Japanese cherry. The trees bear no fruit and can be propagated only by cutting saplings from older trees. Their petals are pale pink, slightly translucent and sharp enough to cut flesh, and the wood has a pale grey tone and a very smooth grain. Both materials are harder than most natural or manufactured substances and withstand very high heat, yet they remain flexible. They can be fused only at very high temperatures, and they are valued for armour, shielding and weapons.\n\nThe trees were grown on the site from saplings taken from a family of traditional swordsmiths in Japan, who had kept a grove of the same trees for generations. The Foundation learned how to cut and shape the wood and petals from them. The original grove is still in Japan, under government ownership, and the government denies that it exists.\n\nThe grove is contained in a valley near a biological research area, with a wide public exclusion zone and watering twice a day. Staff must not enter without senior clearance or stand under the trees without protection. Petals fall twice a year, and collection is allowed only after the shedding ends. The file includes an account of staff who were killed during a day of wind that blew petals from the trees, and whose remains could be recovered only after the wind had died down.\n\nThe file is a containment record, a short description of the trees and materials, a history note and a document account. It is short and does not include a full testing log, which the containment section refers to but which is not reproduced on this page.",
+  "zh": "SCP-143 是一片约 300 棵树木组成的人工林，外形类似日本樱花。这些树不结果，只能通过从老树上剪下的幼苗进行无性繁殖。它们的花瓣呈淡粉色，略带透明，锋利到足以割伤皮肉；木材为浅灰色，纹理极为光滑。两种材料都比大多数天然或人造物质更坚硬，能承受极高温度，却仍具有韧性。它们只有在极高温下才能熔接在一起，因而被视为制作盔甲、屏蔽材料与武器的珍贵材料。\n\n树木是以幼苗在本地培育而成的，幼苗取自日本一个世代以打铁锻剑为业的家族，该家族也保存着同种树木的林地。基金会从该家族学会了切割与加工木材和花瓣的技术。原始林地仍在日本，由政府持有，而日本政府否认其存在。\n\n林地位于一处与生物研究区相邻的山谷中，周围设有大范围的公众禁入区，并每天浇水两次。未经高级权限，工作人员不得进入，也不得在无防护的情况下站在树下。花瓣每年脱落两次，只有在脱落结束后才允许采集。档案中有一段记述：一天中，风吹落了大量花瓣，数名工作人员因此死亡，待风停后才能回收遗体。\n\n本档案包括收容记录、对树木与材料的简要说明、历史说明以及一份文件摘录。收容部分提到了测试记录，但本页未收录完整的测试日志。"
+ },
+ "places": [
+  {
+   "stated": "Nara Prefecture, Japan",
+   "label": {
+    "en": "Nara Prefecture",
+    "zh": "奈良县"
+   },
+   "position": [
+    135.83,
+    34.3
+   ],
+   "precision": "region",
+   "country": "Japan",
+   "sources": [
+    "scp-143"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page places the containment valley next to Bio-Research Area-12, but does not say the trees are held inside that facility, so no facility is listed as holding it. The saplings are said to come from parent trees in Nara Prefecture, and the place is the prefecture as a whole. The date on which the Foundation obtained the saplings is not clearly stated, so no dated event is given.",
+   "zh": "页面称收容山谷位于生物研究区 12 号的邻近处，但未说明树木存放于该设施之内，因此未将该设施列为收容地点。幼苗取自奈良县的母树，地点按县一级标注。基金会获取幼苗的确切日期未明确说明，因此未列入有日期的事件。"
+  }
+ ],
+ "sources": [
+  "scp-143"
+ ]
+}

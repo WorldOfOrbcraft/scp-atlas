@@ -1,0 +1,49 @@
+{
+ "id": "scp-2264",
+ "type": "anomaly",
+ "designation": "SCP-2264",
+ "name": {
+  "en": "SCP-2264",
+  "zh": "SCP-2264"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-2264 is an iron door in a hidden chamber beneath Martin Tower at the Tower of London. It opens only after an alchemical ritual, and beyond it lies SCP-2264-B, an extradimensional city whose visitors are changed by it.",
+  "zh": "SCP-2264是伦敦塔马丁塔地下一间密室中的铁门，只有完成炼金仪式后才能开启。门后是异次元城市SCP-2264-B，进入者会受到其影响。"
+ },
+ "body": {
+  "en": "SCP-2264-A is an iron door in a hidden chamber under Martin Tower, part of the Tower of London. Ordinary means cannot unlock it. It requires a ritual performed with alchemical apparatus, and a mechanism inside responds to the completed process by opening the door onto SCP-2264-B. The Foundation keeps the chamber secret with a hidden passage, which is the only access route, and rotates staff every month because of the risk of psychological dependence.\n\nThe journals found in the chamber are credited to the ninth Earl of Northumberland, Henry Percy, a long-term prisoner of the Tower and a keen alchemist. Others in his circle, including the court astrologer John Dee, may have been involved. A Foundation alchemist found that the procedure resembles the four stages of the magnum opus, though some details of its replication are redacted. The city is described as having a yellow sky, black stars, non-Euclidean architecture and a black, viscous sea. Visitors are stripped of their belongings and dressed in masquerade-style clothing that disappears when they leave.\n\nSeveral exploration reports describe the city's effect on those who enter. One scientist with lucid-dreaming experience made two trips and reported a translation effect on language, a hierarchy of masked lords, a city-state called Alagadda and a scholar entity, now SCP-2264-2, which warned that some of the city's rulers were dangerous. A later task force of twelve agents was sent to locate the city's king and ambassador. Only one agent returned, critically injured and unable to give a full account, and operations involving SCP-2264 have since been suspended.\n\nThe door was found during refurbishment of Martin Tower, after representatives of the Crown contacted the Foundation. Among the Earl's papers was an unsent letter to the playwright Christopher Marlowe, dated 30 May 1593, the day of Marlowe's death. It warns him about a gate the writer had sealed and asks him to destroy a play. A footnote suggests the play may be SCP-701.",
+  "zh": "SCP-2264-A是伦敦塔马丁塔之下一间密室中的铁门，普通手段无法将其打开，必须依照炼金器具完成一套仪式。仪式完成后，门内的机构会作出反应，使大门开启，通向SCP-2264-B。基金会以一条隐蔽通道作为唯一进入途径，将密室保密，并因心理依赖的风险而每月轮换人员。\n\n密室中发现的日记归属于第九代诺森伯兰伯爵亨利·珀西（Henry Percy），他是伦敦塔的长期囚犯，也是一名热衷炼金的人。他的交际圈中可能还有其他人参与，包括宫廷占星师约翰·迪伊（John Dee）。一名基金会炼金术士指出，这套流程与大工作（magnum opus）的四个阶段相似，但其中部分复现细节已被遮蔽。据描述，城市的天空呈黄色，夜空中有不明数量的黑色星辰，建筑不符合欧几里得几何，周围是粘稠的黑色海洋。进入者会被剥去随身物品，换上假面舞会式的服装，离开后服装会随之消失。\n\n多份探索报告描述了城市对进入者的影响。一名有清醒梦经验的科学家两度进入，报告了语言翻译效应、一个由戴面具的领主构成的等级体系、一个名为阿拉加达（Alagadda）的城邦，以及一个学者实体（现为SCP-2264-2）。该实体警告说，城中部分统治者十分危险。之后派出的一支十二人特遣队在寻找城中的国王和大使时，只有一人生还，且伤势严重，无法完整陈述经过。此后与SCP-2264有关的行动均已暂停。\n\n这扇门是在马丁塔翻修时发现的，英国王室代表随后联络基金会。伯爵的文件中有一封未寄出的信，收信人是剧作家克里斯托弗·马洛（Christopher Marlowe），日期为1593年5月30日，也就是马洛遇害的那一天。信中警告马洛有一座由写信人封闭的门，并请他销毁一部剧本。一条脚注认为，该剧本可能就是SCP-701。"
+ },
+ "places": [
+  {
+   "stated": "Martin Tower, Tower of London",
+   "label": {
+    "en": "Tower of London",
+    "zh": "伦敦塔"
+   },
+   "position": [
+    -0.076,
+    51.508
+   ],
+   "precision": "site",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-2264"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "SCP-2264-B is an extradimensional city and is not placed. The Earl's letter and the task-force dates are partly redacted, so no dated event is made.",
+   "zh": "SCP-2264-B为异次元城市，未予标注。伯爵的信件及特遣队的日期部分被遮蔽，故未制作带日期的事件。"
+  },
+  {
+   "en": "The page's footnote links a play to SCP-701; that link is the page's own suggestion and is reported as such.",
+   "zh": "页面脚注将某剧本与SCP-701相联系，这是页面本身的推测，此处照实转述。"
+  }
+ ],
+ "sources": [
+  "scp-2264"
+ ]
+}

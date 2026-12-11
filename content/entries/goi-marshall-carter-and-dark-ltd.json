@@ -1,0 +1,69 @@
+{
+ "id": "goi-marshall-carter-and-dark-ltd",
+ "type": "group",
+ "name": {
+  "en": "Marshall, Carter, and Dark Ltd. (MC&D)",
+  "zh": "马歇尔、卡特与达克有限公司（MC&D）"
+ },
+ "summary": {
+  "en": "A broker of anomalous goods and exclusive experiences for the super-rich, based mainly in London. It works through money and political pressure, has caused several containment breaches, and recruits insiders within the Foundation.",
+  "zh": "一家为超级富豪提供异常商品与独家体验的经纪公司，主要设于伦敦。它依靠金钱与政治压力行事，曾多次引发收容失效，并在基金会内部拉拢人员。"
+ },
+ "body": {
+  "en": "Marshall, Carter, and Dark Ltd. (MC&D) is a broker of anomalous goods and services, mainly based in London, England, with offices in New York and Hong Kong. Its clients are the very rich, and it draws on wide political and financial connections, especially within communities beneath the Veil. It collects rare objects and sells exclusive, costly experiences regardless of the human cost, which has repeatedly brought it into conflict with the Foundation.\n\nThe company rarely uses force and relies instead on heavy financial and political pressure. When it does act directly, it hires outside agents, often unnamed contractors hidden behind many layers of shell companies. This makes its real activities, and the identities of its executives, hard to trace in both ordinary and anomalous affairs.\n\nSeveral SCP containment breaches are attributed to the company, usually achieved through money or social pressure. Foundation staff have been persuaded to leak reports, records and even anomalies, either for large sums or under threat of blackmail. Information about the group, including the name of its director and its membership, is very hard to obtain.\n\nAgents who meet its members are told to keep a cover story and never reveal Foundation ties or SCP information. Double agents are warned not to grow comfortable with the privileges MC&D provides, since these can be withdrawn once they are discovered.",
+  "zh": "马歇尔、卡特与达克有限公司（MC&D）是一家异常商品与服务经纪公司，主要设在英国伦敦，并在纽约和香港设有分支。其客户多为超级富豪，公司凭借广泛的政治与金融关系（在隐秘世界的圈子里尤为突出）开展业务。它收藏稀有而不为人知的物品，并为客户提供最昂贵、最独特的体验，而不顾人命代价，因此屡次与基金会发生冲突。\n\n该公司很少诉诸武力，更多依靠巨大的财政与政治压力达成目标。必须直接行动时，它会雇用外部人员，多为隐身于层层空壳公司之后的匿名承包商。因此，无论在常人的世界还是超自然的领域，其真实活动以及高管的身份都难以查清。\n\n多起SCP收容失效事件都与该公司有关，手段通常是金钱或社会压力。不少基金会人员曾在重金利诱或勒索威胁下，泄露报告、记录乃至异常物品。该公司的负责人姓名与成员名单等信息，也极难获取。\n\n遭遇其成员的特工被告知要维持掩护身份，无论如何都不得透露基金会背景或任何SCP信息。双面特工则被提醒，不要沉溺于该公司提供的种种特权，一旦身份暴露，这些特权随时会被收回。"
+ },
+ "places": [
+  {
+   "stated": "London, England",
+   "label": {
+    "en": "London",
+    "zh": "伦敦"
+   },
+   "position": [
+    -0.128,
+    51.507
+   ],
+   "precision": "city",
+   "country": "United Kingdom",
+   "sources": [
+    "groups-of-interest"
+   ]
+  },
+  {
+   "stated": "New York",
+   "label": {
+    "en": "New York",
+    "zh": "纽约"
+   },
+   "position": [
+    -74.006,
+    40.713
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "groups-of-interest"
+   ]
+  },
+  {
+   "stated": "Hong Kong",
+   "label": {
+    "en": "Hong Kong",
+    "zh": "香港"
+   },
+   "position": [
+    114.17,
+    22.32
+   ],
+   "precision": "city",
+   "country": "Hong Kong",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

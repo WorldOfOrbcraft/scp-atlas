@@ -1,0 +1,48 @@
+{
+ "id": "scp-049",
+ "type": "anomaly",
+ "designation": "SCP-049",
+ "name": {
+  "en": "SCP-049",
+  "zh": "SCP-049"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-049 is a humanoid entity dressed like a medieval plague doctor. It kills people it believes are infected, then operates on their bodies to make reanimated corpses, and it is held at Site-19 under restrictions imposed after it killed a staff member in 2017.",
+  "zh": "SCP-049是一个形似中世纪瘟疫医生的人形实体。它会杀死自认为被“瘟疫”感染的人，随后对尸体进行手术，制造出复活的尸体。2017年，它杀死一名工作人员后，被施加了限制，目前收容于Site-19站点。"
+ },
+ "body": {
+  "en": "SCP-049 is about 1.9 metres tall, with a ceramic beak mask and robes that appear to have grown out of its body. It speaks several languages, preferring English or French, and claims to be a physician fighting a disease it calls the Pestilence. It kills those it sees as affected by touching them, then performs crude surgery on the corpses, creating reanimated bodies designated SCP-049-2. These bodies have no memories and only basic motor functions.\n\nIt is held in a secure cell at Site-19 and must be sedated for transport. Lavender has been used to calm it during aggression. Early rules supplied it with animal corpses for its surgeries. After an incident in April 2017, in which it killed a researcher, it was barred from contact with staff and from receiving more corpses, and the restriction continues until a consensus on its containment is reached.\n\nIts discovery came at Montauban, a town in the south of France, where it was found with several reanimated bodies during a police raid, and it surrendered after they were destroyed. Its observation logs record several days of surgery on animal corpses, with mixed results, and the entity repeatedly asks for human subjects. Its interviews record its claim that it is close to a cure, while the researchers who spoke with it could not get a clear account of what it was treating.\n\nThe file is a containment document with discovery notes, observation logs and interview transcripts, and it ends with a post-incident interview. Its journals are written in a language that linguists have not been able to decipher.",
+  "zh": "SCP-049身高约1.9米，戴着陶瓷鸟喙状面具，身上的长袍看起来是从其身体中生长出来的。它能说多种语言，最喜欢英语或法语，并自称是在与它所谓的“瘟疫”作斗争的医生。它会通过接触杀死那些被它认为受到感染的人，之后对尸体做粗略的手术，制造出被编号为SCP-049-2的复活尸体，这些尸体没有记忆，只有最基本的运动能力。\n\n它被收容在Site-19站点的一间安全牢房中，运送时必须先将其镇静。若它变得具有攻击性，可用薰衣草使其平静。最初的规定会为它提供动物尸体用于手术。2017年4月，它杀死一名研究人员，之后被禁止与工作人员接触，也不得再获得尸体。这一限制将持续到就其收容问题达成共识为止。\n\n它是在法国南部城镇蒙托邦（Montauban）被发现的。警方突击搜查时，屋内有数具复活的尸体，待这些尸体被消灭后，它便主动投案。观察日志记录了它连续数日对动物尸体进行手术，结果参差不齐，而该实体还反复索要人类受试者。访谈记录显示，它声称自己即将找到治愈方法，但与它交谈过的研究人员始终无法弄清它究竟在治疗什么。\n\n本文件是一份包含发现记录、观察日志与访谈记录的收容文件，末尾为一次事后访谈。它的日记以语言学家至今无法破译的文字书写。"
+ },
+ "places": [
+  {
+   "stated": "Montauban, southern France",
+   "label": {
+    "en": "Montauban",
+    "zh": "蒙托邦"
+   },
+   "position": [
+    1.355,
+    44.018
+   ],
+   "precision": "city",
+   "country": "France",
+   "sources": [
+    "scp-049"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "The entity says it began its life in fifteenth-century France. That is its own statement, and it is not placed. The page does not date the Montauban discovery.",
+   "zh": "该实体声称自己起源于十五世纪的法国，这只是它的自述，不予定位。页面未注明蒙托邦发现事件的日期。"
+  }
+ ],
+ "sources": [
+  "scp-049"
+ ]
+}
