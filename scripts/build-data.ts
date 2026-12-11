@@ -11,12 +11,14 @@
 import {existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs'
 import {join} from 'node:path'
 import {
-  auditContentPack, buildSearchIndex, CONTENT_PACK_FORMAT, contentPackDigest, contentPackManifest, encodeRecords, makeRef,
+  auditContentPack, buildSearchIndex, earthWorld, CONTENT_PACK_FORMAT, contentPackDigest, contentPackManifest, encodeRecords, makeRef,
   outlineContentPack, regionAt, searchDocumentsOf, serializeContentPack, splitContentPack, validateContentPack, worldPackFields,
   type AgeInterval, type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
+import {modelProfile, modelRules} from '@dajiaohuang/orbcraft/content/model'
+import type {Placement} from '@dajiaohuang/orbcraft/content'
 import type {Entry, Facility, PageSource, PlaceNote, StoryEvent} from '../src/data/model'
-import {PRODUCER, world} from '../src/data/world'
+import {PRODUCER, WORLD_OPTIONS, world} from '../src/data/world'
 import {buildGeo} from './build-geo'
 
 const ROOT = join(import.meta.dir, '..')
@@ -55,10 +57,17 @@ const known = (id: string, type: string) => {
   ids.set(id, type)
 }
 
+const PRECISION_ZH = {site: '地点', city: '城市', county: '县/区', region: '地区', country: '国家', sea: '海域'} as const
+/**
+ * How a point was arrived at (orbcraft Placement): every point is the editors' placing of a place a page states; the
+ * claim says where and at what precision. Fiction placed on real geography is never `measured`.
+ */
+const placementOf = (claim: string): Placement => ({basis: 'stated', claims: [claim]})
+
 /** The claim that a page states a place, and the place as a pack PlaceRef. */
 function placeClaim(subject: string, place: PlaceNote, id: string): Claim {
   const precision = place.precision ? ` Placed by the editors at ${place.precision} precision.` : ''
-  const precisionZh = place.precision ? `编者按「${({site: '地点', city: '城市', county: '县/区', region: '地区', country: '国家', sea: '海域'})[place.precision]}」精度定位。` : ''
+  const precisionZh = place.precision ? `编者按「${PRECISION_ZH[place.precision]}」精度定位。` : ''
   return {
     id, subject, nature: 'editorial', confidence: place.position ? 'medium' : 'low',
     statement: {en: `The page gives the location as "${place.stated}".${precision}`, zh: `原页所述位置为「${place.stated}」。${precisionZh}`},
@@ -80,7 +89,7 @@ for (const f of facilities) {
   claims.push(placeClaim(ref, f.place, `${ref}#place`)); claimIds.push(`${ref}#place`)
   entities.push({
     id: f.id, ref, type: 'facility', name: f.name, summary: f.summary,
-    ...(f.place.position ? {places: [{kind: 'place', position: f.place.position, label: f.place.label, claims: [`${ref}#place`]}]} : {}),
+    ...(f.place.position ? {places: [{kind: 'place', position: f.place.position, label: f.place.label, placement: placementOf(`${ref}#place`), claims: [`${ref}#place`]}]} : {}),
     attributes: {designation: f.designation, stated: f.place.stated, precision: f.place.precision, country: f.place.country, holds: f.holds ?? []},
     claims: claimIds,
   })
@@ -94,7 +103,7 @@ for (const e of entries) {
   const places = (e.places ?? []).map((p, i) => {
     const id = `${ref}#place-${i + 1}`
     claims.push(placeClaim(ref, p, id)); claimIds.push(id)
-    return p.position ? {kind: 'place' as const, position: p.position, label: p.label, claims: [id]} : null
+    return p.position ? {kind: 'place' as const, position: p.position, label: p.label, placement: placementOf(id), claims: [id]} : null
   }).filter(p => p !== null)
   entities.push({
     id: e.id, ref, type, name: e.name, summary: e.summary, body: e.body,
@@ -153,7 +162,7 @@ for (const ev of events) {
   })
   packEvents.push({
     id: ev.id, ref, kind: ev.kind, title: ev.title, summary: ev.summary, time,
-    ...(ev.place?.position ? {footprint: {type: 'Point', coordinates: ev.place.position}} : {}),
+    ...(ev.place?.position ? {footprint: {type: 'Point', coordinates: ev.place.position}, placement: placementOf(`${ref}#place`)} : {}),
     participants, claims: claimIds,
   })
 }
@@ -203,8 +212,11 @@ const pack: ContentPack = {
   title: {en: 'SCP Atlas (unofficial)', zh: 'SCP 地图集（非官方）'}, ...worldPackFields(world),
   sources, claims, entities, relations, events: packEvents,
 }
-for (const p of validateContentPack(pack, {world, topology: false})) errors.push(`pack ${p.path}: ${p.message}`)
-const audit = auditContentPack(pack, {external: ref => ref.startsWith(`${PRODUCER}:layer:`)})
+// The 0.17 model fields (placements) are checked with orbcraft's model profile, composed here only: the site's pages
+// do not validate packs, so the profile stays out of the browser.
+const checkedWorld = earthWorld({...WORLD_OPTIONS, profiles: [...WORLD_OPTIONS.profiles, modelProfile]})
+for (const p of validateContentPack(pack, {world: checkedWorld, topology: false})) errors.push(`pack ${p.path}: ${p.message}`)
+const audit = auditContentPack(pack, {external: ref => ref.startsWith(`${PRODUCER}:layer:`), rules: modelRules})
 for (const issue of audit.issues) (issue.severity === 'error' ? errors : issue.severity === 'warning' ? warnings : []).push(`audit ${issue.code} ${issue.ref ?? issue.path ?? ''}: ${issue.message}`)
 
 const out = join(ROOT, 'src/generated'), pub = join(ROOT, 'public/content')
@@ -250,7 +262,8 @@ writeFileSync(join(out, 'delivery.json'), JSON.stringify(delivery))
 
 const stats = {
   sources: sources.length, claims: claims.length, facilities: facilities.length, entries: entries.length, events: packEvents.length,
-  relations: relations.length, markers: markers.length, countries: geo.stats.countries, subregions: geo.stats.subregions,
+  relations: relations.length, markers: markers.length,
+  placements: Object.fromEntries(Object.entries(audit.totals as Record<string, number>).filter(([k]) => k.startsWith('placement:'))), countries: geo.stats.countries, subregions: geo.stats.subregions,
   zhCoverage: audit.coverage.filter(c => c.metric.endsWith('.zh')).map(c => `${c.metric} ${c.have}/${c.of}`).join(', '),
 }
 console.log(JSON.stringify(stats))

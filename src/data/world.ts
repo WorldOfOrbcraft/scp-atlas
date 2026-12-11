@@ -51,4 +51,5 @@ export const scpProfile: ContentProfile = {
   metrics: [{id: 'casualties', label: L('Casualties', '伤亡'), unit: 'people', higherIsSevere: true}],
 }
 
-export const world = earthWorld({id: 'scp-earth', title: L('Earth of the SCP Wiki', 'SCP Wiki 中的地球'), profiles: [coreProfile, settingProfile, scpProfile]})
+export const WORLD_OPTIONS = {id: 'scp-earth', title: L('Earth of the SCP Wiki', 'SCP Wiki 中的地球'), profiles: [coreProfile, settingProfile, scpProfile]}
+export const world = earthWorld(WORLD_OPTIONS)
