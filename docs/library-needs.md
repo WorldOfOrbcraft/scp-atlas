@@ -1,0 +1,30 @@
+# Library needs / 库需求
+
+What this site still does itself, written as general capabilities for Orbcraft (not patches for this site).
+Last reviewed with 0.17.0 (2026-12-11).
+
+1. **A post-build first-screen budget in `./site`.** Sites walk Vite's manifest from the entry (and the chunk a home
+   route imports at once), Brotli the scripts and styles, and fail over a budget (`scripts/postbuild.ts`, 30 lines;
+   dune and westeros have the same). `firstScreenGuard` covers only which modules land in the shell. Wanted: a
+   checker or command (`orbcraft-site size`, on `next`) that takes route → entry chunks from the manifest, a budget
+   per route, and the same Brotli level the host serves.
+2. **Near-pole rings in `splitAtAntimeridian`.** world-atlas (and other d3-wound sources) write Antarctica as a
+   ring round the pole at −89.999° with the coastline as its hole; the cut keeps that ring, so the land ends at
+   −89.999° and the strip to the pole belongs to no region (and its edge is not a seam for `isSeamStep`). Wanted:
+   an option (`poleSnap: 1e-3` or similar) that reads a ring within ε of a pole as the pole, reported in what the
+   function returns, off by default.
+3. **Granularity on `Placement`.** Fiction placed on real places (SCP, Lovecraft, any "set in our world" site) needs
+   how fine the placing is — site, city, county, region, country, sea — next to the basis. This site keeps it as an
+   entity attribute; a `precision` (open vocabulary, with labels like `placementBases`) on `Placement`, shown by
+   `placementLabel`, counted by the audit, and usable by a map to draw a coarse point as a disc or a region.
+4. **Cluster members from `groupMapPoints`.** A cluster bubble knows its count but not its members, so a site that
+   lists what a tap on a cluster gathers re-projects every point and guesses the cell by distance (MapPage, ~10
+   lines). Wanted: groups carry their member points (or indices), and `pickMapPoint` / `pointPicker` return them.
+5. **A typed error from encoding guards.** `roundingGuardWith({repair: false})` throws a `RangeError` with a
+   `problems` property; sites cast to read it. Wanted: an exported error class or `isEncodingCheckError(e)` with the
+   problems typed (`TopologyProblem[]`), and the layer and detail level each was found at.
+6. **`orbcraft-phone-perf --help`** throws "Unexpected argument" instead of printing its usage.
+7. **Precompressed binaries without a plain copy.** For `.bin` the build keeps the plain file beside the Brotli copy
+   for clients without Brotli: `dist` grows by the file's full size (here 461 KB, 2.56 → 3.04 MB), which counts
+   against host upload limits. Wanted: an option to store the fallback gzip-compressed (served with
+   `Content-Encoding: gzip`) or to report the upload size per folder in `orbcraft-site check`.
