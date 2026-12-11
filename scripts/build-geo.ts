@@ -9,11 +9,12 @@ import {feature} from 'topojson-client'
 import type {Topology, GeometryCollection} from 'topojson-specification'
 import type {MultiPolygon, Polygon} from 'geojson'
 import {
-  buildRegionTopology, checkRegionTopology, snapRegionLayer, decodeRegionTopology, dissolveTopologyLayer, encodeRegionTopology,
-  rankRegionTopology, topologyToLayers, type Region, type RegionLayer,
+  buildRegionTopology, checkRegionTopology, dissolveTopologyLayer, encodeRegionTopology, rankRegionTopology, type Region,
+  type RegionLayer,
 } from '@dajiaohuang/orbcraft/content'
+import {splitLayerAtAntimeridian} from '@dajiaohuang/orbcraft/content/antimeridian'
+import {roundingGuardWith} from '@dajiaohuang/orbcraft/content/repair'
 
-import {splitAtAntimeridian} from './geo/antimeridian'
 const ROOT = join(import.meta.dir, '..')
 export const DETAIL_TOLERANCES = [0.01, 0.03, 0.08, 0.2, 0.5]
 export const NE_CLAIM = 'geo:natural-earth-50m'
@@ -38,7 +39,7 @@ export function countryLayer(): RegionLayer {
     if (!row) throw Error(`no name row for ${f.properties.name}`)
     return {
       id: row.a3.toLowerCase(), name: {en: f.properties.name, zh: row.zh}, kind: 'land',
-      geometry: splitAtAntimeridian(f.geometry as Polygon | MultiPolygon),
+      geometry: f.geometry as Polygon | MultiPolygon,
       attributes: {iso2: row.iso2, continent: row.continent, subregion: row.subregion},
       claims: [NE_CLAIM],
     }
@@ -49,9 +50,9 @@ export function countryLayer(): RegionLayer {
     ids.add(region.id)
   }
   const layer: RegionLayer = {id: 'countries', title: {en: 'Countries (Natural Earth 1:50m)', zh: '国家（Natural Earth 1:50m）'}, frame: 'earth', regions, claims: [NE_CLAIM]}
-  // Cutting Russia at the antimeridian drops a vertex where its border with Kazakhstan runs straight; snapping at a
-  // micro-degree puts it back (vertices are added on edges, none of the source vertices move).
-  return snapRegionLayer(layer, 1e-7)
+  // world-atlas joins Russia, Fiji and Antarctica across ±180° (Antarctica as a ring round the pole with the coast as
+  // its hole): cut them so the partition is one in plain longitude and latitude too, as d3 reads the rings.
+  return splitLayerAtAntimeridian(layer, {caps: 'd3'})
 }
 
 export function buildGeo(): {bytes: Uint8Array; countries: RegionLayer; problems: string[]; stats: Record<string, number>} {
@@ -66,16 +67,20 @@ export function buildGeo(): {bytes: Uint8Array; countries: RegionLayer; problems
   })
   const both = {...topology, layers: [...topology.layers, {...subregions, id: 'subregions', title: {en: 'UN subregions (dissolved from countries)', zh: '联合国次区域（由国界合并）'}, claims: [NE_CLAIM]}]}
   const detail = rankRegionTopology(both, DETAIL_TOLERANCES)
-  const bytes = encodeRegionTopology(both, {digits: 4, detail, version: 2})
-  // What the site will decode must still be a partition.
-  const decoded = topologyToLayers(decodeRegionTopology(bytes).topology)
+  // What the site will decode must still be a partition, at every level of detail: the encoder's guard decodes the
+  // bytes and checks each layer (adjacency notes aside). No repair: a problem fails the build, with its list.
   const problems: string[] = []
-  for (const layer of decoded) {
-    const found = checkRegionTopology(layer, {tolerance: 1e-6}).filter(p => p.kind !== 'adjacency')
-    // Natural Earth's own data has a few touching/overlapping slivers; report counts by kind, fail on new kinds.
+  let bytes: Uint8Array = new Uint8Array()
+  try {
+    bytes = encodeRegionTopology(both, {digits: 4, detail, version: 2, verify: roundingGuardWith({
+      repair: false, check: layer => checkRegionTopology(layer, {tolerance: 1e-6}).filter(p => p.kind !== 'adjacency'),
+    })})
+  } catch (error) {
+    const found = (error as {problems?: {kind?: string}[]}).problems
+    if (!found) throw error
     const byKind = new Map<string, number>()
-    for (const p of found) byKind.set(p.kind, (byKind.get(p.kind) ?? 0) + 1)
-    for (const [kind, count] of byKind) problems.push(`${layer.id}: ${count} ${kind}`)
+    for (const p of found) byKind.set(String(p.kind), (byKind.get(String(p.kind)) ?? 0) + 1)
+    for (const [kind, count] of byKind) problems.push(`${count} ${kind}`)
   }
   return {bytes, countries, problems, stats: {countries: countries.regions.length, subregions: subregions.regions.length, arcs: both.arcs.length, bytes: bytes.length}}
 }
