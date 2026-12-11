@@ -1,0 +1,49 @@
+{
+ "id": "scp-2747",
+ "type": "anomaly",
+ "designation": "SCP-2747",
+ "name": {
+  "en": "SCP-2747",
+  "zh": "SCP-2747"
+ },
+ "objectClass": "Euclid Keter",
+ "summary": {
+  "en": "SCP-2747 is a phenomenon in which print and online discussion of a fictional work treats a work that does not exist as real. The Foundation classes it as Keter and believes it is a kind of anti-narrative that cancels the stories containing it.",
+  "zh": "SCP-2747 是一种现象：纸媒与网络上讨论虚构作品的文章，会把一部并不存在的作品当成真实存在来讨论。基金会将其列为 Keter 级，并认为它是一种“反叙事”，会让包含它的故事归于消失。"
+ },
+ "body": {
+  "en": "SCP-2747 appears as commentary on a work of fiction that does not exist. Articles, forum threads, reviews and academic essays discuss the work as if it were real, and their descriptions agree closely enough that parts of the imaginary work can be rebuilt from them. Where the authors can be traced, they deny having written the material and deny that the work exists.\n\nThe appendix lists seven nonexistent works, ranging from a short story and an animated film to a video game, a collaborative online fiction, an album, a novel and an interactive novel. The Department of Analytics believes the phenomenon is a naturally occurring \"anafabula\", a cluster of signs which, when enough of it appears in a fiction, destroys that fiction and then the story's place in reality. The file says this model has been confirmed, although the working details are withheld.\n\nContainment is mostly monitoring. Watchdog software scans media for keyphrases, matches go to analysts, and affected material is corrected under standard alteration protocols. Observation procedure LUCID CHALICE generates fictional narratives and searches their descriptions for irregularities, and a watchlist of thousands of artists is kept under watch. The file rules that the anomaly's properties must never appear in real life, and that anything reaching a set significance threshold must be altered.\n\nThe document is a main record with expandable sections: the list of manifestations, an update section, footnotes and an appendix. The appendix that holds the results of the observation procedure shows only lost data on this page, so the properties of the anafabula are not described here.",
+  "zh": "SCP-2747 表现为对一部虚构作品的评论，而这部作品并不存在。文章、论坛帖子、评论和学术论文都把它当作真实存在来讨论，其中的描述彼此吻合到足以让人据此重建部分想象中的作品。能够查到作者的情况下，作者否认写过相关内容，也否认该作品存在。\n\n附录列出了七部不存在的作品，包括一篇短篇小说、一部动画电影、一款电子游戏、一部协作式网络小说、一张专辑、一部长篇小说和一部互动小说。资料分析部门认为，该现象是一种自然产生的“反叙事”（anafabula），即一组符号；当它在虚构作品中出现到一定程度时，会抹去这部作品，继而抹去故事在现实中的存在。档案称该模型已得到确认，但具体细节被隐去。\n\n收容主要依靠监控。监视软件扫描媒体中的关键词，命中内容交由分析人员核实，受影响的材料则依照标准的媒体修正程序处理。观测程序“LUCID CHALICE”会生成虚构叙事，并检查其描述中是否出现异常。另有一份由数千名艺术家组成的观察名单。档案规定，该异常的特性绝不能在现实中出现，凡达到设定显著阈值的人、物或事件，都必须加以修改。\n\n文件为一份主记录，包含可展开的分节：表现形式列表、更新节、脚注和附录。存放观测结果的附录在本页面中只显示为数据丢失，因此这里无法描述反叙事的具体特性。"
+ },
+ "places": [
+  {
+   "stated": "Bloemfontein, South Africa",
+   "label": {
+    "en": "Bloemfontein",
+    "zh": "布隆方丹"
+   },
+   "position": [
+    26.214,
+    -29.121
+   ],
+   "precision": "city",
+   "country": "South Africa",
+   "sources": [
+    "scp-2747"
+   ]
+  }
+ ],
+ "related": [
+  "scp-1304",
+  "scp-2614"
+ ],
+ "notes": [
+  {
+   "en": "The page says the manuscript of one nonexistent novel was found in a house in Bloemfontein in 2014, and the place is given at city level for that reason. Appendix B, which would contain the observation results, is shown as lost data. A footnote says a studio credited with a nonexistent game did exist, but no record of that game has been found.",
+   "zh": "页面称，一部不存在的小说手稿于 2014 年在布隆方丹的一所房屋中被发现，因此地点只标注到城市一级。存放观测结果的附录 B 在本页面中显示为数据丢失。脚注称，被认为发行过一款不存在游戏的工作室确实存在过，但未找到该游戏的任何记录。"
+  }
+ ],
+ "sources": [
+  "scp-2747"
+ ]
+}

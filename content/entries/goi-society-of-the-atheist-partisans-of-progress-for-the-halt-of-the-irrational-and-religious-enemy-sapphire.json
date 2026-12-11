@@ -1,0 +1,25 @@
+{
+ "id": "goi-society-of-the-atheist-partisans-of-progress-for-the-halt-of-the-irrational-and-religious-enemy-sapphire",
+ "type": "group",
+ "name": {
+  "en": "Society of the Atheist Partisans of Progress for the Halt of the Irrational and Religious Enemy (SAPPHIRE)",
+  "zh": "萨菲尔社（SAPPHIRE）"
+ },
+ "summary": {
+  "en": "A network of extremist atheists, mostly scientists and largely present in Europe, that calls SCP objects “Singularities”. It either destroys them or uses them in attacks on religion, and the Foundation must work hard to hide these attacks.",
+  "zh": "一个主要由科学界人士组成、活动范围大体在欧洲的极端无神论者网络。它将SCP物品称为“奇点”（Singularities），或销毁这些物品，或将其用于针对宗教的袭击，基金会不得不费力掩盖这些袭击。"
+ },
+ "body": {
+  "en": "SAPPHIRE is a radical atheist group whose activity is concentrated in Europe. Most of its adherents are scientists, belonging to an elusive international network. They call SCP objects “Singularities” and regard them as a threat to rationalism, because they encourage superstition and religious obscurantism.\n\nIts policy swings between destroying SCP items outright and turning them into weapons in terrorist attacks on religion, either in general or against a particular faith. Its attacks often hit large numbers of civilians, so the Foundation takes extreme measures to hide the anomalous means used. Mobile Task Force Omega-5, “The Jewellers”, exists to track and stop these attacks and, when that fails, to cover them up.\n\nSAPPHIRE opposes every form of cult, ordinary and anomalous, and has contacts in science. Some Foundation researchers have been found to be secret members. Although it generally respects the Foundation's goals, it dislikes the Foundation's policy of keeping SCPs, and some of its spies have been caught trying to destroy or take contained items for their own gain. Every undercover member should be reported, captured and questioned about the group's workings and future plans.",
+  "zh": "萨菲尔社（SAPPHIRE）是一个主要活动于欧洲的极端无神论团体。其成员大多是科学界人士，隶属于一个难以捉摸的国际网络。他们称SCP物品为“奇点”（Singularities），认为这些物品会助长迷信与宗教蒙昧主义，从而对科学思维与理性构成威胁。\n\n该社的政策在两个极端之间摇摆：一面系统性地销毁SCP物品，另一面则将其用作武器，对宗教（或某个特定信仰）发动恐怖袭击。其袭击常波及大量平民，因此基金会不得不采取极端措施，对所用的异常手段加以隐瞒。Omega-5机动特遣队“珠宝匠”（The Jewellers）专门负责追踪并阻止这些袭击，在阻止失败后则负责善后掩盖。\n\n萨菲尔社与一切邪教，无论普通的还是异常的，都处于持续冲突之中，并在科学界拥有大量人脉。部分基金会研究人员曾被发现是其秘密成员。该社总体上尊重基金会的宗旨，却反对基金会保存SCP的政策，其部分间谍曾因试图销毁或为私利夺取被收容物而被捕。每一名潜伏成员都应被举报、逮捕，并就该社的内部运作与未来计划接受审讯。"
+ },
+ "notes": [
+  {
+   "en": "The page says only that the group is largely present in Europe and gives no single place, so no point is recorded.",
+   "zh": "页面只说明该团体主要活动于欧洲，并未给出具体地点，因此未记录坐标。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

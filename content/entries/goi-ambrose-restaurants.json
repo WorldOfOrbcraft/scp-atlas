@@ -1,0 +1,19 @@
+{
+ "id": "goi-ambrose-restaurants",
+ "type": "group",
+ "name": {
+  "en": "Ambrose Restaurants",
+  "zh": "安布罗斯餐厅"
+ },
+ "summary": {
+  "en": "A large chain of fine-dining restaurants that specialises in anomalous cuisine, with branches in public places and in anomalous locations. Its restaurants are generally non-hostile and tend to flee from threats.",
+  "zh": "一条规模庞大的高档餐厅连锁，专营异常美食，分店分布于公共场所及异常地点。其餐厅通常不具敌意，遇到威胁时倾向于逃离。"
+ },
+ "body": {
+  "en": "Ambrose Restaurants runs fine-dining eateries that specialise in anomalous food and culinary practices. Their styles and menus vary widely. Branches appear across Earth in public locations as well as in anomalous or extradimensional places of interest.\n\nThe chain is believed to be co-owned by Chaz Ambrose and a person called Marius, though few public appearances confirm this. Several other groups of interest, including Marshall, Carter, and Dark Ltd., have dealings with it, as does a circus run by Herman Fuller. How closely they work together is unknown.\n\nThe Foundation's policy is that any new branch outside anomalous markets is to be shut down, and that valuable information about the chain is to be secured.",
+  "zh": "安布罗斯餐厅经营高档餐馆，专注于异常食材与烹饪方式，不同分店的风格与菜单差异很大。分店遍布地球的公共场所，也出现在异常或异次元的相关地点。\n\n据信该连锁由两位关注人物“查兹·安布罗斯”与“马里乌斯”共同拥有，但因二人极少公开露面，此说尚未证实。包括马歇尔、卡特与达克有限公司以及赫尔曼·富勒的不安马戏团在内的多个关注团体都与其有往来，但具体合作程度不明。\n\n基金会的政策是：在异常市场之外新开的分店应当查封，并保全有关该连锁的重要情报。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

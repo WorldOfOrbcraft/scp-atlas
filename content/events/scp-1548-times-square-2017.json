@@ -1,0 +1,50 @@
+{
+ "id": "scp-1548-times-square-2017",
+ "kind": "incident",
+ "title": {
+  "en": "Eigenweapon activation at Times Square",
+  "zh": "时代广场的本征武器启动事件"
+ },
+ "summary": {
+  "en": "An unknown eigenweapon was activated during protests at Times Square, and the resulting explosion destroyed much of Midtown Manhattan.",
+  "zh": "时代广场抗议期间，一件身份不明的本征武器被启动，随后的爆炸摧毁了曼哈顿中城的大片区域。"
+ },
+ "date": {
+  "from": 2017,
+  "to": 2017,
+  "stated": "10-January-2017"
+ },
+ "place": {
+  "stated": "Times Square",
+  "label": {
+   "en": "Times Square, New York City",
+   "zh": "纽约时代广场"
+  },
+  "position": [
+   -73.986,
+   40.758
+  ],
+  "precision": "site",
+  "country": "United States of America",
+  "sources": [
+   "scp-1548"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-1548",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-1548",
+   "says": {
+    "en": "The file says an unknown eigenweapon was activated during protests at Times Square, causing an explosion that destroyed much of Midtown Manhattan. The death toll is recorded as undetermined.",
+    "zh": "档案称，时代广场抗议期间一件身份不明的本征武器被启动，爆炸摧毁了曼哈顿中城的大片区域。死亡人数记录为未确定。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

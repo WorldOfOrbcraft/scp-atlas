@@ -1,0 +1,31 @@
+{
+ "id": "scp-105",
+ "type": "anomaly",
+ "designation": "SCP-105",
+ "name": {
+  "en": "SCP-105",
+  "zh": "SCP-105"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-105 is a woman who can reach through photographs taken with a specific Polaroid camera and move objects at the place shown. She is held at Site-17 and has limited privileges in return for cooperation.",
+  "zh": "SCP-105是一名女性，能够通过一台特定宝丽来相机拍摄的照片，伸手操纵照片所示地点中的物体。她被收容于Site-17站点，并以合作换取有限的特权。"
+ },
+ "body": {
+  "en": "SCP-105, once known as Iris Thompson, is a woman whose abilities depend on photographs. When she holds a picture taken by her personal camera, SCP-105-B, the print becomes a live view of the original location, and she can reach through it to move objects there. Photographs from other cameras give her only limited control, and the camera has no unusual effect for anyone else.\n\nThe file describes how she came to the Foundation's attention after a murder case, in which she said she had witnessed the killing through a photograph. Once contained, she was assigned to a Mobile Task Force for reconnaissance, but when the Task Force moved to assassination work she resisted, and a recommendation to release her under monitoring was refused. A later breach attempt, aided by a researcher, failed and she was re-contained.\n\nShe is now held at Site-17 with a tracking device and restricted social privileges, and her camera is kept in a secure storage facility at Site-19. The file includes an interview in which she describes discovering her ability as a child. A later notice restricts all information about her current research and any task-force links, and treats rumours of recent use as false.\n\nThe document combines a containment record, an interview log and two addenda, and the history of her task-force service is sealed by the security administration.",
+  "zh": "SCP-105，原名艾瑞斯·汤普森（Iris Thompson），是一名能力依赖照片的女性。当她手持自己的个人相机SCP-105-B拍摄的照片时，照片会变成原拍摄地点的实时影像，她可以伸手穿过照片，移动该处的物体。其他相机拍摄的照片只能让她获得有限的控制，对其他人而言，这台相机则没有任何异常效果。\n\n档案记载，她是在一起谋杀案后进入基金会视野的，她声称自己曾透过一张照片目睹了杀人过程。被收容后，她被编入一支用于侦察的机动特遣队。特遣队转向暗杀任务时，她表示抗拒，有关以监控方式将她释放的建议也遭到驳回。之后，她在一名研究人员协助下尝试越狱，未能成功，随即被重新收容。\n\n目前她被收容于Site-17站点，佩戴追踪装置，社交权限受到限制；其相机则保存在Site-19站点的安全存放设施中。档案收录了一份访谈记录，她在其中讲述自己在童年时发现能力的经过。之后的一份通知则限制了关于她当前研究与特遣队联系的全部信息，并认定有关其近期被使用的传言为虚假。\n\n本文件由收容记录、访谈日志与两份附录组成，其中关于她在机动特遣队服役的历史已被安全管理部门封存。"
+ },
+ "heldAt": [
+  "site-17",
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "An interview gives Phoenix, Arizona as her birthplace. The page links no anomalous event to that place, so it is not placed.",
+   "zh": "一份访谈记录称她出生于亚利桑那州凤凰城（Phoenix）。页面未将任何异常事件与该地点相联系，因此不予定位。"
+  }
+ ],
+ "sources": [
+  "scp-105"
+ ]
+}

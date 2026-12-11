@@ -1,0 +1,52 @@
+{
+ "id": "scp-2317",
+ "type": "anomaly",
+ "designation": "SCP-2317",
+ "name": {
+  "en": "SCP-2317",
+  "zh": "SCP-2317"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-2317 is a doorway of timber that opens onto an alternate reality, where a salt pan is ringed by seven marble pillars above a vast chamber holding a huge bound entity. It is kept at Containment Area-179, and its daily ritual is restricted to the highest clearance.",
+  "zh": "SCP-2317是一扇木门及门框，打开后通向另一个现实。门前是一片被七根大理石柱环绕的盐沼，其下方的巨大空间中锁着一个庞大的实体。它收容于第179收容区，每日仪式仅限最高权限人员知悉。"
+ },
+ "body": {
+  "en": "The object is a timber door and frame that was originally a basement door in a nineteenth-century brownstone in Massachusetts. Anyone who steps through the frame is taken to an alternate reality. The ground directly beyond the door is a salt pan several kilometres across, and seven engraved marble pillars stand in a ring ten metres in front of the door. Their bases reach deep into a large sphere below, where a huge humanlike entity is held by chains attached to hooks in its back. The page reports that six of the seven chains are broken or damaged.\n\nThe door is kept at Containment Area-179 in a reinforced chamber with armed guards. Staff face strict conditions: heavy psychological screening, rotation after two months, concealed identities and restrictions on their private lives. A daily ritual, Procedure 220-Calabasas, is performed at solar noon with an assistant who is presented to other staff as a Class-D prisoner, although the page states that the assistant is a staff member. The page warns that any failure could trigger a world-ending scenario, in which case personnel return through the door and the chamber is locked down.\n\nThe file has several clearance levels, and each reveals more. The lowest level gives only a short description with the object class expunged. Higher levels add the containment rules, the outline of the procedure, the pillars and the entity beneath the salt pan. The access history shows staff working through these levels, and every access is logged. Most of the procedure is held in an eyes-only document.\n\nThe procedure outline ends with a warning and a reference to an emergency order. The page also mentions that a nuclear device is held for a catastrophic containment failure. Several steps and phrases are expunged, so the full sequence cannot be reconstructed from this file.",
+  "zh": "SCP-2317是一扇木门及门框，原本是马萨诸塞州一栋十九世纪红砂石住宅的地下室门。任何人穿过门框都会被带到另一个现实。门外紧邻的地面是一片直径数千米的盐沼，门前十米处有一圈七根刻有浮雕的大理石柱。柱底深入下方一个巨大的球形空间，一个庞大的类人实体被系在背上的铁钩上，铁链与石柱相连。页面称七条铁链中有六条已断裂或受损。\n\n该门收容于第179收容区的一间加固房间中，有武装警卫把守。派驻人员须遵守严格条件，包括高强度心理筛查、驻守两个月后轮换、隐藏身份，以及对私人生活的限制。每日正午的太阳位置时会举行一项名为“220-卡拉巴萨斯”（Procedure 220-Calabasas）的仪式，仪式中的助手会向其他员工谎称为D级人员，而页面指出该助手实际上是员工。页面警告说，任何一步失败都可能引发世界末日级别的情况，届时人员须经门返回，收容室将被封锁。\n\n本档案分为若干权限层级，层级越高披露的内容越多。最低层级只有简短描述，物件等级已被删除；更高层级加入收容规则、仪式概要、石柱和盐沼之下的实体。访问记录显示员工在不同层级之间逐级查阅，且每次访问都有记录。大部分仪式内容保存在仅限最高权限查阅的文件中。\n\n仪式概要以一项警告和紧急命令的引用作结。页面还提到，设有一枚核装置，以备收容发生灾难性失效时使用。部分步骤和用语已被删除，因此无法仅凭本档案还原完整流程。"
+ },
+ "places": [
+  {
+   "stated": "19th-century Massachusetts brownstone",
+   "label": {
+    "en": "Massachusetts",
+    "zh": "马萨诸塞州"
+   },
+   "position": [
+    -71.8,
+    42.3
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-2317"
+   ]
+  }
+ ],
+ "heldAt": [
+  "area-179"
+ ],
+ "notes": [
+  {
+   "en": "The object class is shown as expunged at the lowest clearance and as Keter at higher levels. The Massachusetts point is the origin of the door, not the place where the anomaly acts. The page's 'Containment Area-179' is used as the facility id; the terminal's 'Site 179' is not given a separate id.",
+   "zh": "最低权限下物件等级被删除，较高权限下为Keter。马萨诸塞州标注点是门的来源地，而非异常发生地。页面中的“第179收容区”用作设施编号；终端中的“Site 179”未另行编号。"
+  },
+  {
+   "en": "The page's access history includes staff login details. Those details are not reproduced here.",
+   "zh": "页面的访问记录中包含员工登录信息，此处不予转录。"
+  }
+ ],
+ "sources": [
+  "scp-2317"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-186-discovery",
+ "kind": "discovery",
+ "title": {
+  "en": "SCP-186-A found in Tiszavár",
+  "zh": "SCP-186-A在蒂萨瓦尔被发现"
+ },
+ "summary": {
+  "en": "An anonymous call alerted regional authorities to the coffin's activation in a warehouse in Tiszavár, and the Foundation took custody of it in 1988.",
+  "zh": "1988年，一通匿名电话向地方当局报告了蒂萨瓦尔一座仓库中的棺材被启动，基金会随即将其收容。"
+ },
+ "date": {
+  "from": 1988,
+  "to": 1988,
+  "stated": "1988"
+ },
+ "place": {
+  "stated": "Tiszavár, Hungary",
+  "label": {
+   "en": "Tiszavár",
+   "zh": "蒂萨瓦尔"
+  },
+  "position": [
+   21.3,
+   47.9
+  ],
+  "precision": "city",
+  "country": "Hungary",
+  "sources": [
+   "scp-186"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-186",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-186",
+   "says": {
+    "en": "The file says SCP-186-A was found in an abandoned warehouse in Tiszavár, Hungary, in 1988, after an anonymous phone call about its activation reached regional authorities.",
+    "zh": "档案称，SCP-186-A于1988年在匈牙利蒂萨瓦尔的一座废弃仓库中被发现，起因是一通关于其启动的匿名电话打到了地方当局。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "scp-1000",
+ "type": "anomaly",
+ "designation": "SCP-1000",
+ "name": {
+  "en": "SCP-1000",
+  "zh": "SCP-1000"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-1000 is a nocturnal, ape-like hominin species that the file links with popular Bigfoot reports. A public article claims it has a lethal effect, but a restricted letter says that is false and that the species is as intelligent as humanity. Its populations are watched and contact is barred.",
+  "zh": "SCP-1000 是一种夜行性的类人猿，文件将其与民间的“大脚怪”目击报告对应。公开文章称其会致人死亡，但一封需三级权限才能阅读的信件否认了这一说法，并指出该物种的智力与人类相当。基金会对其进行监视，并禁止一切接触。"
+ },
+ "body": {
+  "en": "SCP-1000 is described as an omnivorous, nocturnal ape in the hominin branch, with a crest on the forehead and an intelligence reportedly close to a chimpanzee's. The public article describes a lethal pseudo-disease that makes anyone who observes the species risk sudden death. A restricted letter from Director Jones states that this is untrue: the species has no anomalous effect, and its intelligence is on a par with humanity's. The Foundation's own article is therefore partly misleading, and the letter says so.\n\nThe restricted letter gives a history. SCP-1000 once built a civilisation of its own, with organic technology and cities, and humanity overthrew it, took its tools and biological weapons, and erased most of its population along with the knowledge of it. Some survivors are believed to have kept the story. The file says the species is now regaining its knowledge and attempting contact, and that a few individuals can communicate in English. The Foundation's response is surveillance and restriction of contact.\n\nContainment is largely monitoring. Media reports are checked for verifiability, witnesses are discredited or given amnestics, and physical traces are recovered. Populations are concentrated in the Pacific Northwest of North America and in the Himalayas, and the species has been recorded on every continent in the last five years. Procedure 516-Lumina, a sonic method, was removed from the standard procedures but kept for emergencies, because the species may be developing resistance to it. Whether that resistance is deliberate is unknown.",
+  "zh": "SCP-1000 是一种杂食性夜行猿类，属于人族分支，额头有矢状脊，智力据称与黑猩猩相近。公开文章描述了一种会让观察者突然死亡的“伪疾病”。但一封由 Jones 主任撰写、需三级权限阅读的信件称，这一说法并不属实：SCP-1000 本身不会产生任何异常效应，其智力与人类相当。因此，公开文章部分内容具有误导性，信件对此作出了说明。\n\n信件还讲述了该物种的历史。SCP-1000 曾建立起自己的文明，拥有有机技术与城市。人类推翻了这一文明，夺取其技术与生物武器，抹去了大部分种群及相关记忆。据信仍有少数幸存者保存了这段历史。文件称，该物种正在重新获得失去的知识，并尝试与人类接触，其中少数个体能够用英语交流。基金会的应对方式是持续监视并限制接触。\n\n收容工作以监控为主：审查媒体报道的可核实性，使证人失去可信度或施以遗忘剂，并回收一切实物痕迹。已知种群主要集中在北美洲的太平洋西北地区和亚洲的喜马拉雅山脉，过去五年间各大洲都有相关记录。曾使用的 516-Lumina 声波程序已从标准规程中移除，但保留用于紧急情况，因为该物种可能正在对其产生抗性。该抗性是否为有意为之，目前尚不清楚。"
+ },
+ "places": [
+  {
+   "stated": "Pacific Northwest region of North America",
+   "label": {
+    "en": "Pacific Northwest, North America",
+    "zh": "北美洲太平洋西北地区"
+   },
+   "position": [
+    -121.5,
+    45.9
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-1000"
+   ]
+  },
+  {
+   "stated": "Himalayan Mountain range in Asia",
+   "label": {
+    "en": "Himalayas",
+    "zh": "喜马拉雅山脉"
+   },
+   "position": [
+    84.1,
+    28.4
+   ],
+   "precision": "region",
+   "country": "Nepal",
+   "sources": [
+    "scp-1000"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The public article and the restricted Level 3 letter contradict each other about the lethal effect and the species' intelligence. The entry reports the letter's account, which the page itself presents as the correction.",
+   "zh": "公开文章与三级权限信件在致死效应和该物种的智力问题上相互矛盾。本条目采用信件的说法，文件本身也以此作为更正。"
+  }
+ ],
+ "sources": [
+  "scp-1000"
+ ]
+}

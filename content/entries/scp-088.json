@@ -1,0 +1,49 @@
+{
+ "id": "scp-088",
+ "type": "anomaly",
+ "designation": "SCP-088",
+ "name": {
+  "en": "SCP-088",
+  "zh": "SCP-088"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-088 is a dormant, mummy-like humanoid with reptilian features, recovered from a buried complex beneath Los Angeles. It is held in an acrylic case at low temperature because waking it releases corrosive fluid and a compound that spreads a painful mutation.",
+  "zh": "SCP-088是一具类爬行动物外形、状如木乃伊的人形生物，处于休眠状态，发现于洛杉矶地下的一处遗迹。由于它苏醒后会释放腐蚀性液体和能引发痛苦变异的化合物，因此需要以低温和亚克力箱加以收容。"
+ },
+ "body": {
+  "en": "SCP-088 is a humanoid whose posture and appearance suggest a mummy, but it is in hibernation rather than death. Research suggests it is about six thousand years old and can release harmful biological substances through its mouth and hands. Certain of those substances could have strategic value if reproduced, but that research is on hold until they can be collected without waking the subject.\n\nContainment requires an airtight acrylic case, a room built from plastic, rubber or ceramic so that the subject cannot escape, a temperature no higher than 15 degrees Celsius, and level 4 hazardous material protocols for anyone who enters. Staff who ignore these rules or show signs of mutation are reduced to D-class personnel and kept under observation.\n\nThe subject was found in 193█ in a tunnel complex below Los Angeles, together with the remains of 23 similar beings that appear to have been human. The discovery was first publicised by a man with an unorthodox detection device, who claimed the tunnels were the lost city from Hopi legend. The complex was much smaller than the legend and most artefacts were too corroded to be useful, except for a long carved message, which is partly translated in a separate document.\n\nIn more than seventy years, SCP-088 has woken twice. Each time, a caustic fluid dissolved most metals and minerals, and personnel exposed to its propagating compound were changed into copies of its appearance. Those who took in large doses died after sacrificing themselves to protect the subject. The second breach was ended by sealing the facility, cooling it, and letting the subject settle back into hibernation on a pedestal built from equipment. The current approach of low temperature and non-metal containment has held, and SCP-088 was reclassified as Safe in 19██.",
+  "zh": "SCP-088是一个人形生物，外形和姿态都像木乃伊，但实际上只是处于休眠，并未死亡。据研究估计它约有六千年历史，能从口部和双手分泌有害的生物化合物。其中部分物质如能复制，可能具有战略价值，但在无法不惊醒它的前提下采集之前，相关研究已经搁置。\n\n收容要求包括：使用密封的亚克力箱；收容室须以塑料、橡胶或陶瓷建造，防止它逃脱；温度不得高于摄氏15度；进入者须遵守四级危险材料规程。无视规程或出现变异迹象的员工将被降为D级人员并接受观察。\n\n该生物于193█年在洛杉矶地下的一处隧道群中被发现，同时发现了23具外形相似、原本似乎是人类的遗骸。最早公开此事的人使用一种不成熟的探测装置，声称这些隧道就是霍皮族传说中失落的城市。实际遗迹远比传说中小，大部分文物已严重锈蚀，唯有一段刻在隧道墙上的长篇文字提供了部分线索，其译文记录于另一份文档中。\n\n在七十多年的收容史中，SCP-088曾两次苏醒并突破收容。每次都有腐蚀性液体溶解了设施中大部分的金属和矿物，接触其繁殖化合物的人员则变异为与它相似的形态；大量摄入者为保护它而主动牺牲。第二次突破是通过封锁设施、降低温度，使它重新入眠，并躺在由废弃设备搭成的基座上结束的，变异人员随后已被中和。目前的低温和非金属收容方案运行良好，该生物于19██年被重新归类为Safe级。"
+ },
+ "places": [
+  {
+   "stated": "Los Angeles, California",
+   "label": {
+    "en": "Los Angeles",
+    "zh": "洛杉矶"
+   },
+   "position": [
+    -118.244,
+    34.052
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-088"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The discovery year (193█) and the reclassification year (19██) are partly redacted; the dated event uses the range 1930 to 1939.",
+   "zh": "发现年份（193█）和重新归类年份（19██）部分被遮蔽；带日期的事件使用1930至1939的年份范围。"
+  },
+  {
+   "en": "The page's legend of the Hopi tribe and the 1934 newspaper coverage are described in the page but are not placed on the map.",
+   "zh": "页面提及的霍皮族传说和1934年的报纸报道未在地图上标注。"
+  }
+ ],
+ "sources": [
+  "scp-088"
+ ]
+}

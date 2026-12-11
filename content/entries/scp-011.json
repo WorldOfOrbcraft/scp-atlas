@@ -1,0 +1,45 @@
+{
+ "id": "scp-011",
+ "type": "anomaly",
+ "designation": "SCP-011",
+ "name": {
+  "en": "SCP-011",
+  "zh": "SCP-011"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-011 is a granite Civil War memorial statue in Woodstock, Vermont. It began moving in 1995 and became self-aware and able to speak, and its containment procedures were dropped in 2004.",
+  "zh": "SCP-011 是位于佛蒙特州伍德斯托克的一座花岗岩南北战争纪念雕像。它于 1995 年开始活动，之后获得了自我意识并能够说话，其收容程序于 2004 年取消。"
+ },
+ "body": {
+  "en": "SCP-011 is a granite statue of a young soldier holding a musket, carved from local stone. The statue occasionally fires at birds that land on it or defecate on it, and its shots are the sound of a firearm, although only granite is loaded. It is distressed by large amounts of droppings, and on rare occasions has fired at people. Cleaning the statue and its surroundings was once required every day, and staff had to be at the site in pairs after dark.\n\nThe maintenance brief records a timeline of its development. The first movement was reported in 1995, and the statue began to shoot in the same year. It was registered and placed under containment in 1996, and it was seen moving around in 1997. In 2000 it answered a caretaker in a voice described as human, its first speech. Over the next few years it held conversations with staff, stopped shooting birds, stepped down from its pedestal, and by 2003 to 2004 reached a human level of self-awareness.\n\nThe statue's containment procedures were dropped in 2004, and custody was transferred to a staff member. A later report says the statue has become romantically attached to her, and a psychological test in 2006 gave it an IQ of 133. The file says the statue remains under constant observation.\n\nThe file is a short containment note, followed by a maintenance document in restricted form. The document is organised as a dated timeline of landmark events, and it is archived with a higher clearance than the containment note.",
+  "zh": "SCP-011 是一座花岗岩雕像，雕刻的是一名手持步枪的年轻士兵，石料取自当地。雕像偶尔会向停在身上或在身上排泄的鸟开枪，其射击声与普通火器相似，但装填的只有花岗岩弹丸。大量粪便会令它感到苦恼，极少数情况下它也曾对人员开枪。雕像及周边区域曾要求每天清理，入夜后工作人员须成对前往现场。\n\n维护简报记录了它的发展历程。1995 年首次报告其活动，同年它开始射击。1996 年它被登记并纳入收容，1997 年有人看到它四处走动。2000 年，它第一次以类似人类的声音回应一名看守人员，这是它首次说话。此后数年间，它与工作人员交谈，停止向鸟射击，并从底座上走了下来。到 2003 年至 2004 年间，它达到了人类水平的自我意识。\n\n雕像的收容程序于 2004 年取消，监管权转交给一名工作人员。之后的报告称，雕像对她产生了恋慕之情；2006 年的一次心理测试显示它的智商为 133。档案称，它目前仍处于持续观察之下。\n\n本档案先为简短的收容说明，随后是一份以受限形式保存的维护文件。该文件以按日期排列的时间线记录关键事件，其归档的权限等级高于收容说明。"
+ },
+ "places": [
+  {
+   "stated": "Woodstock, Vermont",
+   "label": {
+    "en": "Woodstock, Vermont",
+    "zh": "佛蒙特州伍德斯托克"
+   },
+   "position": [
+    -72.519,
+    43.621
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-011"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page states that containment procedures were nullified in 2004. Names of caretakers and staff are redacted, and the 2004 custody transfer does not give a location. The entry follows the page's dates as written. The statue is at its memorial in Woodstock, not in a facility.",
+   "zh": "页面称收容程序已于 2004 年取消。看守人员与工作人员的姓名均已删节，2004 年的监管权转移亦未说明地点。本条目依页面所载日期记录。雕像位于伍德斯托克的纪念碑处，而非设施之内。"
+  }
+ ],
+ "sources": [
+  "scp-011"
+ ]
+}

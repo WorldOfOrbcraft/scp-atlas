@@ -1,0 +1,50 @@
+{
+ "id": "scp-199-istanbul-2018",
+ "kind": "incident",
+ "title": {
+  "en": "Mass burst over Istanbul",
+  "zh": "伊斯坦布尔上空的集体破裂事件"
+ },
+ "summary": {
+  "en": "More than fifty SCP-199-2 bladders burst at once over Istanbul, releasing acidic slime that damaged a road junction and caused three casualties.",
+  "zh": "伊斯坦布尔上空有五十多个SCP-199-2囊体同时破裂，释放出的酸性黏液损毁了一个路口，造成三人伤亡。"
+ },
+ "date": {
+  "from": 2018,
+  "to": 2018,
+  "stated": "09/21/2018"
+ },
+ "place": {
+  "stated": "Istanbul, Turkey",
+  "label": {
+   "en": "Istanbul",
+   "zh": "伊斯坦布尔"
+  },
+  "position": [
+   28.978,
+   41.009
+  ],
+  "precision": "city",
+  "country": "Turkey",
+  "sources": [
+   "scp-199"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-199",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-199",
+   "says": {
+    "en": "The page dates the collective cloud and burst to 21 September 2018 in Istanbul, and says the burst caused three casualties and damage to a road intersection.",
+    "zh": "页面称2018年9月21日伊斯坦布尔出现集体囊体云并破裂，造成三人伤亡及路口受损。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

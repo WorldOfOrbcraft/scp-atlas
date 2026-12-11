@@ -1,0 +1,19 @@
+{
+ "id": "goi-oneiroi-collective",
+ "type": "group",
+ "name": {
+  "en": "Oneiroi Collective",
+  "zh": "梦境集合体"
+ },
+ "summary": {
+  "en": "A believed collective consciousness of dreaming people and dream-based entities, known to the Foundation only through analysis, interviews and the objects it leaves behind.",
+  "zh": "一个被认为由做梦者与梦境实体构成的集体意识。基金会只能通过分析研究、访谈，以及它遗留下的物品来了解它。"
+ },
+ "body": {
+  "en": "The Oneiroi Collective (GoI-31) is believed to be a shared consciousness made up of dreaming people and dream-based entities. The Foundation's knowledge of it comes only from analysis, interviews and the anomalous objects it leaves behind.\n\nIntelligence indicates that other Groups of Interest have recorded it, usually with a level of contact similar to the Foundation's. It appears able to reach even highly isolated entities, such as “Nobody”. Whether it has any goals is unknown.",
+  "zh": "梦境集合体（GoI-31）被认为是由做梦者与梦境实体构成的共享意识。基金会对它的了解，仅来自分析研究、访谈，以及它遗留的异常物品。\n\n情报显示，其他异常团体也曾对其有过记录，接触程度大体与基金会相当。它似乎能够与“无名氏”这类极度孤立的实体取得联系。它是否怀有任何目的，目前尚不清楚。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

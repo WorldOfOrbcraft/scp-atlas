@@ -1,0 +1,24 @@
+{
+ "id": "scp-173",
+ "type": "anomaly",
+ "designation": "SCP-173",
+ "name": {
+  "en": "SCP-173",
+  "zh": "SCP-173"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-173 is a hostile, animate statue built from concrete and rebar. It cannot move while anyone has it in direct sight, so it is kept in a locked container at Site-19 and watched at all times.",
+  "zh": "SCP-173 是一尊具有敌意、能够活动的混凝土与钢筋雕像。只要有人直接注视它，它便无法移动。它被锁在 Site-19 的容器中，任何时候都必须有人在旁观察。"
+ },
+ "body": {
+  "en": "SCP-173 is a humanoid figure made of concrete and rebar, with traces of spray paint on its surface. Its origin is unknown. It is classed as Euclid and described as animate and hostile. It can kill by breaking the neck or by strangling, but it is unable to move as long as it remains under direct observation.\n\nContainment is a locked enclosure that may only be entered by groups of at least three, with the door relocked behind them. For the whole visit, two people must keep their eyes on the object, and staff are told to warn one another before they blink. If an attack happens, Class 4 hazardous object procedures apply. The enclosure is cleaned every two weeks.\n\nThe file records a few odd details. Scraping sounds from an empty container are treated as normal, and any change should be reported to the duty supervisor. A reddish-brown stain on the floor, a mixture of blood and waste of unknown origin, is cleaned along with the room. The only date given is the move of the object to Site-19 in 1993.",
+  "zh": "SCP-173 是一尊由混凝土和钢筋构成的人形雕像，表面残留着喷漆痕迹，来源不明。该物体被归类为欧几里得级，具有活性且充满敌意：它可能以扭断颈骨或勒颈的方式杀人，但只要持续处于直接观察之下，它便无法移动。\n\n收容方式为上锁的专用容器。进入时至少需要三人，门须在他们进入后立即重新上锁。整个探视过程中，必须有两人与它保持目光接触，进入者之间还要互相提醒，在眨眼前先告知对方。如果发生袭击，则适用危险等级四的有害物体规程。容器每两周清理一次。\n\n文件还记录了一些异常现象：容器内无人时传出的石料刮擦声被视为正常，但任何变化都应报告值班主管。地面上的红褐色污渍是血液与排泄物的混合物，来源不明，清理时与房间一并处理。文件中唯一给出的时间是 1993 年该物体被转移至 Site-19。"
+ },
+ "heldAt": [
+  "site-19"
+ ],
+ "sources": [
+  "scp-173"
+ ]
+}

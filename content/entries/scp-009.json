@@ -1,0 +1,50 @@
+{
+ "id": "scp-009",
+ "type": "anomaly",
+ "designation": "SCP-009",
+ "name": {
+  "en": "SCP-009",
+  "zh": "SCP-009"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-009 is a large volume of red-tinted water that turns other water into itself. It must be kept frozen in a sealed tank, and its spread has been tested only on a few subjects before testing was stopped.",
+  "zh": "SCP-009 是一大量带有鲜红色泽的水，能将其他水源转化为同样的物质。它必须冻结保存在密封的储罐中，相关测试仅在少数人员身上进行，之后已停止。"
+ },
+ "body": {
+  "en": "SCP-009 is a large volume of water-like liquid with a bright red colour that persists in every phase. It is liquid between -100 and 0 degrees Celsius, solid above 0 degrees, and vapour below -100 degrees. Its molecules appear to match those of ordinary water, except for an unexplained difference in how it holds heat. Its most dangerous property is contamination: any water it touches gradually takes on its properties, and anything containing that water can also be converted, including seawater and blood.\n\nDuring testing, the conversion of a person followed a set of stages, beginning with a slight warmth, then the forming of frost on the exposed area, and then a runaway reaction through the body. Conversion took longer in cold conditions, and the affected people could remain conscious for hours. Testing on personnel was stopped in 20██, and the file restricts the handling of the substance to controlled amounts.\n\nThe object was retrieved from a remote coastline in Alaska after a group of seal hunters were found encased in red ice, and the Foundation was called in by a local community. The file's addenda note that the coast was dry and cold, and that a site nearer to water would have risked a catastrophe. The Foundation considered upgrading the object to Keter, but the Overseer Council kept it at Euclid. A cross-universe test using a related object is also reported, which produced widespread changes to plant life. That report is marked as pending review.\n\nThe file is a containment record, with an addendum recording retrieval and a series of memos. It includes an O5 memo recording the council's decision and an experiment record from another universe, presented as a separate report.",
+  "zh": "SCP-009 是大量的类水液体，呈鲜亮的红色，且在任何相态下都保持这一颜色。它在 -100 摄氏度至 0 摄氏度之间为液态，高于 0 摄氏度时为固态，低于 -100 摄氏度时则化为类似蒸汽的气态。它的分子与普通水分子看似一致，只是储热方式存在无法解释的差异。最危险的特性是污染：它接触到的任何水都会逐渐获得其特性，包含这些水的物质也会被转化，包括海水与血液。\n\n测试中，人体的转化依循一系列阶段：起初只有轻微的温热感，随后暴露部位开始结霜，继而在体内形成失控的反应。在寒冷环境中，转化速度会减慢，受影响者可以保持数小时的意识。对人员的测试已于 20██ 年停止，档案规定该物质只能在受控的小剂量下处理。\n\n该物体取自阿拉斯加一处偏远海岸，当地社群报告说，有一群海豹猎人被发现包裹在红色的冰中，基金会因此介入。档案附录指出，这片海岸干燥而寒冷，若地点更靠近水域，将可能造成灾难性后果。基金会曾考虑将其升级为 Keter 级，但监督者议会维持了 Euclid 级的分类。档案还记录了一项使用相关物体的跨宇宙测试，测试造成了广泛的植物变异；该报告标注为待审。\n\n本档案为收容记录，附有记录回收过程的附录与一系列备忘录。其中包括一份记录议会决定的 O5 备忘录，以及一份来自另一个宇宙的实验记录，后者作为独立报告列出。"
+ },
+ "places": [
+  {
+   "stated": "Alaska",
+   "label": {
+    "en": "Alaska",
+    "zh": "阿拉斯加州"
+   },
+   "position": [
+    -152,
+    64
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-009"
+   ]
+  }
+ ],
+ "related": [
+  "scp-3023",
+  "scp-107",
+  "scp-507"
+ ],
+ "notes": [
+  {
+   "en": "The town in Alaska is redacted, so the place is shown at state level. The date of the retrieval is given as 11/05/19██, and the year is therefore masked. The page does not name the facility where the object is held. The cross-universe test is marked as pending review, and its application to this universe is not established.",
+   "zh": "阿拉斯加的城镇名称已删节，因此地点仅标注到州一级。回收日期为 11/05/19██，年份为遮蔽形式。页面未说明物体所在的设施名称。跨宇宙测试标注为待审，其在本宇宙的适用性尚未确定。"
+  }
+ ],
+ "sources": [
+  "scp-009"
+ ]
+}

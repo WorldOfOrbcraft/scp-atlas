@@ -1,0 +1,30 @@
+{
+ "id": "scp-004",
+ "type": "anomaly",
+ "designation": "SCP-004",
+ "name": {
+  "en": "SCP-004",
+  "zh": "SCP-004"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-004 is an old barn door and a set of twelve rusted keys. The door opens onto a space that is far larger than the building around it, and most keys open a hostile dimension. Site-62 was built inside the door's space.",
+  "zh": "SCP-004 由一扇旧谷仓门和一组十二把生锈的钥匙组成。门后的空间远比门外的建筑宏大，大多数钥匙通向敌对维度。基金会在门后的空间内建造了 62 号站点。"
+ },
+ "body": {
+  "en": "SCP-004 consists of a wooden barn door, which is the entrance to a derelict factory, and twelve keys that were found in an iron lockbox. Each key fits the same lock on a large barred door inside the factory. Opening the door with most keys is fatal: the subjects were torn apart, and their remains turned up in scattered places or not at all. Only two keys were judged to lead to a survivable result, and of the subjects who used them, one returned unharmed and the other was left unable to speak. Later tests suggested that other keys may open other doors, and the dimension beyond SCP-004-1 has different physical laws.\n\nThe file gives a dated chronology from 1949 to 2003. Juvenile trespassers who had found the keys were taken into custody, and a friend of theirs who had opened the door was torn apart. The Foundation took over the site and fenced it off. A facility, Site-62, was built behind the door in 1999 and became operational in 2000. Personnel who worked there were required to live on site after anomalies affected their sense of time. The 2003 power outage affected the facility, and personnel reported sensing creatures they could not see.\n\nThe file describes space-time anomalies: staff who leave report lost time, and the remains of two people who had used the keys reappeared outside the door years later. Testing suggests that the largest space beyond the door is not measurable, and that some objects appear in other places or times. Current research aims to find ways of surviving the hostile environments and to learn whether the other keys open doors elsewhere.\n\nThe file is a containment record with a chronological history, followed by appendices on the mental effects of one key and on an additional object found later in the factory, a wooden box whose interior is larger than its outer dimensions.",
+  "zh": "SCP-004 由一扇木制谷仓门和十二把铁盒中找到的钥匙组成。门是一座废弃工厂的入口，每把钥匙都能打开工厂内一扇大型铁栅门的同一把锁。使用大多数钥匙开门都会致死：受试者会被撕裂，其遗骸散落各处，甚至完全无法找回。只有两把钥匙被判定为可以存活的，使用它们的两名受试者中，一人安然返回，另一人则失去了说话的能力。后续测试提示，其他钥匙或许也能打开别处的门，并且 SCP-004-1 之外的维度遵循不同的物理规律。\n\n档案按时间顺序记录了 1949 年至 2003 年间的经过。最早发现钥匙的几名少年闯入者被拘留，他们的一名同伴在打开门后被撕成数段。基金会接管了该地并加以围栏封锁。1999 年，基金会在门后建立了 62 号站点，并于 2000 年投入使用。站内人员因为异常现象影响了时间感，被要求全员在站内居住。2003 年的停电事件波及了设施，人员报告说感觉到有看不见的生物存在。\n\n档案描述了时空异常：离开设施的人员报告时间丢失，而曾使用钥匙的两人，其遗骸在数年后重新出现在门外。测试显示，门后最大的空间无法测量，部分物体会出现在其他地点或时间。目前的研究目标是找到在敌对环境中生存的办法，并查明其他钥匙是否能打开别处的门。\n\n本档案先为收容记录与按时间排列的历史，其后附有两份附录：一份记录某把钥匙使用者的精神影响，另一份记述工厂中后来发现的一只木箱，其内部空间大于其外部尺寸。"
+ },
+ "heldAt": [
+  "site-62"
+ ],
+ "notes": [
+  {
+   "en": "The location of the factory and of the federal property near the door are redacted, so the entry is not placed on the map. Many dates after 1950 are masked or expunged, and the keys' effects are described only in general terms. The number of casualties in the early tests is not stated in full on the page.",
+   "zh": "工厂的位置及门附近的联邦土地名称均已删节，因此本条目未在地图上标注地点。1950 年之后的许多日期被遮蔽或删除，钥匙的效果仅作概括性描述。页面未完整记录早期测试的伤亡数字。"
+  }
+ ],
+ "sources": [
+  "scp-004"
+ ]
+}

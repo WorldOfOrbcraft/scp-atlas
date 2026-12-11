@@ -1,0 +1,27 @@
+{
+ "id": "scp-035",
+ "type": "anomaly",
+ "designation": "SCP-035",
+ "name": {
+  "en": "SCP-035",
+  "zh": "SCP-035"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-035 is a white porcelain mask that seeps a corrosive fluid and can take over a human host, causing brain death. It is kept sealed in glass in a shielded room, and its addenda record escalating and increasingly strange incidents.",
+  "zh": "SCP-035 是一张白色瓷质面具，会渗出腐蚀性液体，并能附着于人的面部，使宿主脑死亡，此后由面具以其意识占据身体。它被密封在玻璃容器中，收容于屏蔽房间内。附录记录了不断升级、日益怪异的事件。"
+ },
+ "body": {
+  "en": "SCP-035 is a white porcelain comedy mask that sometimes changes to a tragedy mask, and all existing images of it change to match. A corrosive fluid constantly seeps from its eye and mouth openings, and it dissolves anything it touches, including living tissue. When placed on a human face, it overlaps the host's brain activity and kills it, after which the body speaks as the mask's consciousness. It can also animate humanoid objects such as mannequins and corpses, though those bodies eventually decay.\n\nThe mask is sealed in glass at least 10 cm thick, inside a steel, iron and lead-shielded room with triple-locked doors. Two armed guards must be outside, a psychologist must be on site, and researchers may not touch it. The file says it can persuade and manipulate people through conversation. It has supplied information, but it has also prompted suicides and turned people into servants. It has repeatedly tried to escape using staff, and it has been denied host privileges. The glass case must be replaced every two weeks, and the old one is disposed of through SCP-101.\n\nLater addenda describe the containment room itself becoming dangerous. Blood seeps from the walls and forms words and diagrams, electronics fail, and staff report whispering and apparitions. A coating meant to block its influence reduced harm outside the cell but made the cell more dangerous within. The file records repeated deaths and suicides among staff, and it says the object may need moving to a new cell.",
+  "zh": "SCP-035 是一张白色瓷质喜剧面具，偶尔会变为悲剧面具，此时所有已有的该物体影像也会随之改变。面具的眼孔和嘴孔持续渗出腐蚀性液体，它接触过的物品乃至活体组织都会逐渐分解。当它被戴在人脸上时，会与宿主的脑活动重叠，致使宿主脑死亡，此后身体便以面具的意识说话。它也能驱动人形物体，如人体模型与尸体，但这些躯体最终都会腐烂。\n\n面具被封在至少 10 厘米厚的玻璃容器中，置于钢铁与铅屏蔽的房间内，门需三重上锁。门外必须有两名武装守卫，现场须有心理学家，研究人员不得接触它。据记载，它能通过交谈影响和操纵他人，既提供过有价值的信息，也曾诱使人员自杀或沦为仆从。它多次利用人员试图逃脱，宿主权限也已被取消。玻璃容器每两周必须更换，旧容器须交由 SCP-101 处理。\n\n后期附录记录了收容室本身的危险性：墙壁渗出血液并形成文字与图案，电子设备失灵，工作人员听到低语并看到幻影。为阻隔其影响而在墙面涂覆的材料减少了房间外的危害，却使室内变得更加危险。文件记录了多名人员死亡或自杀，并称该面具可能需要迁移至新的房间。"
+ },
+ "related": [
+  "scp-682",
+  "scp-4715",
+  "scp-148",
+  "scp-101"
+ ],
+ "sources": [
+  "scp-035"
+ ]
+}

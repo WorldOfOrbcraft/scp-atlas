@@ -1,0 +1,22 @@
+{
+ "id": "goi-dark-sushi",
+ "type": "group",
+ "name": {
+  "en": "Dark Sushi",
+  "zh": "黑暗寿司"
+ },
+ "summary": {
+  "en": "A group of sushi chefs running a chain of restaurants that deals in food anomalies. Its \"sushi\" includes foods that are not normally sushi, with unpredictable effects, and the group is actively recruiting and expanding.",
+  "zh": "一个经营餐厅连锁的寿司厨师团体，专门处理食物异常。其“寿司”包括通常并不属于寿司的食材，效果难以预测，该团体正在积极招募并扩张。"
+ },
+ "body": {
+  "en": "This outfit is a collective of sushi cooks who specialise in food-related anomalies. It is organised like a restaurant chain or franchise, with several restaurants and staff at each. Several members have anomalies similar to those of SCP-1134-JP. However, the group's sushi includes foods not normally classed as sushi, and the effects these produce, designated SCP-1134-JP-1, are unpredictable.\n\nThe group's founding and founder are unclear, but its present head goes by Yami (闇), which the page glosses as \"the Dark\". Research suggests the group is partly motivated by discontent with traditional sushi-eating culture. It is recruiting new members and working on technology tied to SCP-1134-JP-1.\n\nDark Sushi has grown quickly within the paranormal food community, possibly through psychological manipulation, and many members will resort to force and intimidation. The Foundation keeps watch as the group expands and forms links with other groups of interest.",
+  "zh": "黑暗寿司是一个专注于食物异常的寿司厨师团体。它的组织方式类似餐饮连锁或加盟体系，由多家餐厅构成，每家都有自己的员工。部分成员具有与SCP-1134-JP类似的异常特性。但该团体所用的“寿司”包括通常不被归为寿司的食材，由此产生的效果（编号SCP-1134-JP-1）难以预测。\n\n该团体的成立时间与创始人均不清楚，但目前的领导者被确认为一名自称“闇”（意为“黑暗”）的人物。研究认为，该团体的动机部分源于对传统寿司饮食文化的不满。目前它正积极招募成员，并研发与SCP-1134-JP-1相关的技术。\n\n黑暗寿司在超自然饮食圈中迅速壮大，可能借助了心理操控手段，大多数成员都愿意诉诸暴力与强迫手段。随着该团体扩张并与其他关注团体建立联系，基金会将持续对其保持警惕。"
+ },
+ "related": [
+  "scp-1134-jp"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "scp-035-discovery",
+ "kind": "discovery",
+ "title": {
+  "en": "SCP-035 found in a Venice crypt",
+  "zh": "SCP-035 在威尼斯墓穴中被发现"
+ },
+ "summary": {
+  "en": "A sealed crypt inside an abandoned house in Venice yielded SCP-035. The year is partly masked as 18██.",
+  "zh": "SCP-035 在威尼斯一座废弃住宅的密封墓穴中被发现。年份部分被涂黑，记作 18██。"
+ },
+ "date": {
+  "from": 1800,
+  "to": 1899,
+  "stated": "18██"
+ },
+ "place": {
+  "stated": "Venice",
+  "label": {
+   "en": "Venice",
+   "zh": "威尼斯"
+  },
+  "position": [
+   12.33,
+   45.438
+  ],
+  "precision": "city",
+  "country": "Italy",
+  "sources": [
+   "scp-035"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-035",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-035",
+   "says": {
+    "en": "The file states that the mask was recovered from a sealed crypt inside an abandoned house in Venice, with the year partly masked.",
+    "zh": "文件称，该面具是在威尼斯一座废弃住宅的密封墓穴中被发现的，年份部分已被涂黑。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

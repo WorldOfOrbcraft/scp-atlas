@@ -1,0 +1,55 @@
+{
+ "id": "scp-4231",
+ "type": "anomaly",
+ "designation": "SCP-4231",
+ "name": {
+  "en": "SCP-4231",
+  "zh": "SCP-4231"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-4231 is a house and shop in the abandoned town of North Access, Cornwall, linked to a medieval tomb beneath a lake and to SCP-2317. The page collects interviews, excerpts and reports about a 1989 incident in the town, and much of its content is graphic and is summarised here only in general terms.",
+  "zh": "SCP-4231是康沃尔郡废弃小镇“北通道”（North Access）中的一座住宅兼店铺，它与湖底的一座中世纪墓穴以及SCP-2317相连。页面收录了关于该镇1989年事件的访谈、摘录与报告，其中大量内容较为露骨，此处只作概括描述。"
+ },
+ "body": {
+  "en": "SCP-4231 is a three-storey house with a shop on the ground floor, in the abandoned town of North Access, Cornwall. Two Type Green entities previously lived there. The building sits by a lake and its basement runs under the lakebed to a tomb structure, SCP-4231-3, which dates to medieval Europe and is connected by a narrow passage to the chamber of SCP-2317. The town shows signs of flash flooding and decay, and it has not been occupied since the 1989 incident.\n\nThe building is held in a containment area surrounded by a long fence, with reinforced doors and boarded windows. The entrance to the tomb is hidden, and access is restricted. The Foundation has been unable to explain how the tomb remained undamaged while the town around it flooded, and it treats the building as an active risk while the connected chamber is studied.\n\nThe entry is structured as a collection of documents: a textbook chapter on the 1989 Cornwall incident, interviews with survivors and staff, a confiscated 1994 document about a ritual practised there, and a series of smaller pieces. The 1989 incident began when investigators from London responded to suspicious calls from the town and found a large number of dead residents and animals. The page describes the event as one of the deadliest in its records.\n\nMuch of the material concerns people harmed by the Type Green entities and by the ritual, and it includes graphic accounts of abuse. These are not reproduced here. The entry's main factual content is the building's setting, its link to the tomb and to SCP-2317, and the circumstances of the 1989 incident.",
+  "zh": "SCP-4231是康沃尔郡已废弃的北通道镇中一栋三层的住宅兼店铺。此前有两个Type Green实体曾居住其中。建筑临湖而建，地下室延伸至湖底，连接一座中世纪欧洲风格的墓穴结构SCP-4231-3，墓穴通过一条狭窄通道与SCP-2317的收容室相通。该镇有骤发洪水和腐朽的迹象，自1989年事件后无人居住。\n\n该建筑位于一片被长篇围栏包围的收容区内，前后门已换成加固金属门，一楼窗户全部封死。通往墓穴的入口被隐藏，并且受到严格限制。基金会无法解释在整个小镇被洪水淹没的情况下，墓穴为何完好无损，并在研究相连收容室期间，仍将该建筑视为现存风险。\n\n条目由一系列文件组成：关于1989年康沃尔事件的教科书章节、幸存者与员工的访谈、一份1994年被没收的、关于当地仪式的文件，以及若干较短的片段。1989年事件始于伦敦的收容调查员收到小镇的可疑来电后前往调查，发现大量居民和动物死亡。页面称该事件是基金会记录中最致命的事件之一。\n\n大量材料涉及Type Green实体和仪式对人员造成的伤害，其中包括露骨的伤害记述，此处不予复述。本条目的主要事实内容为：建筑所处的环境、它与墓穴及SCP-2317的联系，以及1989年事件的经过。"
+ },
+ "places": [
+  {
+   "stated": "North Access, Cornwall",
+   "label": {
+    "en": "Cornwall",
+    "zh": "康沃尔郡"
+   },
+   "position": [
+    -4.7,
+    50.4
+   ],
+   "precision": "county",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-4231"
+   ]
+  }
+ ],
+ "heldAt": [
+  "area-4231"
+ ],
+ "related": [
+  "scp-2317"
+ ],
+ "notes": [
+  {
+   "en": "North Access is a fictional town. The page names only 'Cornwall' alongside investigators from London, so the point is placed at Cornwall, England, which is an interpretation; the page does not state the country. The containment area is given as 'area-4231', and the entry is listed in heldAt on that basis.",
+   "zh": "北通道镇为虚构城镇。页面只提及“康沃尔”及来自伦敦的调查员，因此标注点设于英格兰的康沃尔郡，这是一种解读，页面并未明确国家。收容区为“area-4231”，据此列入heldAt。"
+  },
+  {
+   "en": "The page's object class is Euclid. Much of the page is graphic and is summarised only in general terms, and some sub-articles are marked as adult content.",
+   "zh": "页面的物件等级为Euclid。页面大部分内容较为露骨，此处只作概括；部分子条目被标注为成人内容。"
+  }
+ ],
+ "sources": [
+  "scp-4231"
+ ]
+}

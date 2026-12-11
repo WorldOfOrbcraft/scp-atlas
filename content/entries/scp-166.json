@@ -1,0 +1,48 @@
+{
+ "id": "scp-166",
+ "type": "anomaly",
+ "designation": "SCP-166",
+ "name": {
+  "en": "SCP-166",
+  "zh": "SCP-166"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-166 is a young woman with animal-like features whose presence makes nearby manufactured objects revert to an unworked state. It is held at Site-19 under strict biocontainment.",
+  "zh": "SCP-166是一名具有动物特征的年轻女性，其周围的人造物会逐渐退回未加工的状态。它被收容于Site-19站点的生物收容区内。"
+ },
+ "body": {
+  "en": "SCP-166 is a female human in her late teens, with antler-like growths, hoofed feet and a stubby tail, although genetic analysis finds no abnormal traits. Within about fifteen metres of it, artificial objects slowly return to an unworked state: complex machines and vehicles fail within hours, stone and organic materials decay very slowly, and plants sprout in unlikely places. It is also highly sensitive to synthetic materials and pollutants, which can bring on severe breathing attacks.\n\nIt is held in a biocontainment zone at Site-19 with a sealed antechamber and air purification. Staff wear special suits, and its clothing and food must be organic and minimally processed. Personal requests are reviewed by the site director, and the file records a mix of approvals and refusals, including a request for an outside telephone line that was turned down.\n\nThe file states that SCP-166 was born to a threat entity that the Foundation describes in goddess-like terms, and that the entity's child was later smuggled out by a defecting agent who had been ordered to terminate it. SCP-166 lived in a convent in County Galway, Ireland, until about the age of twelve, when a visitor discovered it and it came into Foundation custody. Key details, including the identities of its parents, are redacted.\n\nMost of the document consists of two addenda: a set of biweekly interview logs between SCP-166 and its chaplain, in which it asks about its family, and a disciplinary transcript about a staff member who tried to contact it. A note found in its containment area, written on its sixteenth birthday, is also reproduced and gives, in general terms, the reasons for the writer's actions.",
+  "zh": "SCP-166是一名十几岁的女性，长有鹿角、蹄状足部和短尾，但基因分析未发现异常。在其周围约十五米范围内，人造物会慢慢退回未加工的状态：复杂的机械与车辆数小时内便会失效，石料与有机材料衰变得极慢，植物还会在意想不到的地方萌发。它对合成材料和污染物异常敏感，接触或吸入后可能引发严重的呼吸发作。\n\n它被收容在Site-19站点的生物收容区内，设有密封的前室与空气净化系统。工作人员需穿着特制防护服，其衣物与食物都必须是有机且少经加工的。个人物品的申请由站点主管审核，档案中既有批准也有驳回，其中包括一项与外界通话的申请，最终被拒绝。\n\n档案称，SCP-166的母亲是一个被基金会以类女神形象描述的威胁实体。它的孩子后来被一名奉命处决它、却选择叛逃的特工偷偷送走。SCP-166在爱尔兰戈尔韦郡的一所修道院中生活，直到约十二岁，一名来访者发现了它，之后它被基金会收容。关于其父母身份等关键信息已被编辑。\n\n文件的大部分内容为两份附录：一是SCP-166与随行神父之间每两周一次的访谈记录，它在其中询问自己的家人；二是一份纪律处分记录，涉及一名试图与它联系的工作人员。收容区内发现的一封信也被收录其中，写于它的十六岁生日，信中大致说明了写信人当年行动的原因。"
+ },
+ "places": [
+  {
+   "stated": "Our Lady of Mercy Convent, County Galway, Ireland",
+   "label": {
+    "en": "County Galway",
+    "zh": "戈尔韦郡"
+   },
+   "position": [
+    -8.8,
+    53.3
+   ],
+   "precision": "county",
+   "country": "Ireland",
+   "sources": [
+    "scp-166"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "The file does not say when SCP-166 entered Foundation custody, and the identities of its parents are redacted. The place is placed at county level because the page names the county, not the convent's exact site.",
+   "zh": "档案未说明SCP-166何时进入基金会的收容，其父母的身份也已编辑。由于页面只给出郡名而非修道院的具体位置，此处的地点定位到郡一级。"
+  }
+ ],
+ "sources": [
+  "scp-166"
+ ]
+}

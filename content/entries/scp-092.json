@@ -1,0 +1,31 @@
+{
+ "id": "scp-092",
+ "type": "anomaly",
+ "designation": "SCP-092",
+ "name": {
+  "en": "SCP-092",
+  "zh": "SCP-092"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-092 is a set of 3,125 audio CDs, each of which produces an anomalous effect on everyone who hears it play. The effects are linked to the number five and to a group of American singers.",
+  "zh": "SCP-092是一组共3125张音频光盘，每张播放时都会对所有听到的人产生异常效应。这些效应与数字五以及一个美国歌唱组合有关。"
+ },
+ "body": {
+  "en": "Each instance of SCP-092 is a compact disc labelled as a greatest-hits album by an American singing group, with the names of its many past members printed on it. When one is played, everyone within hearing range is affected for the full 74 minutes of the disc: they cannot leave or stop the playback, and when it ends, all surviving listeners speak the same short phrase together, even if they cannot normally speak.\n\nThe effects differ from disc to disc, and more than 870 have been assessed so far. They are linked by the number five, by dimensions, or by the group's members. The documented effects include physical changes, such as altered age, extra eyes and pentagonal crystals, as well as the listeners being moved into fictional films or real moments of other people's lives. One effect was reported to transport listeners to a moon of Jupiter, where they died after returning.\n\nTesting takes place in soundproof rooms, one disc at a time, and only D-class personnel may listen to unexamined discs. The discs are held at Site-37, and the body of the man who surrendered them is kept in a morgue at Site-19.\n\nThe page's acquisition log records how a man came to Site-19 carrying the discs, asked to be taken into custody, and was moved to Site-37 for interview. During the interview he explained the link between the discs and their theme, then took his own life. The page includes transcripts of his statements, which describe his work with harsh self-criticism.",
+  "zh": "SCP-092的每一个实例都是一张光盘，印有某美国歌唱组合的精选集字样，并列有该组合历任成员的名字。播放时，听到声音的所有人都会在光盘时长的74分钟内受到影响：他们无法离开或中止播放，播放结束后，所有存活的听众会一起说出同一句简短的话，即使平时无法开口说话的人也不例外。\n\n各张光盘的效应各不相同，目前已评估超过870张。它们的共同点在于数字五、维度，或该组合的成员。已记录的效应包括年龄改变、长出额外眼睛、形成五边形结晶等身体变化，也包括听众被带入虚构影片或他人生活的真实片段之中。有一种效应曾将听众送往木星的一颗卫星，返回后他们便因此死亡。\n\n测试在隔音房间中逐一进行，只有D级人员才能聆听未经检验的光盘。光盘保存在Site-37站点，而主动投案者的遗体则存放于Site-19站点的停尸间。\n\n收容记录显示，一名男子携带光盘来到Site-19站点，要求接受收容，随后被转送至Site-37站点接受询问。询问过程中，他解释了光盘与其主题之间的联系，随后自杀身亡。页面收录了他的陈述记录，其中充满对自己作品的严厉自我批评。"
+ },
+ "heldAt": [
+  "site-37",
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "One effect transports listeners to Himalia, a moon of Jupiter. That location is in outer space and is not placed. The file also cites a film and a television crossover as effect locations; these are fictional settings and are not placed.",
+   "zh": "其中一种效应会把听众送往木星的卫星“木卫六”（Himalia）。该地点位于太空，不予定位。档案还引用了一部电影与一部电视跨界剧作为效应场景，它们属于虚构场景，同样不予定位。"
+  }
+ ],
+ "sources": [
+  "scp-092"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "goi-arcadia",
+ "type": "group",
+ "name": {
+  "en": "Arcadia",
+  "zh": "阿卡迪亚"
+ },
+ "summary": {
+  "en": "A videogame company whose occult technology made it a sensation until the 1983 crash, when its unkept promises caught up with it. After a 1991 buyout it returned under the same name, but its current activities are unclear.",
+  "zh": "一家电子游戏公司，其神秘技术使其一度风靡，直到1983年行业崩盘后，未兑现的承诺令其陷入危机。1991年被收购后，它以原名重新出现，但目前的业务不明。"
+ },
+ "body": {
+  "en": "Arcadia was a videogame developer whose occult technologies made its games enormously popular. The success relied as much on luck as on demonic help, and it came at the cost of customers who were exploited and, unknown to them, damned. The company's momentum stalled after the 1983 videogame crash, when the otherworld began to call in its unfulfilled promises.\n\nIn 1991 the company was bought by Prism Products Corporation, a technology firm, which revived the Arcadia name under dubious practices kept behind closed doors. Today almost nothing is known about what it does; most knowledge is rumour. The FBI Unusual Incidents Unit, its longtime rival, is said to know more than it has revealed.",
+  "zh": "阿卡迪亚是一家电子游戏开发商，其神秘技术让游戏大获成功。这份成功既靠运气也靠恶魔的协助，代价是顾客遭受剥削，并在不知情的情况下被“诅咒”。1983年电子游戏行业崩盘后，异界开始讨要公司未兑现的承诺，公司的势头由此停滞。\n\n1991年，科技企业棱镜产品公司收购了该公司，并以可疑的手段在幕后让阿卡迪亚这一名称重获新生。如今人们几乎不知道它在做什么，所知多为传言。其长期对手美国联邦调查局异常事件调查处据说掌握的情况比其公开的更多。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

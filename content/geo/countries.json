@@ -1,0 +1,1689 @@
+{
+ "Zimbabwe": {
+  "a3": "ZWE",
+  "iso2": "ZW",
+  "zh": "津巴布韦",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Zambia": {
+  "a3": "ZMB",
+  "iso2": "ZM",
+  "zh": "赞比亚",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Yemen": {
+  "a3": "YEM",
+  "iso2": "YE",
+  "zh": "也门",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Vietnam": {
+  "a3": "VNM",
+  "iso2": "VN",
+  "zh": "越南",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Venezuela": {
+  "a3": "VEN",
+  "iso2": "VE",
+  "zh": "委内瑞拉",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Vatican": {
+  "a3": "VAT",
+  "iso2": "VA",
+  "zh": "梵蒂冈",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Vanuatu": {
+  "a3": "VUT",
+  "iso2": "VU",
+  "zh": "瓦努阿图",
+  "continent": "Oceania",
+  "subregion": "Melanesia"
+ },
+ "Uzbekistan": {
+  "a3": "UZB",
+  "iso2": "UZ",
+  "zh": "乌兹别克斯坦",
+  "continent": "Asia",
+  "subregion": "Central Asia"
+ },
+ "Uruguay": {
+  "a3": "URY",
+  "iso2": "UY",
+  "zh": "乌拉圭",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Micronesia": {
+  "a3": "FSM",
+  "iso2": "FM",
+  "zh": "密克罗尼西亚联邦",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "Marshall Is.": {
+  "a3": "MHL",
+  "iso2": "MH",
+  "zh": "马绍尔群岛",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "N. Mariana Is.": {
+  "a3": "MNP",
+  "iso2": "MP",
+  "zh": "北马里亚纳群岛",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "U.S. Virgin Is.": {
+  "a3": "VIR",
+  "iso2": "VI",
+  "zh": "美属维尔京群岛",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Guam": {
+  "a3": "GUM",
+  "iso2": "GU",
+  "zh": "关岛",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "American Samoa": {
+  "a3": "ASM",
+  "iso2": "AS",
+  "zh": "美属萨摩亚",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "Puerto Rico": {
+  "a3": "PRI",
+  "iso2": "PR",
+  "zh": "波多黎各",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "United States of America": {
+  "a3": "USA",
+  "iso2": "US",
+  "zh": "美国",
+  "continent": "North America",
+  "subregion": "Northern America"
+ },
+ "S. Geo. and the Is.": {
+  "a3": "SGS",
+  "iso2": "GS",
+  "zh": "南乔治亚和南桑威奇群岛",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Seven seas (open ocean)"
+ },
+ "Br. Indian Ocean Ter.": {
+  "a3": "IOT",
+  "iso2": "IO",
+  "zh": "英属印度洋领地",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Seven seas (open ocean)"
+ },
+ "Saint Helena": {
+  "a3": "SHN",
+  "iso2": "SH",
+  "zh": "圣赫勒拿",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Western Africa"
+ },
+ "Pitcairn Is.": {
+  "a3": "PCN",
+  "iso2": "PN",
+  "zh": "皮特凯恩群岛",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "Anguilla": {
+  "a3": "AIA",
+  "iso2": "AI",
+  "zh": "安圭拉",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Falkland Is.": {
+  "a3": "FLK",
+  "iso2": "FK",
+  "zh": "福克兰群岛",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Cayman Is.": {
+  "a3": "CYM",
+  "iso2": "KY",
+  "zh": "开曼群岛",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Bermuda": {
+  "a3": "BMU",
+  "iso2": "BM",
+  "zh": "百慕大",
+  "continent": "North America",
+  "subregion": "Northern America"
+ },
+ "British Virgin Is.": {
+  "a3": "VGB",
+  "iso2": "VG",
+  "zh": "英属维尔京群岛",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Turks and Caicos Is.": {
+  "a3": "TCA",
+  "iso2": "TC",
+  "zh": "特克斯和凯科斯群岛",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Montserrat": {
+  "a3": "MSR",
+  "iso2": "MS",
+  "zh": "蒙特塞拉特",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Jersey": {
+  "a3": "JEY",
+  "iso2": "JE",
+  "zh": "泽西",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Guernsey": {
+  "a3": "GGY",
+  "iso2": "GG",
+  "zh": "根西",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Isle of Man": {
+  "a3": "IMN",
+  "iso2": "IM",
+  "zh": "马恩岛",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "United Kingdom": {
+  "a3": "GBR",
+  "iso2": "GB",
+  "zh": "英国",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "United Arab Emirates": {
+  "a3": "ARE",
+  "iso2": "AE",
+  "zh": "阿拉伯联合酋长国",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Ukraine": {
+  "a3": "UKR",
+  "iso2": "UA",
+  "zh": "乌克兰",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Uganda": {
+  "a3": "UGA",
+  "iso2": "UG",
+  "zh": "乌干达",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Turkmenistan": {
+  "a3": "TKM",
+  "iso2": "TM",
+  "zh": "土库曼斯坦",
+  "continent": "Asia",
+  "subregion": "Central Asia"
+ },
+ "Turkey": {
+  "a3": "TUR",
+  "iso2": "TR",
+  "zh": "土耳其",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Tunisia": {
+  "a3": "TUN",
+  "iso2": "TN",
+  "zh": "突尼斯",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Trinidad and Tobago": {
+  "a3": "TTO",
+  "iso2": "TT",
+  "zh": "特立尼达和多巴哥",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Tonga": {
+  "a3": "TON",
+  "iso2": "TO",
+  "zh": "汤加",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "Togo": {
+  "a3": "TGO",
+  "iso2": "TG",
+  "zh": "多哥",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Timor-Leste": {
+  "a3": "TLS",
+  "iso2": "TL",
+  "zh": "东帝汶",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Thailand": {
+  "a3": "THA",
+  "iso2": "TH",
+  "zh": "泰国",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Tanzania": {
+  "a3": "TZA",
+  "iso2": "TZ",
+  "zh": "坦桑尼亚",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Tajikistan": {
+  "a3": "TJK",
+  "iso2": "TJ",
+  "zh": "塔吉克斯坦",
+  "continent": "Asia",
+  "subregion": "Central Asia"
+ },
+ "Taiwan": {
+  "a3": "TWN",
+  "iso2": "TW",
+  "zh": "中华民国",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Syria": {
+  "a3": "SYR",
+  "iso2": "SY",
+  "zh": "叙利亚",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Switzerland": {
+  "a3": "CHE",
+  "iso2": "CH",
+  "zh": "瑞士",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Sweden": {
+  "a3": "SWE",
+  "iso2": "SE",
+  "zh": "瑞典",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "eSwatini": {
+  "a3": "SWZ",
+  "iso2": "SZ",
+  "zh": "斯威士兰",
+  "continent": "Africa",
+  "subregion": "Southern Africa"
+ },
+ "Suriname": {
+  "a3": "SUR",
+  "iso2": "SR",
+  "zh": "苏里南",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "S. Sudan": {
+  "a3": "SDS",
+  "iso2": "SS",
+  "zh": "南苏丹",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Sudan": {
+  "a3": "SDN",
+  "iso2": "SD",
+  "zh": "苏丹",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Sri Lanka": {
+  "a3": "LKA",
+  "iso2": "LK",
+  "zh": "斯里兰卡",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Spain": {
+  "a3": "ESP",
+  "iso2": "ES",
+  "zh": "西班牙",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "South Korea": {
+  "a3": "KOR",
+  "iso2": "KR",
+  "zh": "大韩民国",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "South Africa": {
+  "a3": "ZAF",
+  "iso2": "ZA",
+  "zh": "南非",
+  "continent": "Africa",
+  "subregion": "Southern Africa"
+ },
+ "Somalia": {
+  "a3": "SOM",
+  "iso2": "SO",
+  "zh": "索马里",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Somaliland": {
+  "a3": "SOL",
+  "iso2": null,
+  "zh": "索马里兰",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Solomon Is.": {
+  "a3": "SLB",
+  "iso2": "SB",
+  "zh": "所罗门群岛",
+  "continent": "Oceania",
+  "subregion": "Melanesia"
+ },
+ "Slovakia": {
+  "a3": "SVK",
+  "iso2": "SK",
+  "zh": "斯洛伐克",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Slovenia": {
+  "a3": "SVN",
+  "iso2": "SI",
+  "zh": "斯洛文尼亚",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Singapore": {
+  "a3": "SGP",
+  "iso2": "SG",
+  "zh": "新加坡",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Sierra Leone": {
+  "a3": "SLE",
+  "iso2": "SL",
+  "zh": "塞拉利昂",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Seychelles": {
+  "a3": "SYC",
+  "iso2": "SC",
+  "zh": "塞舌尔",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Eastern Africa"
+ },
+ "Serbia": {
+  "a3": "SRB",
+  "iso2": "RS",
+  "zh": "塞尔维亚",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Senegal": {
+  "a3": "SEN",
+  "iso2": "SN",
+  "zh": "塞内加尔",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Saudi Arabia": {
+  "a3": "SAU",
+  "iso2": "SA",
+  "zh": "沙特阿拉伯",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "São Tomé and Principe": {
+  "a3": "STP",
+  "iso2": "ST",
+  "zh": "圣多美和普林西比",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "San Marino": {
+  "a3": "SMR",
+  "iso2": "SM",
+  "zh": "圣马力诺",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Samoa": {
+  "a3": "WSM",
+  "iso2": "WS",
+  "zh": "萨摩亚",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "St. Vin. and Gren.": {
+  "a3": "VCT",
+  "iso2": "VC",
+  "zh": "圣文森特和格林纳丁斯",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Saint Lucia": {
+  "a3": "LCA",
+  "iso2": "LC",
+  "zh": "圣卢西亚",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "St. Kitts and Nevis": {
+  "a3": "KNA",
+  "iso2": "KN",
+  "zh": "圣基茨和尼维斯",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Rwanda": {
+  "a3": "RWA",
+  "iso2": "RW",
+  "zh": "卢旺达",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Russia": {
+  "a3": "RUS",
+  "iso2": "RU",
+  "zh": "俄罗斯",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Romania": {
+  "a3": "ROU",
+  "iso2": "RO",
+  "zh": "罗马尼亚",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Qatar": {
+  "a3": "QAT",
+  "iso2": "QA",
+  "zh": "卡塔尔",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Portugal": {
+  "a3": "PRT",
+  "iso2": "PT",
+  "zh": "葡萄牙",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Poland": {
+  "a3": "POL",
+  "iso2": "PL",
+  "zh": "波兰",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Philippines": {
+  "a3": "PHL",
+  "iso2": "PH",
+  "zh": "菲律宾",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Peru": {
+  "a3": "PER",
+  "iso2": "PE",
+  "zh": "秘鲁",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Paraguay": {
+  "a3": "PRY",
+  "iso2": "PY",
+  "zh": "巴拉圭",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Papua New Guinea": {
+  "a3": "PNG",
+  "iso2": "PG",
+  "zh": "巴布亚新几内亚",
+  "continent": "Oceania",
+  "subregion": "Melanesia"
+ },
+ "Panama": {
+  "a3": "PAN",
+  "iso2": "PA",
+  "zh": "巴拿马",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Palau": {
+  "a3": "PLW",
+  "iso2": "PW",
+  "zh": "帕劳",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "Pakistan": {
+  "a3": "PAK",
+  "iso2": "PK",
+  "zh": "巴基斯坦",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Oman": {
+  "a3": "OMN",
+  "iso2": "OM",
+  "zh": "阿曼",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Norway": {
+  "a3": "NOR",
+  "iso2": null,
+  "zh": "挪威",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "North Korea": {
+  "a3": "PRK",
+  "iso2": "KP",
+  "zh": "朝鲜民主主义人民共和国",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Nigeria": {
+  "a3": "NGA",
+  "iso2": "NG",
+  "zh": "尼日利亚",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Niger": {
+  "a3": "NER",
+  "iso2": "NE",
+  "zh": "尼日尔",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Nicaragua": {
+  "a3": "NIC",
+  "iso2": "NI",
+  "zh": "尼加拉瓜",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "New Zealand": {
+  "a3": "NZL",
+  "iso2": "NZ",
+  "zh": "新西兰",
+  "continent": "Oceania",
+  "subregion": "Australia and New Zealand"
+ },
+ "Niue": {
+  "a3": "NIU",
+  "iso2": "NU",
+  "zh": "纽埃",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "Cook Is.": {
+  "a3": "COK",
+  "iso2": "CK",
+  "zh": "库克群岛",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "Netherlands": {
+  "a3": "NLD",
+  "iso2": "NL",
+  "zh": "荷兰",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Aruba": {
+  "a3": "ABW",
+  "iso2": "AW",
+  "zh": "阿鲁巴",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Curaçao": {
+  "a3": "CUW",
+  "iso2": "CW",
+  "zh": "库拉索",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Nepal": {
+  "a3": "NPL",
+  "iso2": "NP",
+  "zh": "尼泊尔",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Nauru": {
+  "a3": "NRU",
+  "iso2": "NR",
+  "zh": "瑙鲁",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "Namibia": {
+  "a3": "NAM",
+  "iso2": "NA",
+  "zh": "纳米比亚",
+  "continent": "Africa",
+  "subregion": "Southern Africa"
+ },
+ "Mozambique": {
+  "a3": "MOZ",
+  "iso2": "MZ",
+  "zh": "莫桑比克",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Morocco": {
+  "a3": "MAR",
+  "iso2": "MA",
+  "zh": "摩洛哥",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "W. Sahara": {
+  "a3": "SAH",
+  "iso2": "EH",
+  "zh": "西撒哈拉",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Montenegro": {
+  "a3": "MNE",
+  "iso2": "ME",
+  "zh": "黑山",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Mongolia": {
+  "a3": "MNG",
+  "iso2": "MN",
+  "zh": "蒙古国",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Moldova": {
+  "a3": "MDA",
+  "iso2": "MD",
+  "zh": "摩尔多瓦",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Monaco": {
+  "a3": "MCO",
+  "iso2": "MC",
+  "zh": "摩纳哥",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Mexico": {
+  "a3": "MEX",
+  "iso2": "MX",
+  "zh": "墨西哥",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Mauritius": {
+  "a3": "MUS",
+  "iso2": "MU",
+  "zh": "毛里求斯",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Eastern Africa"
+ },
+ "Mauritania": {
+  "a3": "MRT",
+  "iso2": "MR",
+  "zh": "毛里塔尼亚",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Malta": {
+  "a3": "MLT",
+  "iso2": "MT",
+  "zh": "马耳他",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Mali": {
+  "a3": "MLI",
+  "iso2": "ML",
+  "zh": "马里",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Maldives": {
+  "a3": "MDV",
+  "iso2": "MV",
+  "zh": "马尔代夫",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Southern Asia"
+ },
+ "Malaysia": {
+  "a3": "MYS",
+  "iso2": "MY",
+  "zh": "马来西亚",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Malawi": {
+  "a3": "MWI",
+  "iso2": "MW",
+  "zh": "马拉维",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Madagascar": {
+  "a3": "MDG",
+  "iso2": "MG",
+  "zh": "马达加斯加",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Macedonia": {
+  "a3": "MKD",
+  "iso2": "MK",
+  "zh": "北马其顿",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Luxembourg": {
+  "a3": "LUX",
+  "iso2": "LU",
+  "zh": "卢森堡",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Lithuania": {
+  "a3": "LTU",
+  "iso2": "LT",
+  "zh": "立陶宛",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Liechtenstein": {
+  "a3": "LIE",
+  "iso2": "LI",
+  "zh": "列支敦士登",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Libya": {
+  "a3": "LBY",
+  "iso2": "LY",
+  "zh": "利比亚",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Liberia": {
+  "a3": "LBR",
+  "iso2": "LR",
+  "zh": "利比里亚",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Lesotho": {
+  "a3": "LSO",
+  "iso2": "LS",
+  "zh": "莱索托",
+  "continent": "Africa",
+  "subregion": "Southern Africa"
+ },
+ "Lebanon": {
+  "a3": "LBN",
+  "iso2": "LB",
+  "zh": "黎巴嫩",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Latvia": {
+  "a3": "LVA",
+  "iso2": "LV",
+  "zh": "拉脱维亚",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Laos": {
+  "a3": "LAO",
+  "iso2": "LA",
+  "zh": "老挝",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Kyrgyzstan": {
+  "a3": "KGZ",
+  "iso2": "KG",
+  "zh": "吉尔吉斯斯坦",
+  "continent": "Asia",
+  "subregion": "Central Asia"
+ },
+ "Kuwait": {
+  "a3": "KWT",
+  "iso2": "KW",
+  "zh": "科威特",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Kosovo": {
+  "a3": "KOS",
+  "iso2": "XK",
+  "zh": "科索沃",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Kiribati": {
+  "a3": "KIR",
+  "iso2": "KI",
+  "zh": "基里巴斯",
+  "continent": "Oceania",
+  "subregion": "Micronesia"
+ },
+ "Kenya": {
+  "a3": "KEN",
+  "iso2": "KE",
+  "zh": "肯尼亚",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Kazakhstan": {
+  "a3": "KAZ",
+  "iso2": "KZ",
+  "zh": "哈萨克斯坦",
+  "continent": "Asia",
+  "subregion": "Central Asia"
+ },
+ "Jordan": {
+  "a3": "JOR",
+  "iso2": "JO",
+  "zh": "约旦",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Japan": {
+  "a3": "JPN",
+  "iso2": "JP",
+  "zh": "日本",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Jamaica": {
+  "a3": "JAM",
+  "iso2": "JM",
+  "zh": "牙买加",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Italy": {
+  "a3": "ITA",
+  "iso2": "IT",
+  "zh": "意大利",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Israel": {
+  "a3": "ISR",
+  "iso2": "IL",
+  "zh": "以色列",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Palestine": {
+  "a3": "PSX",
+  "iso2": "PS",
+  "zh": "巴勒斯坦",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Ireland": {
+  "a3": "IRL",
+  "iso2": "IE",
+  "zh": "爱尔兰",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Iraq": {
+  "a3": "IRQ",
+  "iso2": "IQ",
+  "zh": "伊拉克",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Iran": {
+  "a3": "IRN",
+  "iso2": "IR",
+  "zh": "伊朗",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Indonesia": {
+  "a3": "IDN",
+  "iso2": "ID",
+  "zh": "印度尼西亚",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "India": {
+  "a3": "IND",
+  "iso2": "IN",
+  "zh": "印度",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Iceland": {
+  "a3": "ISL",
+  "iso2": "IS",
+  "zh": "冰岛",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Hungary": {
+  "a3": "HUN",
+  "iso2": "HU",
+  "zh": "匈牙利",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Honduras": {
+  "a3": "HND",
+  "iso2": "HN",
+  "zh": "洪都拉斯",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Haiti": {
+  "a3": "HTI",
+  "iso2": "HT",
+  "zh": "海地",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Guyana": {
+  "a3": "GUY",
+  "iso2": "GY",
+  "zh": "圭亚那",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Guinea-Bissau": {
+  "a3": "GNB",
+  "iso2": "GW",
+  "zh": "几内亚比绍",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Guinea": {
+  "a3": "GIN",
+  "iso2": "GN",
+  "zh": "几内亚",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Guatemala": {
+  "a3": "GTM",
+  "iso2": "GT",
+  "zh": "危地马拉",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Grenada": {
+  "a3": "GRD",
+  "iso2": "GD",
+  "zh": "格林纳达",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Greece": {
+  "a3": "GRC",
+  "iso2": "GR",
+  "zh": "希腊",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Ghana": {
+  "a3": "GHA",
+  "iso2": "GH",
+  "zh": "加纳",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Germany": {
+  "a3": "DEU",
+  "iso2": "DE",
+  "zh": "德国",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Georgia": {
+  "a3": "GEO",
+  "iso2": "GE",
+  "zh": "格鲁吉亚",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Gambia": {
+  "a3": "GMB",
+  "iso2": "GM",
+  "zh": "冈比亚",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Gabon": {
+  "a3": "GAB",
+  "iso2": "GA",
+  "zh": "加蓬",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "France": {
+  "a3": "FRA",
+  "iso2": null,
+  "zh": "法国",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "St. Pierre and Miquelon": {
+  "a3": "SPM",
+  "iso2": "PM",
+  "zh": "圣皮埃尔和密克隆",
+  "continent": "North America",
+  "subregion": "Northern America"
+ },
+ "Wallis and Futuna Is.": {
+  "a3": "WLF",
+  "iso2": "WF",
+  "zh": "瓦利斯和富图纳",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "St-Martin": {
+  "a3": "MAF",
+  "iso2": "MF",
+  "zh": "法属圣马丁",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "St-Barthélemy": {
+  "a3": "BLM",
+  "iso2": "BL",
+  "zh": "圣巴泰勒米",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Fr. Polynesia": {
+  "a3": "PYF",
+  "iso2": "PF",
+  "zh": "法属波利尼西亚",
+  "continent": "Oceania",
+  "subregion": "Polynesia"
+ },
+ "New Caledonia": {
+  "a3": "NCL",
+  "iso2": "NC",
+  "zh": "新喀里多尼亚",
+  "continent": "Oceania",
+  "subregion": "Melanesia"
+ },
+ "Fr. S. Antarctic Lands": {
+  "a3": "ATF",
+  "iso2": "TF",
+  "zh": "法属南部和南极领地",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Seven seas (open ocean)"
+ },
+ "Åland": {
+  "a3": "ALD",
+  "iso2": "AX",
+  "zh": "奥兰",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Finland": {
+  "a3": "FIN",
+  "iso2": "FI",
+  "zh": "芬兰",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Fiji": {
+  "a3": "FJI",
+  "iso2": "FJ",
+  "zh": "斐济",
+  "continent": "Oceania",
+  "subregion": "Melanesia"
+ },
+ "Ethiopia": {
+  "a3": "ETH",
+  "iso2": "ET",
+  "zh": "埃塞俄比亚",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Estonia": {
+  "a3": "EST",
+  "iso2": "EE",
+  "zh": "爱沙尼亚",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Eritrea": {
+  "a3": "ERI",
+  "iso2": "ER",
+  "zh": "厄立特里亚",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Eq. Guinea": {
+  "a3": "GNQ",
+  "iso2": "GQ",
+  "zh": "赤道几内亚",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "El Salvador": {
+  "a3": "SLV",
+  "iso2": "SV",
+  "zh": "萨尔瓦多",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Egypt": {
+  "a3": "EGY",
+  "iso2": "EG",
+  "zh": "埃及",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Ecuador": {
+  "a3": "ECU",
+  "iso2": "EC",
+  "zh": "厄瓜多尔",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Dominican Rep.": {
+  "a3": "DOM",
+  "iso2": "DO",
+  "zh": "多米尼加",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Dominica": {
+  "a3": "DMA",
+  "iso2": "DM",
+  "zh": "多米尼克",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Djibouti": {
+  "a3": "DJI",
+  "iso2": "DJ",
+  "zh": "吉布提",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Greenland": {
+  "a3": "GRL",
+  "iso2": "GL",
+  "zh": "格陵兰",
+  "continent": "North America",
+  "subregion": "Northern America"
+ },
+ "Faeroe Is.": {
+  "a3": "FRO",
+  "iso2": "FO",
+  "zh": "法罗群岛",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Denmark": {
+  "a3": "DNK",
+  "iso2": "DK",
+  "zh": "丹麦",
+  "continent": "Europe",
+  "subregion": "Northern Europe"
+ },
+ "Czechia": {
+  "a3": "CZE",
+  "iso2": "CZ",
+  "zh": "捷克",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "N. Cyprus": {
+  "a3": "CYN",
+  "iso2": null,
+  "zh": "北塞浦路斯土耳其共和国",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Cyprus": {
+  "a3": "CYP",
+  "iso2": "CY",
+  "zh": "塞浦路斯",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Cuba": {
+  "a3": "CUB",
+  "iso2": "CU",
+  "zh": "古巴",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Croatia": {
+  "a3": "HRV",
+  "iso2": "HR",
+  "zh": "克罗地亚",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Côte d'Ivoire": {
+  "a3": "CIV",
+  "iso2": "CI",
+  "zh": "科特迪瓦",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Costa Rica": {
+  "a3": "CRI",
+  "iso2": "CR",
+  "zh": "哥斯达黎加",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Dem. Rep. Congo": {
+  "a3": "COD",
+  "iso2": "CD",
+  "zh": "刚果民主共和国",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Congo": {
+  "a3": "COG",
+  "iso2": "CG",
+  "zh": "刚果共和国",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Comoros": {
+  "a3": "COM",
+  "iso2": "KM",
+  "zh": "科摩罗",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Colombia": {
+  "a3": "COL",
+  "iso2": "CO",
+  "zh": "哥伦比亚",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "China": {
+  "a3": "CHN",
+  "iso2": "CN",
+  "zh": "中华人民共和国",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Macao": {
+  "a3": "MAC",
+  "iso2": "MO",
+  "zh": "澳门",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Hong Kong": {
+  "a3": "HKG",
+  "iso2": "HK",
+  "zh": "香港",
+  "continent": "Asia",
+  "subregion": "Eastern Asia"
+ },
+ "Chile": {
+  "a3": "CHL",
+  "iso2": "CL",
+  "zh": "智利",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Chad": {
+  "a3": "TCD",
+  "iso2": "TD",
+  "zh": "乍得",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Central African Rep.": {
+  "a3": "CAF",
+  "iso2": "CF",
+  "zh": "中非共和国",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Cabo Verde": {
+  "a3": "CPV",
+  "iso2": "CV",
+  "zh": "佛得角",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Canada": {
+  "a3": "CAN",
+  "iso2": "CA",
+  "zh": "加拿大",
+  "continent": "North America",
+  "subregion": "Northern America"
+ },
+ "Cameroon": {
+  "a3": "CMR",
+  "iso2": "CM",
+  "zh": "喀麦隆",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Cambodia": {
+  "a3": "KHM",
+  "iso2": "KH",
+  "zh": "柬埔寨",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Myanmar": {
+  "a3": "MMR",
+  "iso2": "MM",
+  "zh": "缅甸",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Burundi": {
+  "a3": "BDI",
+  "iso2": "BI",
+  "zh": "布隆迪",
+  "continent": "Africa",
+  "subregion": "Eastern Africa"
+ },
+ "Burkina Faso": {
+  "a3": "BFA",
+  "iso2": "BF",
+  "zh": "布基纳法索",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Bulgaria": {
+  "a3": "BGR",
+  "iso2": "BG",
+  "zh": "保加利亚",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Brunei": {
+  "a3": "BRN",
+  "iso2": "BN",
+  "zh": "文莱",
+  "continent": "Asia",
+  "subregion": "South-Eastern Asia"
+ },
+ "Brazil": {
+  "a3": "BRA",
+  "iso2": "BR",
+  "zh": "巴西",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Botswana": {
+  "a3": "BWA",
+  "iso2": "BW",
+  "zh": "博茨瓦纳",
+  "continent": "Africa",
+  "subregion": "Southern Africa"
+ },
+ "Bosnia and Herz.": {
+  "a3": "BIH",
+  "iso2": "BA",
+  "zh": "波斯尼亚和黑塞哥维那",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Bolivia": {
+  "a3": "BOL",
+  "iso2": "BO",
+  "zh": "玻利维亚",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Bhutan": {
+  "a3": "BTN",
+  "iso2": "BT",
+  "zh": "不丹",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Benin": {
+  "a3": "BEN",
+  "iso2": "BJ",
+  "zh": "贝宁",
+  "continent": "Africa",
+  "subregion": "Western Africa"
+ },
+ "Belize": {
+  "a3": "BLZ",
+  "iso2": "BZ",
+  "zh": "伯利兹",
+  "continent": "North America",
+  "subregion": "Central America"
+ },
+ "Belgium": {
+  "a3": "BEL",
+  "iso2": "BE",
+  "zh": "比利时",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Belarus": {
+  "a3": "BLR",
+  "iso2": "BY",
+  "zh": "白俄罗斯",
+  "continent": "Europe",
+  "subregion": "Eastern Europe"
+ },
+ "Barbados": {
+  "a3": "BRB",
+  "iso2": "BB",
+  "zh": "巴巴多斯",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Bangladesh": {
+  "a3": "BGD",
+  "iso2": "BD",
+  "zh": "孟加拉国",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Bahrain": {
+  "a3": "BHR",
+  "iso2": "BH",
+  "zh": "巴林",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Bahamas": {
+  "a3": "BHS",
+  "iso2": "BS",
+  "zh": "巴哈马",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Azerbaijan": {
+  "a3": "AZE",
+  "iso2": "AZ",
+  "zh": "阿塞拜疆",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Austria": {
+  "a3": "AUT",
+  "iso2": "AT",
+  "zh": "奥地利",
+  "continent": "Europe",
+  "subregion": "Western Europe"
+ },
+ "Australia": {
+  "a3": "AUS",
+  "iso2": "AU",
+  "zh": "澳大利亚",
+  "continent": "Oceania",
+  "subregion": "Australia and New Zealand"
+ },
+ "Indian Ocean Ter.": {
+  "a3": "IOA",
+  "iso2": null,
+  "zh": "澳屬印度洋領地",
+  "continent": "Asia",
+  "subregion": "Seven seas (open ocean)"
+ },
+ "Heard I. and McDonald Is.": {
+  "a3": "HMD",
+  "iso2": "HM",
+  "zh": "赫德岛和麦克唐纳群岛",
+  "continent": "Seven seas (open ocean)",
+  "subregion": "Seven seas (open ocean)"
+ },
+ "Norfolk Island": {
+  "a3": "NFK",
+  "iso2": "NF",
+  "zh": "诺福克岛",
+  "continent": "Oceania",
+  "subregion": "Australia and New Zealand"
+ },
+ "Ashmore and Cartier Is.": {
+  "a3": "ATC",
+  "iso2": null,
+  "zh": "阿什莫尔和卡捷群岛",
+  "continent": "Oceania",
+  "subregion": "Australia and New Zealand"
+ },
+ "Armenia": {
+  "a3": "ARM",
+  "iso2": "AM",
+  "zh": "亚美尼亚",
+  "continent": "Asia",
+  "subregion": "Western Asia"
+ },
+ "Argentina": {
+  "a3": "ARG",
+  "iso2": "AR",
+  "zh": "阿根廷",
+  "continent": "South America",
+  "subregion": "South America"
+ },
+ "Antigua and Barb.": {
+  "a3": "ATG",
+  "iso2": "AG",
+  "zh": "安提瓜和巴布达",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ },
+ "Angola": {
+  "a3": "AGO",
+  "iso2": "AO",
+  "zh": "安哥拉",
+  "continent": "Africa",
+  "subregion": "Middle Africa"
+ },
+ "Andorra": {
+  "a3": "AND",
+  "iso2": "AD",
+  "zh": "安道尔",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Algeria": {
+  "a3": "DZA",
+  "iso2": "DZ",
+  "zh": "阿尔及利亚",
+  "continent": "Africa",
+  "subregion": "Northern Africa"
+ },
+ "Albania": {
+  "a3": "ALB",
+  "iso2": "AL",
+  "zh": "阿尔巴尼亚",
+  "continent": "Europe",
+  "subregion": "Southern Europe"
+ },
+ "Afghanistan": {
+  "a3": "AFG",
+  "iso2": "AF",
+  "zh": "阿富汗",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Siachen Glacier": {
+  "a3": "KAS",
+  "iso2": null,
+  "zh": "锡亚琴冰川",
+  "continent": "Asia",
+  "subregion": "Southern Asia"
+ },
+ "Antarctica": {
+  "a3": "ATA",
+  "iso2": "AQ",
+  "zh": "南极洲",
+  "continent": "Antarctica",
+  "subregion": "Antarctica"
+ },
+ "Sint Maarten": {
+  "a3": "SXM",
+  "iso2": "SX",
+  "zh": "荷属圣马丁",
+  "continent": "North America",
+  "subregion": "Caribbean"
+ }
+}

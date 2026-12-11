@@ -1,0 +1,32 @@
+{
+ "id": "goi-sarkic-cults",
+ "type": "group",
+ "name": {
+  "en": "Sarkic Cults",
+  "zh": "萨尔克教派"
+ },
+ "summary": {
+  "en": "A religious and philosophical system built on the teachings of a deified founder, practised by secretive cults that use violent ritual and anomalous bodily alteration. The Foundation divides them into proto-Sarkic and neo-Sarkic strands.",
+  "zh": "一种以被神化的创始人教导为基础的宗教与哲学体系，由行事隐秘的教派奉行，其中包括暴力仪式与异常的身体改造。基金会将其分为原萨尔克派与新萨尔克派两支。"
+ },
+ "body": {
+  "en": "Sarkicism is a religious and philosophical system spanning many customs and creeds. Its teachings are attributed to its founder, Grand Karcist Ion, who is treated as a deity. Its followers use violent ritual, bodily alteration, thaumaturgy and dimensional manipulation. They regard disease as sacred and seek to spread contagion as a form of purification.\n\nThe Foundation separates Sarkic cults into proto-Sarkic and neo-Sarkic branches. Proto-Sarkic groups live in isolated communities in remote parts of Eurasia. They tend to be poor, wary of outsiders and opposed to modern technology. Neo-Sarkic cults are urban and openly modern, and their members are mostly wealthy families with long and scandal-ridden histories, whose public lives look much like those of others in their social position.\n\nThe Foundation believes it knows only a fraction of Sarkicism and of what its followers intend. Its suspected goals amount to an SK-class shift in dominance, and possibly an XK-class end-of-the-world scenario. Apart from the Church of the Broken God, the public is largely unaware of these cults. Two related entries sit under this heading: the Hunter's Black Lodge, a criminal syndicate linked to SCP-2408 that operates mainly in former Soviet states and has recently expanded into the United States, and the Serpent's Hand, which has its own entry.",
+  "zh": "萨尔克教是一个涵盖多种习俗与信仰的宗教兼哲学体系。其教义据称出自被神化的创始人“伟大的卡尔西斯特·伊昂”（Grand Karcist Ion）。信徒会进行暴力仪式、通过生物手段改造自身、施行奇迹术并操纵维度。他们视疾病为神圣之物，并试图以传播传染病作为一种净化手段。\n\n基金会将萨尔克教派分为原萨尔克派与新萨尔克派两支。原萨尔克派分布于欧亚大陆偏远的封闭社群，多数贫困，戒备外人，排斥现代技术。新萨尔克派则生活在城市之中，公开拥抱现代社会，成员多为历史悠久、常伴丑闻的富裕家族，其公开生活与同阶层的其他人几乎别无二致。\n\n基金会相信自己仅掌握萨尔克教的一小部分，以及其信徒的真实意图。据推测，其目标可能是一次SK级的支配权转移，甚至可能导向XK级的世界末日。除破碎之神教会外，公众对这些教派大多一无所知。该条目下还列有两个相关团体：与SCP-2408相关联的犯罪集团“猎人的黑色小屋”（The Hunter's Black Lodge），主要活动于前苏联各国，近来已扩展到美国；另有“蛇之手”，该团体另设单独条目。"
+ },
+ "related": [
+  "scp-2408"
+ ],
+ "notes": [
+  {
+   "en": "The page gives GoI-28 for this group, the same number it gives for IJAMEA. The number is probably a clash on the page.",
+   "zh": "页面将GoI-28同时用于本条目与大日本帝国异常事例调查局，编号很可能有误。"
+  },
+  {
+   "en": "The page places the cults in Eurasia and in no single location, so no point is recorded.",
+   "zh": "页面只说明教派分布于欧亚大陆，未给出具体地点，因此未记录坐标。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

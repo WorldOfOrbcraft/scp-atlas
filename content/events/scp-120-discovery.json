@@ -1,0 +1,54 @@
+{
+ "id": "scp-120-discovery",
+ "kind": "discovery",
+ "title": {
+  "en": "SCP-120 reported in California",
+  "zh": "SCP-120在加利福尼亚被上报"
+ },
+ "summary": {
+  "en": "Police in a masked California city reported SCP-120 while investigating missing children, and it was taken to Site-19 for testing.",
+  "zh": "加利福尼亚某城市（名称被遮蔽）的警方在调查失踪儿童时上报了SCP-120，随后它被转移到Site-19进行测试。"
+ },
+ "date": {
+  "from": 1992,
+  "to": 1992,
+  "stated": "31/08/1992"
+ },
+ "place": {
+  "stated": "█████, California",
+  "label": {
+   "en": "California",
+   "zh": "加利福尼亚州"
+  },
+  "position": [
+   -119.5,
+   37.2
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-120"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-120",
+   "role": "subject"
+  },
+  {
+   "id": "site-19",
+   "role": "site"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-120",
+   "says": {
+    "en": "The page dates the police report to 31 August 1992 and says the city name is masked.",
+    "zh": "页面称警方报告的日期为1992年8月31日，城市名称被遮蔽。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

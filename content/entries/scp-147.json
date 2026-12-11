@@ -1,0 +1,45 @@
+{
+ "id": "scp-147",
+ "type": "anomaly",
+ "designation": "SCP-147",
+ "name": {
+  "en": "SCP-147",
+  "zh": "SCP-147"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-147 is a 1957 black-and-white television that shows 1950s comedies when it is in a suitable room, and graphic violent footage when modern manufactured items are present. It is kept in a recreated 1950s living room.",
+  "zh": "SCP-147 是一台 1957 年产的黑白电视机。在合适的房间里，它播放 1950 年代的喜剧；若周围存在现代制造的物品，它则播放血腥暴力的影像。它被保存在一间复原的 1950 年代客厅中。"
+ },
+ "body": {
+  "en": "SCP-147 looks like a 1957 General Electric black-and-white television. When it is in a room furnished in an acceptable period style, it shows comedies from the 1950s, and each broadcast is unique: no archive has matched any episode it shows. Viewers feel relaxed, and the volume and channel controls work, though the power switch does not. When modern manufactured items are present, the set instead shows violent, graphic footage in colour, with no indication of where or when it was filmed. Viewers often become ill, and two of the fifteen subjects who viewed hostile footage later took their own lives.\n\nThe file records that the set resists opening, and that placing it in a Faraday cage did not change its behaviour. Its hostile broadcasts appear to fit the viewer. Tests with convicted offenders suggested that the content is tailored to each viewer, with the scenes changing according to the viewer's history.\n\nThe file's main discovery is a rule about dates. A series of tests with objects from the 1960s found that items made after March 1965 cause the hostile state, although exact dating is hard to establish. The set does not react to people born after that date, and it mainly responds to manufactured items. A researcher who wore pre-1965 clothing but carried modern pens reported seeing a strange episode with gunplay instead of the usual comedy.\n\nThe file is structured as a containment record followed by numbered addenda that report later tests. It also sets out rules for scheduling any recreational use of the room, which must be approved by senior staff a week in advance.",
+  "zh": "SCP-147 外观为一台 1957 年产的通用电气黑白电视机。当它处于符合年代风格的房间里时，播放的是 1950 年代的喜剧，并且每一次播放的内容都不相同：档案馆中的节目资料都无法找到它所播放的任何一集。观看者会感到放松，音量与频道旋钮可以正常使用，但电源开关无效。若房间里出现现代制造的物品，电视机则改为播放彩色的暴力血腥画面，且画面中看不出拍摄的地点与时间。观看者常常出现呕吐等不适，15 名负责观看敌对画面的受试者中，有两人此后自杀。\n\n档案记录称，这台电视机无法被打开，将其放入法拉第笼也未改变其行为。它的敌意播放内容似乎与观看者本身有关：对被定罪罪犯的测试提示，播放内容会针对每个观看者量身定制，画面随其个人经历而改变。\n\n档案的主要发现涉及日期的界限。一系列以 1960 年代物品进行的测试发现，1965 年 3 月之后制造的物品会引起敌意状态，但精确判定物品年代十分困难。它对出生于该日期之后的人没有反应，主要是对制造物品起反应。一名研究人员穿着 1965 年前的衣物，却随身带着现代圆珠笔，他报告看到了一集充满枪战的奇怪节目。\n\n本档案先为收容记录，其后是编号的附录，记述后续测试。文件还规定了该房间的任何娱乐性使用都必须提前一周报批，并获得高级人员的批准。"
+ },
+ "places": [
+  {
+   "stated": "Detroit, Michigan",
+   "label": {
+    "en": "Detroit, Michigan",
+    "zh": "密歇根州底特律"
+   },
+   "position": [
+    -83.046,
+    42.331
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-147"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The file gives the date of the addenda's tests and the names of the researchers in redacted form, and the effects of long-term exposure are not documented. The location is the civilian home where the set was discovered in Detroit.",
+   "zh": "档案对附录中测试的日期与研究人员姓名均以删节形式记录，长期接触的影响未有记载。该地点为 1983 年在底特律一处民宅中发现电视机的位置。"
+  }
+ ],
+ "sources": [
+  "scp-147"
+ ]
+}

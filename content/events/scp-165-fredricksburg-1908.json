@@ -1,0 +1,50 @@
+{
+ "id": "scp-165-fredricksburg-1908",
+ "kind": "incident",
+ "title": {
+  "en": "Cavalry troop at the ghost town of Fredricksburg",
+  "zh": "骑兵部队在 Fredricksburg 鬼镇的遭遇"
+ },
+ "summary": {
+  "en": "A passing cavalry troop found the ghost town empty and stayed one night in its abandoned hotel. Its horses were lost, most of the soldiers fled, and four did not return.",
+  "zh": "一支路过的骑兵部队发现鬼镇空无一人，并在废弃旅馆中过夜。他们损失了马匹，大部分士兵逃离，另有四人未能归来。"
+ },
+ "date": {
+  "from": 1908,
+  "to": 1908,
+  "stated": "1908"
+ },
+ "place": {
+  "stated": "Fredricksburg, Arizona (fictional town, placed at state level)",
+  "label": {
+   "en": "Arizona",
+   "zh": "亚利桑那州"
+  },
+  "position": [
+   -111.66,
+   34.17
+  ],
+  "precision": "region",
+  "country": "United States of America",
+  "sources": [
+   "scp-165"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-165",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-165",
+   "says": {
+    "en": "The file reports that a cavalry troop passing through the town in 1908 lost its horses, and that all but four of its soldiers fled during the night.",
+    "zh": "档案称，1908 年一支途经该镇的骑兵部队损失了马匹，夜间除四人外的士兵都已逃离。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

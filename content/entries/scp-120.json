@@ -1,0 +1,135 @@
+{
+ "id": "scp-120",
+ "type": "anomaly",
+ "designation": "SCP-120",
+ "name": {
+  "en": "SCP-120",
+  "zh": "SCP-120"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-120 is a pastel-pink child's paddling pool holding a glowing substance. When conditions are met, it moves a conscious person carrying less than 37.8 kilograms to one of eleven fixed destinations, and the Foundation keeps it as a possible emergency evacuation route.",
+  "zh": "SCP-120是一个粉色的儿童戏水池，池中盛有发光的物质。在满足条件时，它会将携带不足37.8千克的清醒人员送至十一个固定地点之一。基金会将其作为紧急撤离的可能途径加以保管。"
+ },
+ "body": {
+  "en": "SCP-120 looks like a small pink paddling pool about 2.5 metres across and 0.3 metres deep, filled with a glowing liquid that seems to exist only partly in our dimension. No tested tool or weapon has damaged it. It only works if the user is conscious, genetically human, alone on the surface and carrying less than 37.8 kilograms. Those who tried it without meeting every condition felt a solid surface under the liquid, but nothing else happened.\n\nThe item is kept in a fortified outbuilding of Command-██, under video surveillance and armed guard. Anyone who wants to use it must submit an application form, and unauthorised use is punished by termination. Because the timing is precise, facility heads take temporary command of everyone inside the building during an emergency. A task force called Sigma-6 maintains the facility and the outposts at the destinations, which are watched but considered non-critical.\n\nA 1993 destructive test found no effect from saws, drills, munitions, torches or lasers. A 1994 document set out the eleven destinations, which are visited in a fixed cycle. They include a Foundation ship in the Pacific, a facility in Greenland, outposts in the Himalayas, the Sahara and the Gobi, and several places that are effectively lost, such as the Earth-Moon Lagrange points and a lunar outpost. Moving the item to its next setting requires sacrificing D-class personnel, who are used to 'dial' it.\n\nThe item was reported in 1992 by police in California, who were investigating missing children, and was then taken to Site-19 for two years of testing. It was moved to Command-██ in 1994, where it is kept now. The entry is an item file with addenda on the test results and the destinations.",
+  "zh": "SCP-120外形像一个粉色的小型戏水池，直径约2.5米，深约0.3米，里面盛着一种发光的液体，这种液体似乎只有一部分存在于我们的维度。目前测试过的工具和武器都无法损坏它。只有在使用者清醒、基因上为人类、独自站在液面之上，并且携带负重不足37.8千克时，它才会生效。有人在不满足全部条件的情况下尝试使用，只感觉脚下液体之下有坚硬的表面，但没有发生任何其他事情。\n\n该物品保存在Command-██的一座加固附属建筑中，处于录像监控和武装警卫之下。想要使用者须提交申请表，未经授权擅自使用将被处决。由于操作需要精确的时机配合，紧急情况下设施负责人会临时指挥建筑内的所有人员。由名为Sigma-6的特遣部队负责维护设施及各目的地的哨站，这些哨站受到监视，但被认为并非关键。\n\n1993年的破坏性测试显示，锯子、钻头、各种弹药、切割火炬和激光都无法对其产生影响。1994年的文件列出了十一个目的地，它们以固定的循环顺序被使用，包括太平洋上的一艘基金会船只、格陵兰的一处设施、喜马拉雅、撒哈拉和戈壁的哨站，以及几处实际上无法返回的地点，例如地月拉格朗日点和月球上的哨站。要将该物品调到下一个设定，需要牺牲D级人员，他们被用来“拨号”。\n\n该物品于1992年由加利福尼亚警方在调查失踪儿童时上报，随后被转移到Site-19进行了两年测试。1994年它被迁至现在的Command-██。本条目以物品档案的形式编写，附录记录了测试结果和各个目的地。"
+ },
+ "places": [
+  {
+   "stated": "█████, California",
+   "label": {
+    "en": "California",
+    "zh": "加利福尼亚州"
+   },
+   "position": [
+    -119.5,
+    37.2
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-120"
+   ]
+  },
+  {
+   "stated": "Pacific Ocean",
+   "label": {
+    "en": "Pacific Ocean",
+    "zh": "太平洋"
+   },
+   "position": [
+    -150,
+    0
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-120"
+   ]
+  },
+  {
+   "stated": "Greenland",
+   "label": {
+    "en": "Greenland",
+    "zh": "格陵兰"
+   },
+   "position": [
+    -42,
+    72
+   ],
+   "precision": "country",
+   "country": "Greenland",
+   "sources": [
+    "scp-120"
+   ]
+  },
+  {
+   "stated": "Himalayas",
+   "label": {
+    "en": "Himalayas",
+    "zh": "喜马拉雅山脉"
+   },
+   "position": [
+    86.9,
+    28
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-120"
+   ]
+  },
+  {
+   "stated": "Sahara",
+   "label": {
+    "en": "Sahara",
+    "zh": "撒哈拉"
+   },
+   "position": [
+    12,
+    23
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-120"
+   ]
+  },
+  {
+   "stated": "Gobi desert",
+   "label": {
+    "en": "Gobi Desert",
+    "zh": "戈壁"
+   },
+   "position": [
+    104,
+    43
+   ],
+   "precision": "region",
+   "country": null,
+   "sources": [
+    "scp-120"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-19"
+ ],
+ "related": [
+  "scp-4024"
+ ],
+ "notes": [
+  {
+   "en": "Most destination coordinates are redacted, so each place is a central point of the named region. The Himalayan, Saharan and Gobi points span several countries, so no country is given for them.",
+   "zh": "大部分目的地的坐标被遮蔽，因此每个地点都是所述区域的中心点。喜马拉雅、撒哈拉和戈壁的标注点跨越多个国家，故未给出国家。"
+  },
+  {
+   "en": "The Lagrange points and the lunar outpost are not placed, because they are not on Earth. The Command-██ facility is redacted and is not placed. Site-19 is listed in heldAt only because the page says the item was held there for testing from 1992 to 1994.",
+   "zh": "拉格朗日点和月球哨站不在地球上，故未标注。Command-██设施被遮蔽，未予标注。页面称该物品在1992至1994年间曾在Site-19进行测试，因此Site-19仅因此列入heldAt。"
+  }
+ ],
+ "sources": [
+  "scp-120"
+ ]
+}

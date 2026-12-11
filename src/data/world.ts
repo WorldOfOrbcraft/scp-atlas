@@ -1,0 +1,54 @@
+// The atlas's world: Earth (orbcraft earthWorld, the present-day frame, years before 1950 as the time axis) with a
+// vocabulary for the SCP Wiki's fiction on top of the core and setting profiles. Measured geography and the fiction
+// share the frame but not their claims: country boundaries cite Natural Earth, everything else cites wiki pages.
+import {coreProfile, earthWorld, settingProfile, type ContentProfile, type LocalizedText} from '@dajiaohuang/orbcraft/content'
+
+const L = (en: string, zh: string): LocalizedText => ({en, zh})
+/** Places as the pages word them, and the editors' notes on what is redacted, uncertain or contradictory. */
+const common = {
+  stated: {kind: 'list' as const, label: L('Places as the pages state them', '原文所述地点')},
+  notes: {kind: 'list' as const, label: L('Editors’ notes', '编者注')},
+}
+
+export const PRODUCER = 'scp-atlas'
+
+export const scpProfile: ContentProfile = {
+  id: 'scp', label: L('SCP Wiki fiction', 'SCP Wiki 虚构设定'), uses: [coreProfile, settingProfile],
+  entityTypes: [
+    {id: 'facility', label: L('Facility', '设施'), extends: 'place', attributes: {
+      designation: {kind: 'string', required: true, label: L('Designation', '编号')},
+      stated: {kind: 'string', label: L('Location as the page states it', '原文所述位置')},
+      precision: {kind: 'enum', values: ['site', 'city', 'county', 'region', 'country', 'sea'], label: L('Placement', '定位精度')},
+      country: {kind: 'string'},
+      holds: {kind: 'list', label: L('Holds (per the page)', '收容（据原页）')},
+      notes: common.notes,
+    }},
+    {id: 'anomaly', label: L('Anomaly (SCP object)', '异常（SCP 项目）'), extends: 'object', attributes: {
+      designation: {kind: 'string', required: true, label: L('Item number', '项目编号')},
+      objectClass: {kind: 'string', label: L('Object class', '项目等级')},
+      ...common,
+    }},
+    {id: 'goi', label: L('Group of Interest', '相关组织'), extends: 'organization', attributes: {...common}},
+    {id: 'tale', label: L('Tale or hub', '故事或枢纽页'), extends: 'work', attributes: {...common}},
+  ],
+  relationTypes: [
+    {id: 'contained-at', label: L('contained at', '收容于'), inverse: {id: 'contains-anomaly', label: L('holds', '收容')}, from: ['anomaly'], to: ['facility']},
+    {id: 'mentions', label: L('named together with', '同页提及'), symmetric: true},
+  ],
+  eventKinds: [
+    {id: 'breach', label: L('Containment breach', '收容失效')},
+    {id: 'discovery', label: L('Discovery or recovery', '发现与回收')},
+    {id: 'incident', label: L('Incident', '事故')},
+    {id: 'operation', label: L('Operation', '行动')},
+    {id: 'founding', label: L('Founding', '建立')},
+    {id: 'loss', label: L('Loss or destruction', '损毁')},
+    {id: 'other', label: L('Other', '其他')},
+  ],
+  roles: [
+    {id: 'subject', label: L('subject', '主体')}, {id: 'site', label: L('site', '地点')},
+    {id: 'actor', label: L('actor', '行动方')}, {id: 'affected', label: L('affected', '受影响')},
+  ],
+  metrics: [{id: 'casualties', label: L('Casualties', '伤亡'), unit: 'people', higherIsSevere: true}],
+}
+
+export const world = earthWorld({id: 'scp-earth', title: L('Earth of the SCP Wiki', 'SCP Wiki 中的地球'), profiles: [coreProfile, settingProfile, scpProfile]})

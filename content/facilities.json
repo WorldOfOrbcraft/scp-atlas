@@ -1,0 +1,3061 @@
+[
+ {
+  "id": "site-0",
+  "designation": "Site-0",
+  "kind": "other",
+  "name": {
+   "en": "Site-0",
+   "zh": "Site-0"
+  },
+  "summary": {
+   "en": "The entry presents Site-0 as a facility that is not real, meant for containment and research related to Unreality. The page gives no location.",
+   "zh": "该条目将Site-0描述为一座并不存在的设施，其用途是收容与研究“非现实”相关事物。页面未给出位置。"
+  },
+  "place": {
+   "stated": "N/A",
+   "label": {
+    "en": "N/A",
+    "zh": "不适用"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-01",
+  "designation": "Site-01",
+  "kind": "site",
+  "name": {
+   "en": "Site-01 (Overwatch HQ)",
+   "zh": "Site-01（监督者总部）"
+  },
+  "summary": {
+   "en": "Site-01, also known as Overwatch HQ, is presented as a safe zone that backs up data for major Foundation facilities around the world. It also serves as a secure meeting place for O5 Council members and senior staff. Its location is classified and the page gives no further details.",
+   "zh": "Site-01又称监督者总部，被描述为一处安全区，负责为全球主要基金会设施备份数据，同时也是O5议会成员和高级人员的保密会面场所。其位置属于机密，页面不提供更多细节。"
+  },
+  "place": {
+   "stated": "[DATA EXPUNGED]",
+   "label": {
+    "en": "[DATA EXPUNGED]",
+    "zh": "[数据已删除]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-5",
+  "designation": "Site-5",
+  "kind": "other",
+  "name": {
+   "en": "Site-5",
+   "zh": "Site-5"
+  },
+  "summary": {
+   "en": "The page describes Site-5 as a man-made island for storing hazardous materials and lists eleven SCP objects as currently contained there. The entry also says it was altered by SCP-4182 and that Site-5 should not be treated as existing, so its status is contradictory.",
+   "zh": "页面将Site-5描述为一座用于存放危险物质的人工岛，并列出十一件目前收容于此的SCP物品。条目同时称其内容已被SCP-4182改动，并提醒人员不应视Site-5为真实存在，因此其状态前后矛盾。"
+  },
+  "place": {
+   "stated": "Unknown",
+   "label": {
+    "en": "Unknown",
+    "zh": "未知"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [
+   "scp-001",
+   "scp-001-ex",
+   "scp-1661",
+   "scp-2193",
+   "scp-2923",
+   "scp-3280",
+   "scp-3963",
+   "scp-3980",
+   "scp-8110",
+   "scp-8832",
+   "scp-9923"
+  ],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-06-3",
+  "designation": "Site-06-3",
+  "kind": "site",
+  "name": {
+   "en": "Site-06-3",
+   "zh": "Site-06-3"
+  },
+  "summary": {
+   "en": "Site-06-3 is a containment facility for many low-risk human and humanoid entities, including several former Foundation staff. Its personnel come from several countries, and it succeeded earlier facilities in the United States and Germany that have since been decommissioned and demolished. The page has a notable-incidents heading, but this block gives no entries under it.",
+   "zh": "Site-06-3是一座收容多名低风险人类及类人实体的设施，其中包括数名前基金会人员。该设施员工来自多个国家，它取代了此前位于美国和德国的设施，那些设施已被撤销并拆除。页面设有重大事件一栏，但本条目未列出具体内容。"
+  },
+  "place": {
+   "stated": "Lorraine, Grand Est, France",
+   "label": {
+    "en": "Lorraine, Grand Est, France",
+    "zh": "法国大东部大区洛林"
+   },
+   "position": [
+    6.2,
+    48.8
+   ],
+   "precision": "region",
+   "country": "France",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-7",
+  "designation": "Site-7",
+  "kind": "site",
+  "name": {
+   "en": "Site-7",
+   "zh": "Site-7"
+  },
+  "summary": {
+   "en": "Site-7 is a protected headquarters and command centre for the Records, Archival, and Information Security Administration (RAISA), and hosts the AI Farm run by AIAD, the PANOPTICON surveillance system and the SCiPnet database servers. It is built from nine retrofitted offshore oil rigs, and the page says only Thaumiel-class anomalies may be aboard and that no SCPs are contained there. A satellite, Site-7B, on the Alaskan mainland is built into SCP-6781 and keeps backup microfilm, digital tape and paper records.",
+   "zh": "Site-7是受保护级别的设施，也是记录、档案与信息安全管理局（RAISA）的总部和指挥中心，负责基金会大部分技术与信息安全事务。该设施托管AIAD运营的AI农场、PANOPTICON全球监控系统以及SCiPnet数据库服务器。设施由九座经过改造的近海石油钻井平台组成，页面称只允许Thaumiel级异常上岛，且岛上不收容任何SCP。位于阿拉斯加大陆的卫星设施Site-7B内嵌于SCP-6781之中，保存着缩微胶片、数字磁带和纸质备份档案。"
+  },
+  "place": {
+   "stated": "Norton Sound, 80km off the coast of Alaska, USA",
+   "label": {
+    "en": "Norton Sound, 80km off the coast of Alaska, USA",
+    "zh": "美国阿拉斯加州外海的诺顿湾"
+   },
+   "position": [
+    -163,
+    64
+   ],
+   "precision": "sea",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-11",
+  "designation": "Site-11",
+  "kind": "site",
+  "name": {
+   "en": "Site-11",
+   "zh": "Site-11"
+  },
+  "summary": {
+   "en": "Site-11 is a sizeable Foundation facility that operates as a self-contained community, complete with homes, shops, factories and a large subterranean complex for containment and study. Everyone within its boundaries is monitored by the Foundation, which is why it is frequently chosen to shelter staff who need heightened protection. Its contained objects are catalogued separately in a Secure Facility Dossier.",
+   "zh": "Site-11是一处大型基金会设施，本身就是一个可自给自足的社区，包括住宅、商业场所、工业及制造设施，并设有大型地下收容与研究综合体。基金会会追踪该设施内的所有人员和平民，因此它常被用来保护需要额外安全防护的人员。页面称其收容物清单见单独的安全设施档案。"
+  },
+  "place": {
+   "stated": "Lansing, Michigan, USA",
+   "label": {
+    "en": "Lansing, Michigan, USA",
+    "zh": "美国密歇根州兰辛"
+   },
+   "position": [
+    -84.555,
+    42.733
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-12",
+  "designation": "Site-12",
+  "kind": "site",
+  "name": {
+   "en": "Site-12",
+   "zh": "Site-12"
+  },
+  "summary": {
+   "en": "Site-12 lies beneath a dam inside a national park in Devon and was among the first sites commissioned after the Foundation was formed. It focuses on research and administration and holds the Foundation's largest collection of anomalous history and documentation, which attracts several research departments, including the History Department, which uses it as headquarters. The page keeps its object list in a separate dossier.",
+   "zh": "Site-12位于德文郡一座国家公园内水坝之下，是基金会成立后最早启用的设施之一。该设施以研究和行政工作为主，收藏着基金会内规模最大的异常历史与文献资料，因此吸引了多个研究部门入驻，其中历史部将此地作为总部。收容物清单见单独的档案。"
+  },
+  "place": {
+   "stated": "Devon, England, UK",
+   "label": {
+    "en": "Devon, England, UK",
+    "zh": "英国英格兰德文郡"
+   },
+   "position": [
+    -3.83,
+    50.47
+   ],
+   "precision": "site",
+   "country": "United Kingdom",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-13",
+  "designation": "Site-13",
+  "kind": "site",
+  "name": {
+   "en": "Site-13",
+   "zh": "Site-13"
+  },
+  "summary": {
+   "en": "Site-13 contains anomalous objects and sapient SCPs that are relatively easy to hold, and focuses on anomalies produced by Dr. Wondertainment. Under O5-4's orders, one hall is devoted entirely to containing “Little Misters”. The page has a notable-incidents heading, but this block gives no entries under it.",
+   "zh": "Site-13用于收容异常物品以及相对易于控制的有智慧SCP，主要研究Dr. Wondertainment所产生的异常。依照O5-4的命令，该设施的第8号大厅完全用于收容“Little Misters”。页面设有重大事件一栏，但本条目未列出具体内容。"
+  },
+  "place": {
+   "stated": "Columbus, Ohio, USA",
+   "label": {
+    "en": "Columbus, Ohio, USA",
+    "zh": "美国俄亥俄州哥伦布"
+   },
+   "position": [
+    -83,
+    39.961
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-14",
+  "designation": "Site-14",
+  "kind": "site",
+  "name": {
+   "en": "Site-14",
+   "zh": "Site-14"
+  },
+  "summary": {
+   "en": "Operating as the core of the Telecommunications Monitoring Office, Site-14 is the Foundation's largest facility anywhere, employing over 1,300 people who review calls across the Western Hemisphere. The primary servers for ESAS, the Emergency Services Anomaly Screening algorithm, are also housed here, and that algorithm analyses emergency-line calls placed in that part of the world.",
+   "zh": "Site-14是基金会电信监控办公室的主要枢纽，也是其全球规模最大的设施，超过1300名员工负责筛查西半球各地的通话。该设施还运行紧急服务异常筛查（ESAS）算法的主服务器，该算法负责解析西半球拨打紧急服务电话的内容。"
+  },
+  "place": {
+   "stated": "Sacramento, California, USA",
+   "label": {
+    "en": "Sacramento, California, USA",
+    "zh": "美国加利福尼亚州萨克拉门托"
+   },
+   "position": [
+    -121.494,
+    38.582
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-15",
+  "designation": "Site-15",
+  "kind": "site",
+  "name": {
+   "en": "Site-15",
+   "zh": "Site-15"
+  },
+  "summary": {
+   "en": "Site-15 specialises in electric, electronic and computer-based anomalies and is housed in a building designed to blend in with the tech companies of Silicon Valley. Its storage and containment wings are electromagnetically isolated from the outside world. The site is also the headquarters of the Foundation's IT department and the Artificial Intelligence Applications Division (AIAD), which manage Foundation databases and communications worldwide.",
+   "zh": "Site-15专门负责收容和研究电气、电子及计算机类异常，建筑刻意与硅谷的科技公司相似。其存储区与收容区经过电磁隔离，以防异常电子设备与外界相互影响。该设施同时是基金会IT部门和人工智能应用部（AIAD）的总部，负责管理全球基金会的数据库与通信。"
+  },
+  "place": {
+   "stated": "Santa Clara Valley, California, USA",
+   "label": {
+    "en": "Santa Clara Valley, California, USA",
+    "zh": "美国加利福尼亚州圣克拉拉谷"
+   },
+   "position": [
+    -121.85,
+    37.3
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-17",
+  "designation": "Site-17",
+  "kind": "site",
+  "name": {
+   "en": "Site-17",
+   "zh": "Site-17"
+  },
+  "summary": {
+   "en": "Site-17 is the second largest Foundation facility and mainly handles low-risk humanoid anomalies, though it can also hold inanimate objects, non-humanoid creatures and higher-risk anomalies. Its permanent staff includes many medical and psychiatric professionals who support both the contained anomalies and the people working there.",
+   "zh": "Site-17是基金会第二大设施，主要收容低风险类人异常，同时也具备收容无生命物体、非类人生物及高风险异常的能力。其常驻人员中有大量医疗和精神科专业人员，既照顾被收容的异常，也关照在此工作的人员。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-18",
+  "designation": "Site-18",
+  "kind": "site",
+  "name": {
+   "en": "Site-18",
+   "zh": "Site-18"
+  },
+  "summary": {
+   "en": "Site-18 is a fairly small facility used to store and test anomalous objects. It also has a biological section for containing anomalous animals. The page states explicitly that the site is not the headquarters of the Department of Disinformation.",
+   "zh": "Site-18是规模较小的设施，用于存放和测试异常物品，并设有生物区域收容异常动物。页面明确说明，该设施并非虚假信息部的总部。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-19",
+  "designation": "Site-19",
+  "kind": "site",
+  "name": {
+   "en": "Site-19",
+   "zh": "Site-19"
+  },
+  "summary": {
+   "en": "Site-19 is the largest and among the most important Foundation facilities in operation, housing many Safe- and Euclid-class anomalies, some in separate facilities nearby. It has laboratories for processing and storing anomalous items that lack their own containment procedures, and security is a priority because so many anomalies are held in one place. The page says staff are known for a relaxed attitude toward low-risk anomalies.",
+   "zh": "Site-19是目前运营中规模最大、也最重要的基金会设施之一，收容大量安全级与欧几里得级异常，其中部分位于主设施之外的附属设施。该设施设有实验室，用于处理和保管尚无专门收容程序的异常物品。由于同一地点收容的异常数量众多，安保是首要任务。页面指出，设施人员对低风险异常的态度较为随意。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-22",
+  "designation": "Site-22",
+  "kind": "site",
+  "name": {
+   "en": "Site-22",
+   "zh": "Site-22"
+  },
+  "summary": {
+   "en": "Site-22 is presented as the Foundation's main physical therapy centre, focusing on anomalous massage techniques studied by the Department of Massage Therapy. It also hosts the Foundation's largest equestrian centre, which handles horse-related anomalies and equine testing. The page is written in a playful tone.",
+   "zh": "Site-22被描述为基金会的主要物理治疗中心，专注于按摩治疗部研究和收容的异常按摩技术。该设施还设有基金会规模最大的马术中心，负责处理与马相关的异常并进行马匹测试。页面的语气较为戏谑。"
+  },
+  "place": {
+   "stated": "San Buenaventura, California, USA",
+   "label": {
+    "en": "San Buenaventura, California, USA",
+    "zh": "美国加利福尼亚州圣布埃纳文图拉"
+   },
+   "position": [
+    -119.297,
+    34.275
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-23",
+  "designation": "Site-23",
+  "kind": "site",
+  "name": {
+   "en": "Site-23",
+   "zh": "Site-23"
+  },
+  "summary": {
+   "en": "Site-23 stores inanimate objects, especially those with anomalous metamorphic or transfiguring effects on living things. It also has research areas for anomalous animals and cryogenic storage for dead or inactive anomalous entities. The site is publicly known as a biological research facility, though its real work is closely concealed.",
+   "zh": "Site-23用于存放无生命异常物体，尤其是对生物具有变形或改造效果的异常物品。该设施还设有异常动物研究区，以及用于低温保存已死亡或失去活性的异常实体的区域。对外它以生物研究设施的身份为人所知，但其真实工作内容受到严密保密。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-28",
+  "designation": "Site-28",
+  "kind": "site",
+  "name": {
+   "en": "Site-28",
+   "zh": "Site-28"
+  },
+  "summary": {
+   "en": "Site-28 began as a containment site in a former apartment building, which the page says was first set up for SCP-602. It has since grown to include temporary and permanent housing for staff while still looking like an ordinary building with shops at street level. It specialises in anomalous artwork, holds many Safe-class artefacts, and is the base of Mobile Task Force Pi-1, known as “City Slickers”, which also monitors the Backdoor Soho extradimensional freeport.",
+   "zh": "Site-28最初是在一栋旧公寓楼内为收容SCP-602而设立的场所，页面称其初衷即为此。此后该设施扩建为收容设施，设有员工临时及长期住所，外观仍像一栋街面带商铺的普通公寓。该设施专门研究异常艺术品，存放大量安全级物品，并是机动特遣队Pi-1（“City Slickers”）的行动基地，该特遣队同时监控苏荷区的异次元自由港“Backdoor Soho”。"
+  },
+  "place": {
+   "stated": "SoHo neighborhood, New York City, New York, USA",
+   "label": {
+    "en": "SoHo neighborhood, New York City, New York, USA",
+    "zh": "美国纽约州纽约市苏荷区"
+   },
+   "position": [
+    -74.002,
+    40.723
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-34",
+  "designation": "Site-34",
+  "kind": "site",
+  "name": {
+   "en": "Site-34",
+   "zh": "Site-34"
+  },
+  "summary": {
+   "en": "Site-34 is the largest facility run by the Foundation's Spanish-speaking branch and a regional hub for research and containment. It handles a wide range of anomalies and has administrative, manufacturing and medical facilities. The block gives no location, so the entry does not place it.",
+   "zh": "Site-34是基金会西班牙语分部运营的最大设施，也是该地区的研究与收容枢纽。它处理种类繁多的异常，并设有行政、生产和医疗设施。本条目未提供位置信息，因此不作定位。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-36",
+  "designation": "Site-36",
+  "kind": "site",
+  "name": {
+   "en": "Site-36",
+   "zh": "Site-36"
+  },
+  "summary": {
+   "en": "Site-36 was built around SCP-1135 and is disguised as a military base, specialising in theological anomalies. It also acts as a regional command facility, coordinating Foundation operations across India and overseeing facilities such as Adjunct Site-2498.",
+   "zh": "Site-36围绕SCP-1135而建，外观伪装为军事基地，专门研究神学类异常。该设施兼作地区指挥中心，协调基金会在印度各地的行动，并管理附属设施Site-2498等。"
+  },
+  "place": {
+   "stated": "Banaskantha District, Gujarat, Republic of India",
+   "label": {
+    "en": "Banaskantha District, Gujarat, Republic of India",
+    "zh": "印度古吉拉特邦巴纳斯坎塔县"
+   },
+   "position": [
+    72.3,
+    24.25
+   ],
+   "precision": "county",
+   "country": "India",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-37",
+  "designation": "Site-37",
+  "kind": "site",
+  "name": {
+   "en": "Site-37",
+   "zh": "Site-37"
+  },
+  "summary": {
+   "en": "Site-37, which the page also calls Secure Facility 37, is a containment facility that serves as headquarters for the Human Resources Department. The page describes it as underfunded and staffed mostly by HR cases, yet still at the front of an ongoing campaign against anomalous appliances.",
+   "zh": "Site-37（页面亦称安全设施37）是一座收容设施，同时是人力资源部的总部。页面称其经费不足，人员多为人力资源个案，但仍在正在进行的、针对异常家电的行动中处于前线。"
+  },
+  "place": {
+   "stated": "Northern Ontario, Canada",
+   "label": {
+    "en": "Northern Ontario, Canada",
+    "zh": "加拿大安大略省北部"
+   },
+   "position": [
+    -86,
+    49.5
+   ],
+   "precision": "region",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-38",
+  "designation": "Site-38",
+  "kind": "site",
+  "name": {
+   "en": "Site-38",
+   "zh": "Site-38"
+  },
+  "summary": {
+   "en": "Site-38 is a containment site for inanimate objects, centred on the study of a Group of Interest called “Alexylva University”. Its remote inland location suits the Astronomy Department, and the facility is disguised as a civilian observatory.",
+   "zh": "Site-38是收容无生命物体的设施，主要研究一个名为“Alexylva大学”的利益团体。其偏远的内陆位置适合天文部门使用，该设施伪装为民用天文台。"
+  },
+  "place": {
+   "stated": "Rural Tennessee, USA",
+   "label": {
+    "en": "Rural Tennessee, USA",
+    "zh": "美国田纳西州乡村地区"
+   },
+   "position": [
+    -86.3,
+    35.8
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-41",
+  "designation": "Site-41",
+  "kind": "site",
+  "name": {
+   "en": "Site-41",
+   "zh": "Site-41"
+  },
+  "summary": {
+   "en": "Site-41 is the headquarters of the Antimemetics Division, which studies things that are abnormally hard to remember or communicate. It handles training, research and the containment of SCP objects that need antimemetics specialists. The page notes the site is often forgotten, and the designation has been mistakenly reused for unfinished, abandoned or unrelated facilities.",
+   "zh": "Site-41是反记忆部的总部，该部门研究难以记住或难以传达的异常事物。该设施负责培训、研究，以及收容需要反记忆专家处理的SCP物品。页面指出，该设施常被人遗忘，“Site-41”这一编号也曾被误用于尚未完工、已废弃或完全无关的设施。"
+  },
+  "place": {
+   "stated": "Central Colorado, USA",
+   "label": {
+    "en": "Central Colorado, USA",
+    "zh": "美国科罗拉多州中部"
+   },
+   "position": [
+    -106,
+    39
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-42",
+  "designation": "Site-42",
+  "kind": "site",
+  "name": {
+   "en": "Site-42",
+   "zh": "Site-42"
+  },
+  "summary": {
+   "en": "Site-42 is a facility for containing sapient SCP objects. After the Foundation became public, it could expand to the size of a small town, though this brought more civilian scrutiny and a need for public relations work.",
+   "zh": "Site-42是收容有智慧SCP物品的设施。基金会公开身份后，该设施得以扩建至小城镇的规模，但这也带来了更多公众关注，并需要投入公共关系工作。"
+  },
+  "place": {
+   "stated": "Seabreeze, North Carolina, USA",
+   "label": {
+    "en": "Seabreeze, North Carolina, USA",
+    "zh": "美国北卡罗来纳州Seabreeze"
+   },
+   "position": [
+    -77.905,
+    34.075
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-43",
+  "designation": "Site-43",
+  "kind": "site",
+  "name": {
+   "en": "Site-43",
+   "zh": "Site-43"
+  },
+  "summary": {
+   "en": "According to the page, Site-43 lies about one kilometre below sea level on the south-eastern shore of Lake Huron, which it treats as a nexus of anomalous activity. It takes an unconventional approach to its low- and medium-risk anomalies, and its research divisions are arranged in a pseudo-academic structure alongside refineries that process esoteric substances.",
+   "zh": "据页面所述，Site-43位于休伦湖东南岸、海平面以下约一公里处，该湖被视为异常活动的交汇点。该设施对低至中风险异常采取非常规的收容方式，其研究部门按类似学术机构的结构编排，并设有处理神秘物质的精炼设施。"
+  },
+  "place": {
+   "stated": "Ipperwash Provincial Park, Ontario, Canada",
+   "label": {
+    "en": "Ipperwash Provincial Park, Ontario, Canada",
+    "zh": "加拿大安大略省伊珀沃什省立公园"
+   },
+   "position": [
+    -81.96,
+    43.2
+   ],
+   "precision": "site",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-44",
+  "designation": "Site-44",
+  "kind": "site",
+  "name": {
+   "en": "Site-44",
+   "zh": "Site-44"
+  },
+  "summary": {
+   "en": "Site-44 is a large facility beneath Foulness Island, used mainly for research, containment and task force training, and it also handles administration. It leads the Foundation's operations in Britain and nearby areas. The land is publicly known as Ministry of Defence property, which keeps its activity out of public view, and the site houses the headquarters of the Cryptozoology Division.",
+   "zh": "Site-44是位于福尼斯岛地下的大型设施，主要用于研究、收容和特遣队培训，同时负责行政事务。它是基金会在英国及周边地区行动的主导设施。该地块对外被视为国防部用地，使其活动较少引起公众注意，设施内还设有隐秘生物学部的总部。"
+  },
+  "place": {
+   "stated": "Essex, England, UK",
+   "label": {
+    "en": "Essex, England, UK",
+    "zh": "英国英格兰埃塞克斯郡"
+   },
+   "position": [
+    0.47,
+    51.75
+   ],
+   "precision": "county",
+   "country": "United Kingdom",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-45",
+  "designation": "Site-45",
+  "kind": "site",
+  "name": {
+   "en": "Site-45 (Western Australia)",
+   "zh": "Site-45（西澳大利亚）"
+  },
+  "summary": {
+   "en": "OSWA Research Site-45 is an armed facility beneath the Indian Ocean off Australia's coast, with surface structures disguised as an oil rig. It carries out research and containment of anomalous objects far from civilians, and serves as a staging point for task force operations in the Pacific and Indian Oceans.",
+   "zh": "OSWA研究设施Site-45是一座武装设施，建于澳大利亚近海的印度洋海底之下，地表结构伪装为石油钻井平台。该设施在武装守卫下、远离平民区进行异常物品的研究与收容，同时是特遣队在太平洋与印度洋行动的前进基地。"
+  },
+  "place": {
+   "stated": "Off-Shore, Western Australia",
+   "label": {
+    "en": "Off-Shore, Western Australia",
+    "zh": "西澳大利亚州近海"
+   },
+   "position": [
+    114,
+    -28.8
+   ],
+   "precision": "sea",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-45-2",
+  "designation": "Site-45",
+  "kind": "site",
+  "name": {
+   "en": "Site-45 (Las Vegas)",
+   "zh": "Site-45（拉斯维加斯）"
+  },
+  "summary": {
+   "en": "Created as a stopgap to deal with an abnormal spike of anomalous incidents around Las Vegas, the American Site-45 focuses on religious and mythological phenomena and advises on off-site cases such as SCP-2988 and SCP-3998. It comprises three connected parts: a downtown office, a more recent building posing as a private psychiatric clinic, and a subterranean research facility.",
+   "zh": "美国版Site-45最初是为应对拉斯维加斯地区异常事件异常增多而设立的临时措施。该设施专门处理与宗教和神话相关的异常，并为SCP-2988、SCP-3998等设施外的异常提供咨询。设施由三个相连的部分组成：城内的办公楼、伪装为私立精神护理机构的新设施，以及地下研究设施。"
+  },
+  "place": {
+   "stated": "Las Vegas, Nevada, USA",
+   "label": {
+    "en": "Las Vegas, Nevada, USA",
+    "zh": "美国内华达州拉斯维加斯"
+   },
+   "position": [
+    -115.139,
+    36.17
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-50",
+  "designation": "Site-50",
+  "kind": "site",
+  "name": {
+   "en": "Site-50 (Site-8150)",
+   "zh": "Site-50（Site-8150）"
+  },
+  "summary": {
+   "en": "Site-50, also referred to as Site-8150, sits beneath the National Diet building complex in Chiyoda. It was formerly the headquarters of the Imperial Japanese Anomalous Matters Examination Agency and was taken over by the Foundation in 1946 to review records gathered by Japanese normalcy organisations. Its role later grew into holding data on anomalies across Japan, with more than fifty departments present, and it monitors some anomalies in Tokyo Prefecture, though containment there is relatively limited.",
+   "zh": "Site-50又称Site-8150，位于千代田区国会议事堂建筑群的地下。该设施前身为大日本帝国异常事务审查机构的总部，1946年被基金会接管，用于审查日本正常化组织此前收集的记录。其职能后来扩展为保存全日本的异常相关数据，现有五十多个部门驻扎于此，并负责监控东京都内的部分异常；该设施的收容规模相对有限。"
+  },
+  "place": {
+   "stated": "Chiyoda City, Tokyo, Japan",
+   "label": {
+    "en": "Chiyoda City, Tokyo, Japan",
+    "zh": "日本东京都千代田区"
+   },
+   "position": [
+    139.754,
+    35.694
+   ],
+   "precision": "city",
+   "country": "Japan",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-54",
+  "designation": "Site-54",
+  "kind": "site",
+  "name": {
+   "en": "Site-54",
+   "zh": "Site-54"
+  },
+  "summary": {
+   "en": "Site-54 is a containment facility located in, around and under the city of Leipzig, specialising in anomalies deemed partially uncontainable. Its staff are heavily armed, highly trained and always on guard, and the site includes a large rapid-response vehicle hangar and many holding cells. It is generally regarded as the Foundation site best prepared for the worst to happen, and also the place where that is most likely to occur.",
+   "zh": "Site-54是位于莱比锡城内、城周及地下的收容设施，专门处理被认定为“部分无法收容”的异常。员工装备精良、训练有素，并始终保持戒备。设施设有大型快速反应车辆库以及大量收容牢房；一般认为，它是基金会中最有准备应对最坏情况的设施，同时也是最坏情况最可能发生的地方。"
+  },
+  "place": {
+   "stated": "Leipzig, Saxony, Germany",
+   "label": {
+    "en": "Leipzig, Saxony, Germany",
+    "zh": "德国萨克森州莱比锡"
+   },
+   "position": [
+    12.374,
+    51.34
+   ],
+   "precision": "city",
+   "country": "Germany",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-55",
+  "designation": "Site-55",
+  "kind": "site",
+  "name": {
+   "en": "Site-55",
+   "zh": "Site-55"
+  },
+  "summary": {
+   "en": "Under the direction of Dr. Jay Everwood, Site-55 serves as the Foundation's principal laboratory for studying Groups of Interest. Its proximity to the extradimensional Wonder World!™ site means it stores numerous Dr Wondertainment goods, plus items believed or suspected to be linked with other groups. From the outside it looks like a food cannery, and that cover is maintained by a real daytime canning operation.",
+   "zh": "Site-55是基金会利益团体研究的核心设施，由Jay Everwood博士领导。由于它靠近异次元地点“Wonder World!™”，该设施收容大量Dr Wondertainment产品，以及已知或疑似与其他组织有关联的物品。设施外观伪装为罐头食品厂，白天正常运营。"
+  },
+  "place": {
+   "stated": "Boston, Massachusetts, USA",
+   "label": {
+    "en": "Boston, Massachusetts, USA",
+    "zh": "美国马萨诸塞州波士顿"
+   },
+   "position": [
+    -71.059,
+    42.36
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-56",
+  "designation": "Site-56",
+  "kind": "site",
+  "name": {
+   "en": "Site-56",
+   "zh": "Site-56"
+  },
+  "summary": {
+   "en": "Founded in May 1972 to carry out the Kraken Protocol across the American Southwest, Site-56 later grew into one of the biggest US sites for holding anomalies and running administration, and it oversees some anomalies located elsewhere. Overwatch audits from recent times indicate that growth has exceeded the site's funding and supply capacity, while employees frequently complain that its labyrinthine floor plan slows everyday tasks.",
+   "zh": "Site-56于1972年5月设立，原为在美国西南部执行“克拉肯协议”的行动基地。此后其职能不断扩大，发展为美国规模最大的收容与行政设施之一，负责管理部分设施外异常。近期的Overwatch审计认为，该设施的扩张已超出预算和后勤能力，工作人员常称其迷宫般的布局拖累日常运作。"
+  },
+  "place": {
+   "stated": "Black Rock Desert, Nevada, USA",
+   "label": {
+    "en": "Black Rock Desert, Nevada, USA",
+    "zh": "美国内华达州黑岩沙漠"
+   },
+   "position": [
+    -119.1,
+    40.8
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-58",
+  "designation": "Site-58",
+  "kind": "site",
+  "name": {
+   "en": "Site-58",
+   "zh": "Site-58"
+  },
+  "summary": {
+   "en": "Site-58 is the Foundation's main site for sapient humanoid and zoological anomalies, and its containment approach is unconventional, aiming for humane containment through direct communication and negotiation. Contained anomalies are allowed a degree of freedom and privileges within reason. The site is also one of the few publicly accessible Foundation sites, operating under the cover of a public therapy practice, so residents have mild exposure to low-risk anomalies.",
+   "zh": "Site-58是基金会收容有智慧的类人异常和动物类异常的主要设施，其收容方式不同于传统做法，力求通过直接交流与协商实现人道收容。被收容的异常在设施内享有一定自由，并在合理范围内获得特权。该设施也是少数对公众开放的基金会设施之一，以公开的治疗服务作为掩护，使当地居民适度接触低风险异常。"
+  },
+  "place": {
+   "stated": "Nanticoke, Pennsylvania, USA",
+   "label": {
+    "en": "Nanticoke, Pennsylvania, USA",
+    "zh": "美国宾夕法尼亚州南蒂科克"
+   },
+   "position": [
+    -76.003,
+    41.201
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-59",
+  "designation": "Site-59",
+  "kind": "site",
+  "name": {
+   "en": "Site-59",
+   "zh": "Site-59"
+  },
+  "summary": {
+   "en": "Site-59 holds most of the anomalies connected to the Three Moons Initiative and the TotleighSoft Corporation. The page names Dr. Lisle Naismith as the current Site Director, and lists several notable incidents that this entry does not summarise.",
+   "zh": "Site-59收容了大部分与三月球计划和TotleighSoft公司相关的异常。页面标明该设施现任主任为Lisle Naismith博士，并列有若干重大事件，本条目未作概述。"
+  },
+  "place": {
+   "stated": "Cape Fear, North Carolina, USA",
+   "label": {
+    "en": "Cape Fear, North Carolina, USA",
+    "zh": "美国北卡罗来纳州开普菲尔角"
+   },
+   "position": [
+    -77.955,
+    33.855
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-62",
+  "designation": "Site-62",
+  "kind": "site",
+  "name": {
+   "en": "Site-62",
+   "zh": "Site-62"
+  },
+  "summary": {
+   "en": "Originally a provisional site built around SCP-004 and later expanded. It was meant to house objects needing high-security Dimensional Containment, back up critical Foundation data, and serve as an external reference point for detecting reality shifts. The page lists notable incidents here, including SCP-3201.",
+   "zh": "最初是围绕SCP-004建造的临时站点，后来扩建。该设施用于收容需要高安全等级次元收容的物品，备份基金会的关键数据，并作为探测和报告现实偏移的外部参照点。页面列出了此处发生的若干事件，包括SCP-3201。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-64",
+  "designation": "Site-64",
+  "kind": "site",
+  "name": {
+   "en": "Site-64",
+   "zh": "Site-64"
+  },
+  "summary": {
+   "en": "A low-to-medium security storage facility about 0.5 km underground. It mainly holds anomalous art and paratechnology confiscated from groups operating in Oregon, especially the Three Portlands Free Port and the Boring Nexus, and works with the FBI's Unusual Incidents Unit and a Boring-based wildlife company. Its contents are listed in a separate Secure Facility Dossier.",
+   "zh": "一座安保等级为低至中等的地下储存设施，深约0.5公里。主要存放从俄勒冈州各团体没收的异常艺术品和准科技物品，尤其与Three Portlands自由港和Boring Nexus相关，并与FBI的异常事件部门以及一家总部位于Boring的野生动物公司有合作。收容物清单见单独的安全设施档案。"
+  },
+  "place": {
+   "stated": "Forest Park, northwest Portland, Oregon, USA",
+   "label": {
+    "en": "Forest Park, northwest Portland, Oregon, USA",
+    "zh": "美国俄勒冈州波特兰西北部森林公园"
+   },
+   "position": [
+    -122.788,
+    45.591
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-65",
+  "designation": "Site-65",
+  "kind": "site",
+  "name": {
+   "en": "Site-65",
+   "zh": "Site-65"
+  },
+  "summary": {
+   "en": "A cement factory on the prairie north of Saskatoon, chosen for its isolation and flat land. It forms the Saskatchewan Operational Region together with Site-177 and Site-AE7. The page refers readers to an official orientation pamphlet for more information.",
+   "zh": "位于萨斯卡通以北草原上的一座水泥厂，选址看重其偏僻与平坦的地形。它与Site-177和Site-AE7共同组成基金会萨斯喀彻温行动区。页面另外指向一份官方入门手册以获取更多信息。"
+  },
+  "place": {
+   "stated": "Saskatchewan, Canada",
+   "label": {
+    "en": "Saskatchewan, Canada",
+    "zh": "加拿大萨斯喀彻温省"
+   },
+   "position": [
+    -106,
+    52.94
+   ],
+   "precision": "region",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-66",
+  "designation": "Site-66",
+  "kind": "site",
+  "name": {
+   "en": "Site-66",
+   "zh": "Site-66"
+  },
+  "summary": {
+   "en": "Originally Provisional Site-66, built around SCP-1479, and since expanded as Bio-Site-66 in and around a former coal-fired power plant. It contains and researches a wide range of biological and organic anomalies.",
+   "zh": "前身为围绕SCP-1479建造的临时Site-66，后扩建为Bio-Site-66，建在一座前燃煤电厂之内及周边。该设施收容并研究各类生物和有机异常。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-69",
+  "designation": "Site-69",
+  "kind": "site",
+  "name": {
+   "en": "Site-69",
+   "zh": "Site-69"
+  },
+  "summary": {
+   "en": "Established in the 1930s by O5-7, and its purpose is kept secret. DEEPWELL maintains it and orchestrates transfers to it, and it keeps a continuous broadcast running that must not be interrupted. The page says it holds no objects, treats personnel losses as acceptable, and describes the site's reputation within the Foundation as a joke or as nonexistent, which is to be encouraged.",
+   "zh": "1930年代由O5-7设立，其用途属于高度机密。DEEPWELL负责维护该站点并自动调配人员转运，站点持续接收一段广播，任何中断都会立即触发干预。页面称此处不收容任何物品，人员损失被视为可接受，并称基金会内部视该站点为笑话或子虚乌有，且这一说法应当被维持。"
+  },
+  "place": {
+   "stated": "Western Australia",
+   "label": {
+    "en": "Western Australia",
+    "zh": "澳大利亚西澳大利亚州"
+   },
+   "position": [
+    121,
+    -25
+   ],
+   "precision": "region",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-73",
+  "designation": "Site-73",
+  "kind": "site",
+  "name": {
+   "en": "Site-73",
+   "zh": "Site-73"
+  },
+  "summary": {
+   "en": "A facility in a converted office building for inert, Safe-class and otherwise benign anomalous objects, including analysis and storage of deceased specimens. It also manages satellite facilities, such as Storage Location 73-E.",
+   "zh": "设于一座改建的办公楼内，负责收容和研究惰性、安全级及其他无害的异常物品，包括对已死亡标本的分析与保存。它还管理卫星设施，如73-E储存地点。"
+  },
+  "place": {
+   "stated": "Texas, USA",
+   "label": {
+    "en": "Texas, USA",
+    "zh": "美国德克萨斯州"
+   },
+   "position": [
+    -99.3,
+    31.1
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-76",
+  "designation": "Site-76",
+  "kind": "site",
+  "name": {
+   "en": "Site-76",
+   "zh": "Site-76"
+  },
+  "summary": {
+   "en": "A significant containment facility that holds a great many anomalies thought to have been manufactured. Among the oldest American installations still functioning, it is located in buildings that once belonged to the federal government.",
+   "zh": "一处大型收容设施，收容大量据信为人造的异常物品。它是美国仍在运行的最古老设施之一，位于前美国政府建筑内。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-77",
+  "designation": "Site-77",
+  "kind": "site",
+  "name": {
+   "en": "Site-77",
+   "zh": "Site-77"
+  },
+  "summary": {
+   "en": "One of the Foundation's largest storage facilities. Built in 1924 in southern Italy as an Italian containment facility, it was damaged by Allied bombing in the Second World War and later destroyed by a containment breach. The Foundation took it over and rebuilt it in 1944, and its contents are listed in a Secure Facility Dossier.",
+   "zh": "基金会最大的储存设施之一。该设施1924年建于意大利南部，最初是意大利的收容机构，二战期间遭盟军轰炸受损，之后因收容失效而被摧毁。基金会接管后于1944年重建。收容物清单见安全设施档案。"
+  },
+  "place": {
+   "stated": "L'Aquila, Abruzzo, Southern Italy",
+   "label": {
+    "en": "L'Aquila, Abruzzo, Southern Italy",
+    "zh": "意大利阿布鲁佐大区拉奎拉"
+   },
+   "position": [
+    13.398,
+    42.35
+   ],
+   "precision": "city",
+   "country": "Italy",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-78",
+  "designation": "Site-78",
+  "kind": "site",
+  "name": {
+   "en": "Site-78",
+   "zh": "Site-78"
+  },
+  "summary": {
+   "en": "Chugwater, a rural town where odd events are simply a normal part of life, is home to this R&D site. Staff keep records of the local curiosities and hold and examine the Set of Nine, a group of unusual volumes thought to be able to trigger a CK-class reality restructuring event. The site's holdings are documented in a Secure Facility Dossier.",
+   "zh": "位于怀俄明州乡村小镇查格沃特的研发设施，当地的异常现象已融入日常生活。研究工作包括编目小镇的各种怪事，以及对「九书集」的收容与调查，这是一组据信可能引发CK级现实重构情景的异常书籍。收容物清单见安全设施档案。"
+  },
+  "place": {
+   "stated": "Chugwater, Wyoming, USA",
+   "label": {
+    "en": "Chugwater, Wyoming, USA",
+    "zh": "美国怀俄明州查格沃特"
+   },
+   "position": [
+    -104.812,
+    41.751
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-79",
+  "designation": "Site-79",
+  "kind": "site",
+  "name": {
+   "en": "Site-79",
+   "zh": "Site-79"
+  },
+  "summary": {
+   "en": "A facility built outside the Yumegēmu Nexus, an anomalous location themed around video games, logic puzzles and dream logic. Besides containing Nexus-58, it specialises in anomalies related to games, dreams and the Oneiroi Collective.",
+   "zh": "建在Yumegēmu Nexus（梦游戏节点）之外的设施，该节点的异常以电子游戏、逻辑谜题和梦境逻辑为主题。除收容Nexus-58外，该设施专门研究与游戏、梦境及Oneiroi Collective相关的异常。"
+  },
+  "place": {
+   "stated": "Tokushima, Japan",
+   "label": {
+    "en": "Tokushima, Japan",
+    "zh": "日本德岛市"
+   },
+   "position": [
+    134.559,
+    34.066
+   ],
+   "precision": "city",
+   "country": "Japan",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-80",
+  "designation": "Site-80",
+  "kind": "site",
+  "name": {
+   "en": "Site-80",
+   "zh": "Site-80"
+  },
+  "summary": {
+   "en": "Set up in 1909 by a Swedish body that contained anomalies, this site later came under the Foundation when that body was merged in, becoming the Secret Committee for Paranormal Findings. Its main role is keeping an archive of religious and myth-related writings and anomalous artefacts, and personnel offer guidance on such cases throughout Sweden. Nearly all of it lies underground beneath a park cover story, where workers pass as park rangers or guests, and it also serves as a leisure site for staff on leave.",
+   "zh": "1909年由一家瑞典异常收容机构创立，该机构后并入基金会，改称超常发现秘密委员会。该站点主要作为宗教与神话文本及异常物品的档案馆，员工为瑞典各地的相关异常收容提供咨询。站点几乎完全位于地下，外观伪装为公园，工作人员扮作管理员或游客，同时兼作休假人员的休闲设施。"
+  },
+  "place": {
+   "stated": "Tiveden National Park, Örebro County, Sweden",
+   "label": {
+    "en": "Tiveden National Park, Örebro County, Sweden",
+    "zh": "瑞典厄勒布鲁郡蒂韦登国家公园"
+   },
+   "position": [
+    14.65,
+    58.65
+   ],
+   "precision": "site",
+   "country": "Sweden",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-81",
+  "designation": "Site-81",
+  "kind": "site",
+  "name": {
+   "en": "Site-81",
+   "zh": "Site-81"
+  },
+  "summary": {
+   "en": "Located beneath Lake Monroe, it is the primary hub for anomalous activity in the US Midwest. Founded as an expeditionary site to monitor SCP-2812, it grew into one of the region's largest sites, and it houses the Foundation's Classifications Committee and a major Mobile Task Force deployment post.",
+   "zh": "位于门罗湖之下，是美国中西部异常活动的主要枢纽。该站点最初是为监测SCP-2812而设立的远征站，后发展为该地区最大的站点之一。站内设有基金会分类委员会，以及一处规模庞大的机动特遣队部署站。"
+  },
+  "place": {
+   "stated": "Bloomington, Indiana, USA",
+   "label": {
+    "en": "Bloomington, Indiana, USA",
+    "zh": "美国印第安纳州布卢明顿"
+   },
+   "position": [
+    -86.526,
+    39.165
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-83",
+  "designation": "Site-83",
+  "kind": "site",
+  "name": {
+   "en": "Site-83",
+   "zh": "Site-83"
+  },
+  "summary": {
+   "en": "First set up as a temporary Site-83 to hold SCP-5967, the facility mostly holds Euclid and Safe-class items, which makes its mood calmer than elsewhere. Keter and Esoteric-class entries are restricted to personnel with greater clearance. Its departments include Nomenclative Research and Multiversal Cartography, plus the Theoretical Anomalies Department, which exists at least on paper.",
+   "zh": "最初为收容SCP-5967而设立的临时Site-83，主要收容Euclid级和安全级异常，因此员工氛围比其他站点更为宽松。少数Keter级和Esoteric级异常由更高权限人员负责管理。站内部门包括命名学研究部、多元宇宙测绘部，以及（至少理论上存在的）理论异常部。"
+  },
+  "place": {
+   "stated": "Lyndhurst, New Jersey, USA",
+   "label": {
+    "en": "Lyndhurst, New Jersey, USA",
+    "zh": "美国新泽西州林赫斯特"
+   },
+   "position": [
+    -74.122,
+    40.813
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [
+   "scp-5967"
+  ],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-84",
+  "designation": "Site-84",
+  "kind": "site",
+  "name": {
+   "en": "Site-84",
+   "zh": "Site-84"
+  },
+  "summary": {
+   "en": "A remote facility in the Australian outback near Alice Springs, used to contain anomalous animals, both native to Australia and transferred from other facilities. Although it lies in a desert, it simulates and sustains temperate habitats within underground chambers.",
+   "zh": "位于澳大利亚内陆、靠近爱丽斯泉的偏远设施，用于收容本地及从其他设施转入的异常动物。尽管位于沙漠之中，它能在地下收容室内模拟并维持温带栖息环境。"
+  },
+  "place": {
+   "stated": "Northern Territory, Australia",
+   "label": {
+    "en": "Northern Territory, Australia",
+    "zh": "澳大利亚北领地"
+   },
+   "position": [
+    133,
+    -20
+   ],
+   "precision": "region",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-87",
+  "designation": "Site-87",
+  "kind": "site",
+  "name": {
+   "en": "Site-87",
+   "zh": "Site-87"
+  },
+  "summary": {
+   "en": "Opened in September 1976 to look into a small irregularity in Sloth's Pit, a place that proved to host a very active Nexus. A plastics firm serves as its public face, and a dedicated unit, Sigma-10, handles irregularities inside the municipal boundary. In addition to studying and recording the town's irregularities, the site houses the base of the Department of Multi-Universal Affairs, whose remit also covers pataphysics and nexological studies, and acts as command centre for the Midwest region.",
+   "zh": "1976年9月设立的研究站点，最初为监督Sloth's Pit镇的一起小型异常事件而建，该镇后被确认为高度活跃的节点。站点以一家塑料公司作为民间掩护，并拥有负责市区内异常的Sigma-10特遣队。除研究和编目该镇异常外，它还是多元宇宙事务、玄学与节点学研究部的总部，并担任美国中西部地区指挥部。"
+  },
+  "place": {
+   "stated": "Douglas County, Wisconsin, USA",
+   "label": {
+    "en": "Douglas County, Wisconsin, USA",
+    "zh": "美国威斯康星州道格拉斯县"
+   },
+   "position": [
+    -91.85,
+    46.15
+   ],
+   "precision": "county",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-88",
+  "designation": "Site-88",
+  "kind": "site",
+  "name": {
+   "en": "Site-88",
+   "zh": "Site-88"
+  },
+  "summary": {
+   "en": "Holding a large population of human-like anomalies alongside a handful of valuable items, this site also acts as an operational hub for the Foundation along the Gulf Coast in the American south. Though its primary purpose is not study, it is equipped for research and has supervised numerous projects involving the entities it holds.",
+   "zh": "收容众多人形物品以及若干高价值异常物品，并作为基金会在美国南部墨西哥湾沿岸地区行动的基地。研究并非其主要任务，但设施具备研究能力，并主持过许多针对其收容对象的项目。"
+  },
+  "place": {
+   "stated": "Central Baldwin County, Alabama, USA",
+   "label": {
+    "en": "Central Baldwin County, Alabama, USA",
+    "zh": "美国阿拉巴马州鲍德温县中部"
+   },
+   "position": [
+    -87.75,
+    30.7
+   ],
+   "precision": "county",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-90",
+  "designation": "Site-90",
+  "kind": "site",
+  "name": {
+   "en": "Site-90",
+   "zh": "Site-90"
+  },
+  "summary": {
+   "en": "A low-risk containment and surveillance facility that monitors Groups of Interest active in New York City, particularly the luxury broker Marshall, Carter & Dark Ltd. and groups tied to the art movement Are We Cool Yet?. It holds a range of anomalous artworks under Safe and Euclid classes, mostly acquired from the latter, and is the main base of Mobile Task Force Mu-3 (\"Highest Bidders\").",
+   "zh": "一座低风险的收容与监控设施，负责监视活跃于纽约市的关注团体，尤其是奢侈品经纪商Marshall, Carter & Dark Ltd.以及与艺术运动「Are We Cool Yet?」相关的团体。设施收容一批安全级和欧几里得级的异常艺术品，多数来自后者，并是机动特遣队Mu-3（「最高出价者」）的主要基地。"
+  },
+  "place": {
+   "stated": "38th Street, Manhattan, New York",
+   "label": {
+    "en": "38th Street, Manhattan, New York",
+    "zh": "美国纽约州曼哈顿第38街"
+   },
+   "position": [
+    -73.983,
+    40.752
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-91",
+  "designation": "Site-91",
+  "kind": "site",
+  "name": {
+   "en": "Site-91",
+   "zh": "Site-91"
+  },
+  "summary": {
+   "en": "Established in 1986 as Provisional Site-91 after SCP-4612 was discovered beneath a manor known as Eckhart House. Overwatch command fully commissioned it the following year as a containment facility, laboratory and library for xenobiological specimens, with a secondary focus on thaumaturgical countermeasures and artefacts. It is the primary station for MTF-Beta-777 (\"Hecate's Spear\").",
+   "zh": "1986年以临时Site-91的身份设立，起因是在名为Eckhart House的庄园地下发现了SCP-4612。次年，监督者指挥部将其全面投入使用，建成集异生物标本收容、研究实验室和图书馆于一体的设施，并兼顾超自然对策与法器收容。它是机动特遣队Beta-777（「赫卡忒之矛」）的主要驻地。"
+  },
+  "place": {
+   "stated": "Yorkshire, England, UK",
+   "label": {
+    "en": "Yorkshire, England, UK",
+    "zh": "英国英格兰约克郡"
+   },
+   "position": [
+    -1.5,
+    54
+   ],
+   "precision": "region",
+   "country": "United Kingdom",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-95",
+  "designation": "Site-95",
+  "kind": "site",
+  "name": {
+   "en": "Site-95",
+   "zh": "Site-95"
+  },
+  "summary": {
+   "en": "Began as a modest testing site seized from a wealthy household that carried out demonic rites. Once SCP-6220 was brought in, the place took on biological entities for containment and study, and separate Entomology, Mycology and Botany departments emerged. It now hosts the Entomology Department's headquarters and is a key base for the other two, while its spacious garden is used for trials as well as by staff to unwind.",
+   "zh": "最初是从一个从事恶魔仪式的富裕家族手中没收的小型测试设施。SCP-6220到来后，该站点转变为生物实体的收容与研究基地，并组建了昆虫学、真菌学和植物学部门。如今它是昆虫学部的总部，也是真菌学和植物学部门的重要枢纽，站内大型花园既用于实验与收容，也供成员休憩。"
+  },
+  "place": {
+   "stated": "Hobart, Tasmania, Australia",
+   "label": {
+    "en": "Hobart, Tasmania, Australia",
+    "zh": "澳大利亚塔斯马尼亚州霍巴特"
+   },
+   "position": [
+    147.327,
+    -42.882
+   ],
+   "precision": "city",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-98",
+  "designation": "Site-98",
+  "kind": "site",
+  "name": {
+   "en": "Site-98",
+   "zh": "Site-98"
+  },
+  "summary": {
+   "en": "Develops the cutting-edge technology the Foundation uses to contain, analyse and research anomalous threats, operating behind a front of NASA research. It is often considered the Foundation's most technologically advanced research facility.",
+   "zh": "研发基金会用于收容、分析和研究异常威胁的尖端技术，并以NASA研究机构作为掩护运作。它常被视为基金会技术最先进的研究设施。"
+  },
+  "place": {
+   "stated": "Philadelphia, Pennsylvania, USA",
+   "label": {
+    "en": "Philadelphia, Pennsylvania, USA",
+    "zh": "美国宾夕法尼亚州费城"
+   },
+   "position": [
+    -75.164,
+    39.952
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-101",
+  "designation": "Site-101",
+  "kind": "site",
+  "name": {
+   "en": "Site-101",
+   "zh": "Site-101"
+  },
+  "summary": {
+   "en": "Focused on botanical anomalies, the site's glasshouse contains the biggest assemblage of unusual plants anywhere in the northern half of the planet. Researchers here are investigating medicinal applications for those plants and what they produce. Hidden in a Louisiana bayou, the property belonged to the site director's relatives over several generations before it was handed to the Foundation in 2004.",
+   "zh": "专门负责植物异常的收容与研究，其温室收藏了北半球最大的异常植物群。员工积极研究这些植物及其产品的药用价值。该庄园隐匿于路易斯安那州的沼泽地中，曾由现任站长的家族世代持有，直至2004年转交给基金会。"
+  },
+  "place": {
+   "stated": "Louisiana, USA",
+   "label": {
+    "en": "Louisiana, USA",
+    "zh": "美国路易斯安那州"
+   },
+   "position": [
+    -92.3,
+    31
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-103",
+  "designation": "Site-103",
+  "kind": "site",
+  "name": {
+   "en": "Site-103",
+   "zh": "Site-103"
+  },
+  "summary": {
+   "en": "Holds extensive facilities for containing and researching plant and plant-based anomalies, and is the base of operations for MTF-Theta-4, \"The Gardeners\". The sprawling complex of glasshouses and laboratories is disguised as an institute for research into non-anomalous plants.",
+   "zh": "设有大量用于收容和研究植物及植物类异常的设施，并是机动特遣队Theta-4（「园丁」）的行动基地。这片庞大的温室与实验室建筑群伪装成一所研究非异常植物的研究所。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-104",
+  "designation": "Site-104",
+  "kind": "site",
+  "name": {
+   "en": "Site-104",
+   "zh": "Site-104"
+  },
+  "summary": {
+   "en": "Formerly Provisional Site-104, it covers an area the page gives as more than 10 km and operates as a wildlife preserve for endangered species. It contains and studies biological anomalies too large or too numerous for conventional facilities, and has greenhouses and indoor enclosures within its perimeter for smaller organisms.",
+   "zh": "前身为临时Site-104，页面称其占地超过10公里，表面上作为濒危物种野生动物保护区运营。它收容和研究体量过大或数量过多、常规设施无法容纳的生物异常，并在其范围内建有温室和室内围栏，用于收容较小的异常生物。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[DATA REDACTED]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-106",
+  "designation": "Site-106",
+  "kind": "site",
+  "name": {
+   "en": "Site-106",
+   "zh": "Site-106"
+  },
+  "summary": {
+   "en": "A group of facilities whose primary building is the logistics base and headquarters of the Department of Procurement & Liquidation. That department acquires and contains anomalies through partly legal financial means, including buying individual objects and corporate entities. The other buildings are containment warehouses and a storehouse for the Anomalous Item Request programme, holding items ranging from cursed goods bought at estate sales to the remnants of an occult company.",
+   "zh": "由数处设施组成，主楼是采购与清算部的后勤基地兼总部，该部门通过部分合法的金融手段获取并收容异常，包括购入单件物品与公司实体。其余建筑为收容仓库，以及异常物品申请计划的储存库。收藏品从遗产拍卖购得的「被诅咒物品」，到一家神秘公司的残留资产，不一而足。"
+  },
+  "place": {
+   "stated": "Southern Miami, Florida, USA",
+   "label": {
+    "en": "Southern Miami, Florida, USA",
+    "zh": "美国佛罗里达州迈阿密南部"
+   },
+   "position": [
+    -80.25,
+    25.7
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-107",
+  "designation": "Site-107",
+  "kind": "site",
+  "name": {
+   "en": "Site-107",
+   "zh": "Site-107"
+  },
+  "summary": {
+   "en": "Established in July 2023 as a Foundation base in collaboration with Egypt after both sides reported a surge in anomalous activity. It specialises in underworld and mythological anomalies, works as a hub for their containment and research, and observes the Nile. The page describes chronic underfunding from Central Command, leaving shortfalls in cooling, audiovisual systems and containment that staff patch with improvised fixes.",
+   "zh": "2023年7月在与埃及合作的情况下作为基金会基地设立，起因是双方均报告异常活动激增。该站点主要研究冥界与神话类异常，是其收容和研究中心，并负责观测尼罗河。页面称，中央指挥部长期拨款不足，导致制冷、视听系统和收容设施均有缺口，工作人员只能依靠临时拼凑的方案维持运行。"
+  },
+  "place": {
+   "stated": "West of Giza, Egypt",
+   "label": {
+    "en": "West of Giza, Egypt",
+    "zh": "埃及吉萨西部"
+   },
+   "position": [
+    31.1,
+    29.98
+   ],
+   "precision": "city",
+   "country": "Egypt",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-118",
+  "designation": "Site-118",
+  "kind": "site",
+  "name": {
+   "en": "Site-118",
+   "zh": "Site-118"
+  },
+  "summary": {
+   "en": "Constructed inside a maze, this site keeps ontokinetic, phobologic and nomenclative anomalies, with its emphasis on Keter-class items and beings. Much of its containment depends on the maze's design and on the ways several anomalies affect one another. More and more research is aimed at Fae-linked phenomena, and staff are told to stay quiet about the site until they receive a complete briefing.",
+   "zh": "设施建于一座迷宫之中，收容本体动力学、恐惧学和命名学类异常，以Keter级物品与实体为主。收容主要依靠迷宫式布局，以及多个异常之间的相互作用。研究重心逐渐转向精灵（Fae）相关异常，人员在完成正式汇报前不应谈论该站点。"
+  },
+  "place": {
+   "stated": "Sonoran Desert, Arizona, USA",
+   "label": {
+    "en": "Sonoran Desert, Arizona, USA",
+    "zh": "美国亚利桑那州索诺兰沙漠"
+   },
+   "position": [
+    -111.8,
+    33.2
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-119",
+  "designation": "Site-119",
+  "kind": "site",
+  "name": {
+   "en": "Site-119",
+   "zh": "Site-119"
+  },
+  "summary": {
+   "en": "The Foundation's centre for cyberanomalous objects and digital phenomena worldwide. Although meant to work with Site-15 and similar facilities, it has far more advanced computing thanks to its role in top-secret projects and the Foundation's network infrastructure. Among those projects is Project SIMULACRUM, a long-term initiative to simulate the physical world virtually and fully migrate it into cyberspace.",
+   "zh": "基金会在全球范围内负责网络异常物品与数字现象的核心站点。尽管其设计目的是与Site-15等同类设施协同工作，但由于承担绝密项目及基金会网络基础设施的职能，它配备了远为先进的计算能力。其中包括Project SIMULACRUM（模拟复制计划），这是一项长期计划，旨在以虚拟方式模拟物理世界，并将其完全迁移至网络空间。"
+  },
+  "place": {
+   "stated": "Mound City, Kansas, USA",
+   "label": {
+    "en": "Mound City, Kansas, USA",
+    "zh": "美国堪萨斯州芒德城"
+   },
+   "position": [
+    -94.821,
+    38.147
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-120",
+  "designation": "Site-120",
+  "kind": "site",
+  "name": {
+   "en": "Site-120",
+   "zh": "Site-120"
+  },
+  "summary": {
+   "en": "Sitting on top of SCP-5292, this facility deals with thaumaturgic, ontokinetic and theological anomalies, keeping them under control through methods outside the usual playbook. It is one of the rare locations that openly promotes handling anomalous objects, and it is the principal vantage point over the Free Port of Esterberg. According to the page, the site has been one of the most dependable participants in the rehabilitation programme across the Foundation.",
+   "zh": "建于SCP-5292之上，专门收容超自然术法、本体动力学和神学类异常，并采用非常规方法进行收容。它是少数积极鼓励使用异常物品的站点之一，同时是Esterberg自由港的主要观测点。页面称，该站点长期以来是对基金会全面康复计划最为忠诚的站点之一。"
+  },
+  "place": {
+   "stated": "Częstochowa, Silesian Voivodeship, Poland",
+   "label": {
+    "en": "Częstochowa, Silesian Voivodeship, Poland",
+    "zh": "波兰西里西亚省琴斯托霍瓦"
+   },
+   "position": [
+    19.12,
+    50.812
+   ],
+   "precision": "city",
+   "country": "Poland",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-138",
+  "designation": "Site-138",
+  "kind": "site",
+  "name": {
+   "en": "Site-138",
+   "zh": "Site-138"
+  },
+  "summary": {
+   "en": "The primary administrative hub for Foundation operations across Europe and North Africa. Its underground complexes hold extensive records and documentation, as well as secure storage for Safe-class anomalous objects approved for unattended containment.",
+   "zh": "基金会在欧洲及北非地区行动的主要行政中心。其地下设施保存大量记录与文件，并安全存放经批准可无人看管收容的安全级异常物品。"
+  },
+  "place": {
+   "stated": "Schwyz, Switzerland",
+   "label": {
+    "en": "Schwyz, Switzerland",
+    "zh": "瑞士施维茨"
+   },
+   "position": [
+    8.653,
+    47.021
+   ],
+   "precision": "city",
+   "country": "Switzerland",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-169",
+  "designation": "Site-169",
+  "kind": "site",
+  "name": {
+   "en": "Site-169",
+   "zh": "Site-169"
+  },
+  "summary": {
+   "en": "The Foundation's only dedicated recreation facilities, overseen by the Anomalous Entity Engagement Division. Anomalies stay there temporarily or for longer periods as part of corrective procedures or positive reinforcement. Since 1986 it has hosted events including yearly birthday parties, several Dungeons & Dragons campaigns and a 2011 Star Wars viewing party.",
+   "zh": "基金会唯一的专用娱乐设施，由异常实体交互部负责管理。异常实体会作为矫正程序或正向强化的一部分，临时或长期入住。自1986年以来，这里举办过多种活动，包括每年的生日派对、数次《龙与地下城》战役，以及2011年的《星球大战》观影会。"
+  },
+  "place": {
+   "stated": "Yavapai County, Arizona, USA",
+   "label": {
+    "en": "Yavapai County, Arizona, USA",
+    "zh": "美国亚利桑那州约瓦派县"
+   },
+   "position": [
+    -112.4,
+    34.6
+   ],
+   "precision": "county",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-184",
+  "designation": "Site-184",
+  "kind": "site",
+  "name": {
+   "en": "Site-184",
+   "zh": "Site-184"
+  },
+  "summary": {
+   "en": "Posing as a shipbuilding and naval testing installation, this is the leading research and containment base on Canada's Atlantic seaboard. It houses labs for metaphysics, facilities for water-dwelling anomalies, and a gallery wing for anomalous art and objects. It oversees satellite locations including Mobile Site-184/A and serves as both command post and dockyard for the Foundation's naval forces in the North-West Atlantic, coordinating research, force projection, containment, salvage and maritime search and rescue. Site Director Barrett is responsible for reconciling the two sets of rules, which sometimes clash.",
+   "zh": "该设施伪装成造船厂与海军研究设施，是加拿大东海岸的主要研究与收容站点，设有形而上学研究实验室、水生异常设施，以及异常艺术与器物展区。它还管理移动站点184/A等卫星站点，并是基金会在西北大西洋海军力量的指挥中心与造船厂，负责海上搜救、打捞、收容、武力投送及研究行动。平衡这两套有时相互冲突的结构框架，由站长Barrett负责。"
+  },
+  "place": {
+   "stated": "Nova Scotia, Canada",
+   "label": {
+    "en": "Nova Scotia, Canada",
+    "zh": "加拿大新斯科舍省"
+   },
+   "position": [
+    -63.3,
+    45
+   ],
+   "precision": "region",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-188",
+  "designation": "Site-188",
+  "kind": "site",
+  "name": {
+   "en": "Site-188",
+   "zh": "Site-188"
+  },
+  "summary": {
+   "en": "Founded in 1981 directly beneath Parliament House in Canberra, after a spatial anomaly was found during a survey of the building's proposed site and five weeks of negotiation with the Australian government. It became fully operational in 1988 and is now the largest Foundation facility in Oceania, dealing only with anomalies from the region. It is the main base of the Department of Advanced Diplomacy, which upholds the New Parliament House Agreement and counters GOC influence on the Australian government.",
+   "zh": "1981年在堪培拉议会大厦正下方设立，起因是在该大楼拟建地点的勘测中发现了空间异常，随后与澳大利亚政府进行了五周谈判。1988年全面投入运行，现为大洋洲最大的基金会设施，仅处理本地区的异常。它也是高级外交部的主要基地，负责维护《新议会大厦协定》，并抵消GOC对澳大利亚政府的影响。"
+  },
+  "place": {
+   "stated": "Australian Capital Territory, Australia",
+   "label": {
+    "en": "Australian Capital Territory, Australia",
+    "zh": "澳大利亚首都领地"
+   },
+   "position": [
+    149.13,
+    -35.283
+   ],
+   "precision": "region",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-201",
+  "designation": "Site-201",
+  "kind": "site",
+  "name": {
+   "en": "Site-201",
+   "zh": "Site-201"
+  },
+  "summary": {
+   "en": "A containment facility around Toronto and Lake Ontario. Its main task is running the Arete Dimensional Array, a set of pipes and sensors on the lakebed that watches for disturbances in spacetime and works to seal any dimensional breaches. The site also holds Safe and Euclid class anomalies, including prehistoric and aquatic ones.",
+   "zh": "这是位于多伦多及安大略湖周边的收容设施。其主要工作是维护铺设在湖底的阿雷特维度阵列，这套管道与传感器网络用于监测时空波动，并封闭出现的维度裂隙。该站还收容多种安全级与欧几里得级异常，包括史前及水生类异常。"
+  },
+  "place": {
+   "stated": "Toronto, Ontario, Canada",
+   "label": {
+    "en": "Toronto, Ontario, Canada",
+    "zh": "加拿大安大略省多伦多"
+   },
+   "position": [
+    -79.383,
+    43.653
+   ],
+   "precision": "city",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-222",
+  "designation": "Site-222",
+  "kind": "site",
+  "name": {
+   "en": "Site-222",
+   "zh": "Site-222"
+  },
+  "summary": {
+   "en": "A research, containment and development facility that serves as the Foundation's centre for horology, the study of timekeeping. It houses the Department of Applied Horology and stores anomalous clocks from many periods of history. Since 1958 it has also run the Foundation's atomic clock systems, which supply precise time for operations worldwide.",
+   "zh": "这是一处集研究、收容与开发于一体的设施，是基金会计时学（即对时间测量的研究）的核心基地。站内设有应用计时学部，并保存着历史各时期的异常时钟。自1958年起，该站还负责基金会的原子钟系统，为全球各项行动提供精确时间。"
+  },
+  "place": {
+   "stated": "Missoula, Montana, USA",
+   "label": {
+    "en": "Missoula, Montana, USA",
+    "zh": "美国蒙大拿州米苏拉"
+   },
+   "position": [
+    -114.016,
+    46.872
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-225",
+  "designation": "Site-225",
+  "kind": "site",
+  "name": {
+   "en": "Site-225",
+   "zh": "Site-225"
+  },
+  "summary": {
+   "en": "A large containment facility focused on biological anomalies, mainly anomalous animals. It is one of the Foundation's newer facilities and takes a gentler approach to keeping living anomalies. It also houses the largest and most advanced veterinary facilities the Foundation maintains.",
+   "zh": "这是一座大型收容设施，主要针对生物类异常，尤其是异常动物。作为基金会较新投入使用的设施之一，它对活体异常采取较为温和的收容方式，并拥有基金会规模最大、设备最先进的兽医设施。"
+  },
+  "place": {
+   "stated": "Ely, Nevada, USA",
+   "label": {
+    "en": "Ely, Nevada, USA",
+    "zh": "美国内华达州埃利"
+   },
+   "position": [
+    -114.877,
+    39.247
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-228",
+  "designation": "Site-228",
+  "kind": "site",
+  "name": {
+   "en": "Site-228",
+   "zh": "Site-228"
+  },
+  "summary": {
+   "en": "A major containment facility in Central Europe and one of the first Foundation sites established in Hungary. It was originally built for humanoid anomalies and, after modernisation, can also hold sapient non-humanoid entities.",
+   "zh": "这是中欧的一座大型收容设施，也是基金会最早在匈牙利建立的站点之一。该站最初为类人异常而建，经现代化改造后，也能收容具有智慧的非人形实体。"
+  },
+  "place": {
+   "stated": "Hungary",
+   "label": {
+    "en": "Hungary",
+    "zh": "匈牙利"
+   },
+   "position": [
+    19.504,
+    47.162
+   ],
+   "precision": "country",
+   "country": "Hungary",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-234",
+  "designation": "Site-234",
+  "kind": "site",
+  "name": {
+   "en": "Site-234",
+   "zh": "Site-234"
+  },
+  "summary": {
+   "en": "The Foundation's centre for containing microbiological and biochemical anomalies, presented as a pharmaceutical research laboratory. Built in 1983, it is one of the youngest and largest sites, holding more than 200 anomalies, with about 1,000 staff on site and around 8,000 more employed from the surrounding area. Its laboratories include BSL-4 facilities for the most infectious pathogens, and it is the base of operations for MTF-Chi-7.",
+   "zh": "这是基金会收容微生物与生化类异常的中心，伪装成制药研究实验室。该站建于1983年，是最年轻也最大的设施之一，收容200多个异常，站内驻有约1000名人员，另有约8000名员工来自周边地区。站内实验室包括可处理最具传染性病原体的BSL-4级设施，同时也是MTF-Chi-7特遣队的行动基地。"
+  },
+  "place": {
+   "stated": "Outside Birmingham, Alabama, USA",
+   "label": {
+    "en": "Outside Birmingham, Alabama, USA",
+    "zh": "美国阿拉巴马州伯明翰郊外"
+   },
+   "position": [
+    -86.802,
+    33.52
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-246",
+  "designation": "Site-246",
+  "kind": "site",
+  "name": {
+   "en": "Site-246",
+   "zh": "Site-246"
+  },
+  "summary": {
+   "en": "A site beneath Lake Superior that was once the regional command for Great Lakes operations, until Site-87 took over that role. It was later reactivated as the headquarters of MTF Delta-3 under the Special Asset Task Force Program, and was downgraded again after that unit was disbanded. It now serves mainly as a training centre, a submarine drydock and an underwater research facility.",
+   "zh": "该站位于苏必利尔湖湖底，曾是北美大湖区行动的地区指挥站，直至Site-87接替这一职能。此后它被重新启用，作为MTF Delta-3特遣队的总部，隶属特殊资产特遣计划；该部门解散后，该站再次降级。目前主要用作训练中心、潜艇干船坞及水下研究设施。"
+  },
+  "place": {
+   "stated": "Minnesota, USA",
+   "label": {
+    "en": "Minnesota, USA",
+    "zh": "美国明尼苏达州"
+   },
+   "position": [
+    -94.686,
+    46.729
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-247",
+  "designation": "Site-247",
+  "kind": "site",
+  "name": {
+   "en": "Site-247",
+   "zh": "Site-247"
+  },
+  "summary": {
+   "en": "A facility on a mountaintop in Wyoming, where its elevation helps it monitor the world's broadcast media for signs of anomalous activity. It suppresses such activity where needed and keeps the related material in its archives. It is the headquarters of the Department of Anomalous Broadcasting and of Stationary Task Force Pi-247.",
+   "zh": "这是位于怀俄明州一处山顶的设施，借助山体高度监测全球广播媒介中的异常迹象，必要时加以压制，并将相关材料存入档案。该站是异常广播部的总部，也是固定特遣队Pi-247的驻地。"
+  },
+  "place": {
+   "stated": "Aspen Mountain, Wyoming, USA",
+   "label": {
+    "en": "Aspen Mountain, Wyoming, USA",
+    "zh": "美国怀俄明州阿斯彭山"
+   },
+   "position": [
+    -109.27,
+    41.46
+   ],
+   "precision": "county",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-300",
+  "designation": "Site-300",
+  "kind": "site",
+  "name": {
+   "en": "Site-300",
+   "zh": "Site-300"
+  },
+  "summary": {
+   "en": "A shared label for three installations spread over Asia and Oceania. The main Site-300 focuses on anomalous armaments, and it also moves anomalies from place to place, a task its distinctive traits make feasible. It houses the Department of Applied Thaumaturgy's headquarters and serves as the Foundation's central base for military activity in Oceania. The remaining sites on the list are in the upper troposphere (Site-300-01) and in the Northern Territory (Site-300-12).",
+   "zh": "这是位于亚洲与大洋洲的三处设施的统称。Site-300主要从事异常武器的研发与使用，其独特条件也使其便于运送异常。该站是应用魔法学部的总部，也是基金会在大洋洲军事行动的主要枢纽。另外列出的地点包括对流层上部（Site-300-01）以及北领地的一处站点（Site-300-12）。"
+  },
+  "place": {
+   "stated": "Multiple:",
+   "label": {
+    "en": "Northern Territory, Australia",
+    "zh": "澳大利亚北领地"
+   },
+   "position": [
+    133,
+    -19.5
+   ],
+   "precision": "region",
+   "country": "Australia",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-322",
+  "designation": "Site-322",
+  "kind": "site",
+  "name": {
+   "en": "Site-322",
+   "zh": "Site-322"
+  },
+  "summary": {
+   "en": "A facility that specialises in containing sapient anomalies and also monitors selected anomalies off site. Its distinctive role is the Integration Program, which takes anomalies whose abilities the Foundation finds useful and puts them to work. The program grew out of the findings of SCP-5031.",
+   "zh": "该站专门收容具有智慧的异常，同时监测部分站外异常。其独特职能是“整合计划”，即挑选具有实用能力的异常，安排其参与基金会的工作。该计划的灵感来自SCP-5031的研究发现。"
+  },
+  "place": {
+   "stated": "Philadelphia, Pennsylvania, USA",
+   "label": {
+    "en": "Philadelphia, Pennsylvania, USA",
+    "zh": "美国宾夕法尼亚州费城"
+   },
+   "position": [
+    -75.165,
+    39.953
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-333",
+  "designation": "Site-333",
+  "kind": "site",
+  "name": {
+   "en": "Site-333",
+   "zh": "Site-333"
+  },
+  "summary": {
+   "en": "A low-cost, general-purpose facility for low-risk anomalies and pseudo-anomalous phenomena within Nexus-36, Atlantic City. Proposals to close it have been made many times without success. It also has a Jersey Devil museum and a lighthouse with views over the Nexus, and tourist income covers most of its annual funding.",
+   "zh": "这是位于大西洋城节点（Nexus-36）内的一座低成本通用设施，负责收容低风险、低威胁的异常及伪异常现象。尽管多次有人提议撤销，它至今仍在运作。站内设有泽西恶魔博物馆及一座可俯瞰节点的灯塔，游客收入占该站年度经费的大部分。"
+  },
+  "place": {
+   "stated": "Atlantic City, New Jersey, USA",
+   "label": {
+    "en": "Atlantic City, New Jersey, USA",
+    "zh": "美国新泽西州大西洋城"
+   },
+   "position": [
+    -74.423,
+    39.364
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-387",
+  "designation": "Site-387",
+  "kind": "site",
+  "name": {
+   "en": "Site-387",
+   "zh": "Site-387"
+  },
+  "summary": {
+   "en": "The Foundation's smallest site, a 1:42 scale model of Site-19 built largely from SCP-387. It holds Lego replicas of contained anomalies that copy the originals' behaviour but affect only other Lego structures. Its staff of Lego minifigures run tests on these replicas as a safe stand-in for real anomalies.",
+   "zh": "这是基金会最小的站点，是Site-19按1:42比例制作的复制品，主要由SCP-387构成。站内收藏着已收容异常的乐高复制品，它们模仿原型的异常特性，但只能影响其他乐高结构。站内的乐高人偶工作人员借助这些模型开展测试，以此作为真实异常的安全替代。"
+  },
+  "place": {
+   "stated": "Site-19's Basement",
+   "label": {
+    "en": "Site-19's basement",
+    "zh": "Site-19的地下室"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-400",
+  "designation": "Site-400",
+  "kind": "site",
+  "name": {
+   "en": "Site-400",
+   "zh": "Site-400"
+  },
+  "summary": {
+   "en": "A large containment and resource production facility, established in 1918 and disguised as a private forestry research institute. It studies several fields of anomalous science, chiefly paraastronomy, metafiction and humanoid experimentation. Many of its staff are anomalous and hold SCP classifications of their own, and it is widely believed to take in anomalous personnel transferred from other sites.",
+   "zh": "这是一座大型收容与资源生产设施，成立于1918年，伪装成私营林业研究机构。站内研究多个异常科学领域，主要包括准天文学、元小说学与类人实验。许多员工本身即为异常，并拥有各自的SCP编号。非正式的说法认为，该站也接收从其他设施转来的异常人员。"
+  },
+  "place": {
+   "stated": "Newcastle, Northern Ireland, UK",
+   "label": {
+    "en": "Newcastle, Northern Ireland, UK",
+    "zh": "英国北爱尔兰纽卡斯尔"
+   },
+   "position": [
+    -5.897,
+    54.224
+   ],
+   "precision": "city",
+   "country": "United Kingdom",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-418",
+  "designation": "Site-418",
+  "kind": "site",
+  "name": {
+   "en": "Site-418",
+   "zh": "Site-418"
+  },
+  "summary": {
+   "en": "The Foundation's first and currently only virtual facility, built inside the video game Minecraft. It contains anomalies that are hard to hold in the physical world, such as informational para-organisms, and monitors organisations and anomalies of interest on the game's servers and in the surrounding community. Most of its containment, experimentation and maintenance work is carried out by the Minecraft Division.",
+   "zh": "这是基金会首个也是目前唯一的虚拟设施，建于电子游戏《我的世界》之中。它负责收容难以在现实中留存的异常，例如信息型类生物，并监视服务器内外值得关注的组织与异常。站内大部分收容、实验与维护工作由Minecraft部门完成。"
+  },
+  "place": {
+   "stated": "Minecraft, multiple servers",
+   "label": {
+    "en": "Minecraft (multiple servers)",
+    "zh": "Minecraft（多个服务器）"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-433",
+  "designation": "Site-433",
+  "kind": "site",
+  "name": {
+   "en": "Site-433",
+   "zh": "Site-433"
+  },
+  "summary": {
+   "en": "A centre for studying and containing anomalous artwork, first founded to investigate the children's television company Sputnik Studios. It is the leading facility for Alucinari-Class entities, poorly understood beings thought to come from the collective imagination of humanity and called \"Toons\" in sub-Veil communities. The site's layout is a maze that extends in every direction, above and below ground.",
+   "zh": "这是研究与收容异常艺术作品的中心，最初为调查儿童电视公司Sputnik Studios（GoI-411）而设立。该站是阿鲁奇纳里级实体的主要收容地，这类存在目前仍理解有限，被认为源自人类的集体想象，在面纱之下的社群中被称为“卡通”。站内布局错综如迷宫，地上与地下均向各个方向延伸。"
+  },
+  "place": {
+   "stated": "California, USA",
+   "label": {
+    "en": "California, USA",
+    "zh": "美国加利福尼亚州"
+   },
+   "position": [
+    -119.8,
+    37.2
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-512",
+  "designation": "Site-512",
+  "kind": "site",
+  "name": {
+   "en": "Site-512",
+   "zh": "Site-512"
+  },
+  "summary": {
+   "en": "An armed research, containment and surveillance facility beneath the train stations of Singapore. Its reach covers the Sunda Plate, where it works to stop disasters before they happen or soften them once they begin. It operates with a high degree of independence, coordinates Foundation logistics worldwide, and is the largest producer of paratechnology for the Foundation.",
+   "zh": "这是一座武装研究、收容与监视设施，位于新加坡城市车站的地下。其影响范围覆盖巽他板块，力求在灾难发生前将其阻止，或在灾难已经发生时减轻损失。该站拥有高度自主权，负责协调基金会全球后勤，也是基金会最大的准科技产品生产者。"
+  },
+  "place": {
+   "stated": "Singapore, Singapore",
+   "label": {
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "position": [
+    103.82,
+    1.352
+   ],
+   "precision": "city",
+   "country": "Singapore",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-666",
+  "designation": "Site-666",
+  "kind": "site",
+  "name": {
+   "en": "Site-666",
+   "zh": "Site-666"
+  },
+  "summary": {
+   "en": "A large research, containment and staging site that publicly presents as the Luxor hotel and casino. It sits within the Undervegas anomalous hotspot, which anchors the Las Vegas Strip to baseline reality. The site handles anomalies in the Las Vegas and Paradise area and occasionally further afield, relying heavily on mutually beneficial arrangements with anomalies, including employing them.",
+   "zh": "这是一座大型研究、收容与集结站点，对外以卢克索酒店与赌场的身份示人。它位于“地下维加斯”异常热点之中，将拉斯维加斯大道锚定在基准现实中。该站主要处理拉斯维加斯与天堂镇地区的异常，偶尔也支援更远的区域，并大量采用与异常互利的安排，包括雇佣异常。"
+  },
+  "place": {
+   "stated": "Las Vegas, Nevada, USA",
+   "label": {
+    "en": "Las Vegas, Nevada, USA",
+    "zh": "美国内华达州拉斯维加斯"
+   },
+   "position": [
+    -115.139,
+    36.17
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-898",
+  "designation": "Site-898",
+  "kind": "site",
+  "name": {
+   "en": "Site-898",
+   "zh": "Site-898"
+  },
+  "summary": {
+   "en": "Isolated in the northern Appalachians, this installation went up in 1966 once SCP-8987 had been found. Forests, marshland and peaks encircle it. Personnel stay in the former cabins of a mining settlement, while the primary structure reaches into a coal mine. Hydropower provides some of its power, and the mine holds geological and cryptozoological anomalies gathered from the surrounding region.",
+   "zh": "这是位于北阿巴拉契亚山脉的偏远站点，1966年在发现SCP-8987后建成。周围是森林、沼泽与山地，员工住在旧矿镇的木屋中，主设施则延伸进一座煤矿。该站依靠水力发电实现部分自给，并在矿井中收容该地区的地质类与神秘动物学类异常。"
+  },
+  "place": {
+   "stated": "Dutch Mountain, Pennsylvania, USA",
+   "label": {
+    "en": "Dutch Mountain, Pennsylvania, USA",
+    "zh": "美国宾夕法尼亚州荷兰山"
+   },
+   "position": [
+    -77.799,
+    40.879
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-θ",
+  "designation": "Site-θ",
+  "kind": "site",
+  "name": {
+   "en": "Site-θ (Site-2000)",
+   "zh": "Site-θ（Site-2000）"
+  },
+  "summary": {
+   "en": "A protected underground disaster shelter whose entrance is hidden inside a disused park ranger station. It is stocked so that Foundation operations can continue even if a K-Class end-of-the-world scenario nearly wipes out human life. Further details on Procedure Lazarus-01 require Level 4/2000 security clearance.",
+   "zh": "这是一处受保护的地下防灾庇护所，入口隐藏在一座废弃的国家公园护林站内。其物资储备足以让基金会在K级“世界末日”情景导致人类近乎灭绝时仍能继续运作。关于“拉撒路-01”程序的详细信息需要4/2000级安全许可。"
+  },
+  "place": {
+   "stated": "Yellowstone National Park, Wyoming, USA",
+   "label": {
+    "en": "Yellowstone National Park, Wyoming, USA",
+    "zh": "美国怀俄明州黄石国家公园"
+   },
+   "position": [
+    -110.588,
+    44.428
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-⌘",
+  "designation": "Site-⌘",
+  "kind": "site",
+  "name": {
+   "en": "Site-⌘ (SCP-⌘)",
+   "zh": "Site-⌘（SCP-⌘）"
+  },
+  "summary": {
+   "en": "The base of operations and main containment site of the Department of Surrealistics, created by unknown means (or, the entry suggests, the reverse). The entry gives the site several conflicting statuses, one of which says it has consumed the world; the page presents this as humour.",
+   "zh": "这是超现实学部的行动基地与主要收容站点，其形成方式不明（或者条目暗示恰好相反）。条目列出了该站互相矛盾的几种状态，其中一种称其已吞噬世界，页面以幽默口吻呈现。"
+  },
+  "place": {
+   "stated": "The Looped Square Symbol (⌘)",
+   "label": {
+    "en": "The Looped Square Symbol (⌘)",
+    "zh": "环形方块符号（⌘）"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "site-anvil",
+  "designation": "Site-Anvil",
+  "kind": "site",
+  "name": {
+   "en": "Site-Anvil",
+   "zh": "Site-Anvil"
+  },
+  "summary": {
+   "en": "The first permanent human outpost established beyond the Solar System, 39 light years from Earth in the TRAPPIST-1 system. The Damocles Initiative set it up as a staging point for starships and as a safeguard for the survival of humanity should Earth be destroyed.",
+   "zh": "这是太阳系之外第一个永久性人类前哨，位于距地球39光年的TRAPPIST-1星系。该站由达摩克利斯计划建立，既是星际飞船的集结点，也是地球毁灭时保障人类延续的据点。"
+  },
+  "place": {
+   "stated": "TRAPPIST-1e (Aachen)",
+   "label": {
+    "en": "TRAPPIST-1e (Aachen)",
+    "zh": "TRAPPIST-1e（Aachen）"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-02",
+  "designation": "Area-02",
+  "kind": "area",
+  "name": {
+   "en": "Area-02",
+   "zh": "Area-02"
+  },
+  "summary": {
+   "en": "A remote facility for holding highly dangerous, hostile or hazardous anomalies, including several Keter-class objects. It has a battalion-sized security force and multiple nuclear fail-safes in case of a catastrophic breach or loss of containment. The site is closely involved in the Foundation's dealings with a revived Sarkic Empire.",
+   "zh": "这是一处偏远的区域设施，专门收容极度危险、敌对或具有危害性的异常，包括多个Keter级物件。站内驻有营级规模的安保部队，并设有多重核安全装置，以应对灾难性突破或收容失效。该站与基金会应对复兴中的萨尔基帝国的行动密切相关。"
+  },
+  "place": {
+   "stated": "[DATA REDACTED]",
+   "label": {
+    "en": "[Data redacted]",
+    "zh": "[数据已编辑]"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-09",
+  "designation": "Area-09",
+  "kind": "area",
+  "name": {
+   "en": "Area-09",
+   "zh": "Area-09"
+  },
+  "summary": {
+   "en": "A remote facility just outside the small reservation community of Duckwater, Nevada. It is the headquarters of the Emergent Threat Tactical Response Authority, the department that looks for inventive ways to deal with threats from hostile Groups of Interest.",
+   "zh": "这是位于内华达州达克沃特小型保留地社区外的一处偏远设施。它是紧急威胁战术应对局的总部，该部门负责为敌对利益集团带来的威胁寻找创新的应对方案。"
+  },
+  "place": {
+   "stated": "Great Basin Desert, Central Nevada, USA",
+   "label": {
+    "en": "Central Nevada, USA",
+    "zh": "美国内华达州中部"
+   },
+   "position": [
+    -116.5,
+    38.9
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-12",
+  "designation": "Area-12",
+  "kind": "area",
+  "name": {
+   "en": "Area-12",
+   "zh": "Area-12"
+  },
+  "summary": {
+   "en": "The Foundation's leading parabiological research facility, which runs many satellite installations across a large area under Foundation control. Its main mountain facility is hidden behind the United States Federal Radio Quiet Zone, chosen for its land, remoteness and sparse population. It holds mostly low- to medium-risk Safe and Euclid class anomalies and keeps Keter objects only when specific research requires them.",
+   "zh": "这是基金会首屈一指的准生物学研究设施，管理着基金会控制的大片土地上的众多卫星设施。其主要山区设施隐藏在美国联邦无线电宁静区的掩护之下，之所以选址于此，是因为土地条件、偏远程度与稀少的人口。站内收容的多为低至中等风险的安全级与欧几里得级异常，仅在特定研究确有需要时才保留Keter级物件。"
+  },
+  "place": {
+   "stated": "Sugar Grove, West Virginia, USA",
+   "label": {
+    "en": "Sugar Grove, West Virginia, USA",
+    "zh": "美国西弗吉尼亚州糖格罗夫"
+   },
+   "position": [
+    -79.315,
+    38.513
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-14",
+  "designation": "Area-14",
+  "kind": "area",
+  "name": {
+   "en": "Area-14",
+   "zh": "Area-14"
+  },
+  "summary": {
+   "en": "A dedicated facility for holding large-scale, dangerous or hostile anomalous entities, staffed by a regiment-sized security force with heavy weapons, armoured vehicles and air support. Officially closed to the public and presented as a military firing range, it is the main base of MTF Nu-7, nicknamed \"Hammer Down\".",
+   "zh": "这是专门收容大型、危险或敌对异常实体的设施，驻有团级规模的安保部队，配备重型武器、装甲车辆与空中支援。该站对外被列为禁止进入的军事靶场，是MTF Nu-7特遣队（代号“重锤下压”）的主要驻地。"
+  },
+  "place": {
+   "stated": "Ruby Mountains, Nevada, USA",
+   "label": {
+    "en": "Ruby Mountains, Nevada, USA",
+    "zh": "美国内华达州红宝石山脉"
+   },
+   "position": [
+    -115.49,
+    40.3
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-21",
+  "designation": "Area-21",
+  "kind": "area",
+  "name": {
+   "en": "Area-21",
+   "zh": "Area-21"
+  },
+  "summary": {
+   "en": "The headquarters of the Acroamatic Abatement Group, the Foundation's think tank for neutralising esoteric effluence. It operates from beneath a shut-down chemical works on the bank of the Danube.",
+   "zh": "这是Acroamatic Abatement Group的总部，该小组是基金会负责中和神秘废弃物的智囊机构。设施位于多瑙河畔一座已停用化工厂的地下。"
+  },
+  "place": {
+   "stated": "Vienna, Austria",
+   "label": {
+    "en": "Vienna, Austria",
+    "zh": "奥地利维也纳"
+   },
+   "position": [
+    16.373,
+    48.208
+   ],
+   "precision": "city",
+   "country": "Austria",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-27",
+  "designation": "Area-27",
+  "kind": "area",
+  "name": {
+   "en": "Area-27",
+   "zh": "Area-27"
+  },
+  "summary": {
+   "en": "An underground facility beneath the Saint Notre-Dame Cathedral Basilica in Ottawa. It serves as the headquarters of the Department of Tactical Theology and as emergency quarters in a large-scale K-Class event. The site also develops theological weapons and holds religiously oriented anomalies.",
+   "zh": "这是位于渥太华圣母大教堂地下的设施。它既是战术神学部的总部，也是发生大规模K级事件时的紧急避难所。该站还负责研发神学武器，并收容具有宗教倾向的异常。"
+  },
+  "place": {
+   "stated": "Ottawa, Ontario, Canada",
+   "label": {
+    "en": "Ottawa, Ontario, Canada",
+    "zh": "加拿大安大略省渥太华"
+   },
+   "position": [
+    -75.689,
+    45.423
+   ],
+   "precision": "site",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-32",
+  "designation": "Area-32",
+  "kind": "area",
+  "name": {
+   "en": "Area-32",
+   "zh": "Area-32"
+  },
+  "summary": {
+   "en": "A lunar facility of several floors beneath the Moon's surface, built around the ninth destination point of SCP-120. It holds immobile anomalies found on the lunar surface, along with anomalies that are safer to contain outside Earth's atmosphere.",
+   "zh": "这是位于月表之下、由数层构成的月球设施，围绕SCP-120的第九个目的地点建造。站内收容在月面上无法移动的异常，以及在地球大气层之外收容更为安全的异常。"
+  },
+  "place": {
+   "stated": "Mare Imbrium, The Moon",
+   "label": {
+    "en": "Mare Imbrium, The Moon",
+    "zh": "月球雨海（Mare Imbrium）"
+   },
+   "position": null,
+   "precision": null,
+   "country": null,
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-34",
+  "designation": "Area-34",
+  "kind": "area",
+  "name": {
+   "en": "Area-34",
+   "zh": "Area-34"
+  },
+  "summary": {
+   "en": "Reserved for the Anomalous Weapons Development department, nearly all of this installation is given over to researching, testing and building unusual armaments. It is additionally Central America's chief rapid-response and containment base. Construction took place in the 1980s, commissioned by the department head of that period.",
+   "zh": "这是异常武器开发部的专用设施，大部分空间用于异常武器的研究、测试与开发。它也是中美洲的主要应急与收容站点，建于1980年代，应当时该部门主任的要求而建。"
+  },
+  "place": {
+   "stated": "Braulio Carrillo National Park, San José Province, Costa Rica",
+   "label": {
+    "en": "Braulio Carrillo National Park, Costa Rica",
+    "zh": "哥斯达黎加布劳利奥卡里略国家公园"
+   },
+   "position": [
+    -84,
+    10.18
+   ],
+   "precision": "site",
+   "country": "Costa Rica",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-179",
+  "designation": "Area-179",
+  "kind": "area",
+  "name": {
+   "en": "Area-179",
+   "zh": "Area-179"
+  },
+  "summary": {
+   "en": "Formerly the Provisional Containment Area-179, set up to hold SCP-1179. It now stores and studies recovered anomalous objects and oversees nearby Sites, including Site-5076-1.",
+   "zh": "前身为临时收容区179，为收容SCP-1179而设立。该站现负责保管并研究回收的异常物品，并监督附近的站点，包括Site-5076-1。"
+  },
+  "place": {
+   "stated": "Scranton, Pennsylvania, USA",
+   "label": {
+    "en": "Scranton, Pennsylvania, USA",
+    "zh": "美国宾夕法尼亚州斯克兰顿"
+   },
+   "position": [
+    -75.662,
+    41.409
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ },
+ {
+  "id": "area-314",
+  "designation": "Area-314",
+  "kind": "area",
+  "name": {
+   "en": "Area-314",
+   "zh": "Area-314"
+  },
+  "summary": {
+   "en": "A few hours' travel from Iqaluit in Nunavut, this combined research, containment and administration site began as an outsized storehouse in Canada's icy north. It serves as the Accounting Department's headquarters and is where most work on arcane financial holdings is researched, developed and put to use.",
+   "zh": "这是位于努纳武特地区伊卡卢伊特以外数小时车程处的研究、收容与行政设施，最初是加拿大北部冰封荒原上的一座超大仓库。该站是会计部的总部，也是大多数神秘金融资产研究、开发与应用的枢纽。"
+  },
+  "place": {
+   "stated": "Iqaluit, Nunavut, Canada",
+   "label": {
+    "en": "Iqaluit, Nunavut, Canada",
+    "zh": "加拿大努纳武特地区伊魁特"
+   },
+   "position": [
+    -68.517,
+    63.747
+   ],
+   "precision": "city",
+   "country": "Canada",
+   "sources": [
+    "secure-facilities-locations"
+   ]
+  },
+  "holds": [],
+  "sources": [
+   "secure-facilities-locations"
+  ]
+ }
+]

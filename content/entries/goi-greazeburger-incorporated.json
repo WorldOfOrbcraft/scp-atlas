@@ -1,0 +1,25 @@
+{
+ "id": "goi-greazeburger-incorporated",
+ "type": "group",
+ "name": {
+  "en": "Greazeburger Incorporated",
+  "zh": "格雷兹堡公司"
+ },
+ "summary": {
+  "en": "A company known here only through a self-promoting fragment written in the voice of a former salesman, who is advertising what it calls a literary universe. The page gives no firm facts about its operations.",
+  "zh": "这家公司在此仅以一段由前销售员口吻撰写的自我宣传文字为人所知，该文字在推广所谓的文学宇宙。页面未提供关于其业务的确切信息。"
+ },
+ "body": {
+  "en": "Greazeburger Incorporated appears here through a fragment narrated by Jimmy Greaze, a former salesman for the company who describes himself as trapped inside the page. The narrator says the fragment exists to advertise the Greazeburger Literary Universe and to lure in new readers.\n\nThe narrator reminisces about his old job, his smart appearance and his enthusiasm for sales, and says he lost his position after a botched sale. The brief gives no facts about the company's products, aims, methods or stance towards the Foundation.",
+  "zh": "格雷兹堡公司在此是通过叙述者吉米·格雷兹的一段文字出现的。格雷兹曾是该公司的销售员，如今却称自己被困在页面之中。叙述者表示，这段文字旨在宣传“格雷兹堡文学宇宙”，并吸引新读者。\n\n叙述者回忆起过去的工作、考究的着装以及对销售的热情，并说自己因一笔搞砸的交易而失去了职位。原文没有提供该公司产品、目标、手段或对基金会立场的任何事实信息。"
+ },
+ "notes": [
+  {
+   "en": "The page is an in-character advertisement, so its details about the narrator and his past are not reliable facts. The brief describes no operations, so the entry is thin and no place is recorded.",
+   "zh": "该页面是以角色口吻撰写的广告，其中关于叙述者及其过往的细节不宜视为可靠事实。原文未描述任何业务，因此条目内容较为单薄，也未记录地点。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

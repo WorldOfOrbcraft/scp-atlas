@@ -1,0 +1,21 @@
+{
+ "id": "scp-106",
+ "type": "anomaly",
+ "designation": "SCP-106",
+ "name": {
+  "en": "SCP-106",
+  "zh": "SCP-106"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-106 is an elderly, decaying humanoid that moves through solid matter into a pocket dimension and leaves corrosion behind. It is held in a suspended, lead-lined container, and the file records several containment revisions made after breaches.",
+  "zh": "SCP-106 是一个形似老年人、正在腐烂的人形实体，能穿过固体进入“口袋空间”，并在经过处留下腐蚀痕迹。它被悬浮于多层铅衬钢制容器中收容，文件记录了多次因突破事件而修订的收容方案。"
+ },
+ "body": {
+  "en": "SCP-106 appears as an elderly humanoid in advanced decay, although its appearance varies. It can climb any vertical surface, hang upside down indefinitely, and pass through solid matter by way of a pocket dimension. Any surface it touches corrodes into a black, mucus-like residue. Its attacks target major organs or tendons so that prey can be pulled into that dimension, where captives may be kept for long periods. The file describes it as driven by desire rather than hunger, and it appears to prefer people aged roughly 10 to 25.\n\nContainment has changed across several revisions. Early versions used a single cell; later ones used a sealed, lead-lined container suspended in fluid; and the latest uses dozens of lead layers held by electromagnetic supports, along with spherical secondary cells that can be flooded with light. Staff must keep their distance, and no physical contact is allowed without a two-thirds vote of O5 Command. Observations show that lead and fluids slow it, that complex structures confuse it, and that sudden bright light makes it retreat. Several earlier revisions were discontinued after breaches.\n\nThe file records a recall protocol used after a breach. A person in the target age range is deliberately injured so that they cannot escape, placed in a prepared cell, and their cries are broadcast over the site public address system until SCP-106 responds. The file notes that parts of the record, including what happens inside the pocket dimension, have been expunged. Containment is reviewed every three months or after any breach.",
+  "zh": "SCP-106 外形像一位高龄且严重腐烂的老人，但外貌可能变化。它能攀爬任何垂直表面，也能倒挂不动，并通过“口袋空间”穿过固体。它接触过的表面会腐蚀，生成黑色黏液状残留物。它的攻击目标是人体的重要器官或肌腱，以便将猎物拖入该空间，囚禁其中可能长达数日。文件认为它出于欲望而非饥饿狩猎，偏好年龄在约 10 至 25 岁之间的人。\n\n收容方式经过多次修订：早期使用单一囚室；之后采用悬浮于液体中的铅衬钢制容器；最新方案则以数十层铅板与电磁支撑构成，并配有可瞬间注入强光的球形次级舱室。人员需保持距离，未经 O5 议会三分之二以上表决，不得进行任何物理接触。观测显示，铅和液体会使它减速，复杂结构会使它迷失方向，突如其来的强光则会使它迅速退回口袋空间。部分早期版本在突破事故后已停止使用。\n\n文件记录了突破后的召回程序：选取符合年龄范围的人员，故意使其受伤以防逃脱，然后放入准备好的囚室，并通过站点广播系统播放其声音，直至 SCP-106 作出回应。文件注明，包括口袋空间内部情况在内的部分记录已被删除。该收容每三个月或在突破事件后需要重新评估。"
+ },
+ "sources": [
+  "scp-106"
+ ]
+}

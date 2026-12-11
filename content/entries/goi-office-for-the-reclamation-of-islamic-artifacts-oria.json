@@ -1,0 +1,43 @@
+{
+ "id": "goi-office-for-the-reclamation-of-islamic-artifacts-oria",
+ "type": "group",
+ "name": {
+  "en": "Office For The Reclamation of Islamic Artifacts (ORIA)",
+  "zh": "伊斯兰遗物回收办公室（ORIA）"
+ },
+ "summary": {
+  "en": "A paramilitary force across the Middle East and Central Asia that collects and uses anomalies. It was made part of the Iranian state in 1981, is split by internal rivalries, and should be treated as a hostile force by the Foundation.",
+  "zh": "活动于中东与中亚的准军事力量，负责收集并利用异常物品。1981年，它被正式纳入伊朗国家体系；内部派系纷争不断，基金会应将其视为敌对力量。"
+ },
+ "body": {
+  "en": "ORIA is a paramilitary force that collects, documents and uses anomalies across the Middle East and Central Asia. Its name notwithstanding, its remit extends beyond objects of Islamic origin. It existed before the 1979 overthrow of the imperial Iranian government, but rose to prominence by working with the new Islamic Republic, helping to expel Foundation staff from Iran as agents of colonialism. Iranian forces took over Foundation sites, and attempts to keep a hidden presence failed, so most Foundation personnel in Iran were captured or killed.\n\nIn 1981 Supreme Leader Ruhollah Khomeini secretly decreed that ORIA would become part of the new government, and he provided large funds so that Iran would not fall behind in extranormal research. The organisation has substantial resources, including arrangements with reality-warping djinn, but infighting among its factions weakens it. Some disputes are theological or philosophical, while others seem personal. It is thought to have several commanders with overlapping duties, which would prevent any single figure from gaining enough power to threaten the Supreme Leader.\n\nAs Iranian influence has spread across the Middle East and Western Asia, ORIA has grown into the leading paranormal body in the Islamic world. Cooperation deals have been discussed in the past, but Foundation personnel should still treat ORIA as hostile and proceed with great caution.",
+  "zh": "ORIA是一支准军事力量，活动于中东与中亚，负责收集、记录并利用异常。尽管名称如此，其职权范围并不限于伊斯兰起源的物品。该组织早于1979年推翻伊朗帝制政府之前就已存在，但在新的伊斯兰共和国时期崛起，并协助驱逐基金会在伊朗的人员，将其斥为“殖民主义的代理人”。伊朗军队接管了基金会的站点，基金会在当地维持秘密据点的尝试也告失败，驻伊朗的大部分人员或被捕或被杀。\n\n1981年，最高领袖鲁霍拉·霍梅尼以秘密法令将ORIA纳入新政府，并拨付大量经费，使伊朗在超常研究领域不至落后。该组织拥有可观的资源，包括与能够扭曲现实的吉尼（djinn）之间的合作安排，但其内部派系纷争削弱了它的效能。部分争端源于神学与哲学分歧，另一些则似乎出于私人恩怨。据推测，该组织设有多名权责相互重叠的指挥官，以防止任何一人积累足以威胁最高领袖的权力。\n\n随着伊朗势力在中东与西亚扩张，ORIA已成长为伊斯兰世界最主要的超自然机构。双方过去曾商谈过合作协议，但基金会人员仍应将其视为敌对力量，接触时务必极其谨慎。"
+ },
+ "places": [
+  {
+   "stated": "Iran",
+   "label": {
+    "en": "Iran",
+    "zh": "伊朗"
+   },
+   "position": [
+    53.688,
+    32.428
+   ],
+   "precision": "country",
+   "country": "Iran",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page names the Middle East and Central Asia as the area of operation but gives no base. The Iran point reflects the page's account that the group was made part of Iran's government.",
+   "zh": "页面只说明活动区域为中东与中亚，未给出基地位置。此处的伊朗坐标依据页面所述，该组织已被纳入伊朗政府体系。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

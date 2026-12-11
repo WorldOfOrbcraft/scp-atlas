@@ -1,0 +1,67 @@
+{
+ "id": "scp-1548",
+ "type": "anomaly",
+ "designation": "SCP-1548",
+ "name": {
+  "en": "SCP-1548",
+  "zh": "SCP-1548"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-1548 is a group of anomalous solar phenomena, mostly at the Sun's south pole, that display thaumaturgic symbols. Its escalation in 2016 and 2017 threatened the solar system, and the file is a terminal record of the Overseer Council's decisions during that period.",
+  "zh": "SCP-1548 是一组异常的太阳现象，多发生于太阳南极，并会显现出法术符号。2016 年至 2017 年间，它的升级威胁到了太阳系，本档案即记录了这一时期监督者议会的决定。"
+ },
+ "body": {
+  "en": "SCP-1548 covers three kinds of solar event. In the first, six oval sunspots form, merge and release a coronal mass ejection, and the prominence between them often shapes thaumaturgic symbols. In the second, a prominence leaves the Sun and moves into interstellar space. In the third, sunspots form symbols on their own. The first recorded event was in 1983, and the symbols found were tied largely to Ortothan mythology and religion.\n\nContainment is a matter of monitoring and concealment. Foundation satellites watch the Sun, personnel in scientific agencies release misleading explanations, and information about the symbols is censored. The file records a sharp rise in events after January 2017, when a radiation cloud blocked the night sky and a series of incidents followed, including a commercial spacecraft that lost half its mass and all its crew on the way to the station, and the loss of the International Space Station's communications, a thaumaturgic gateway at a protest in Berlin and an explosion in New York City.\n\nThe file is a terminal session containing six files. Two are records of Overseer Council motions. One motion, to end a veil protocol, is shown with its votes unfinished. Another, to classify SCP-1548 as Thaumiel and to induce its events, was split almost evenly, and its result is not recorded. The other files include a transcript of the probe Seraph-1, a transmission from SCP-3417, a summary of an operation against an entity that reached Mars, and a note from an overseer.\n\nThe structure of the file is a series of dated entries, transcripts and a closing terminal exchange. Several parts are marked as under review or pending declassification, so the full sequence of events is not settled by the record.",
+  "zh": "SCP-1548 包含三类太阳事件。第一类中，六个椭圆形黑子形成、合并并释放日冕物质抛射，黑子之间的日珥往往会形成法术符号。第二类中，一道日珥脱离太阳并进入星际空间。第三类中，黑子自行形成符号。首次记录的事件发生于 1983 年，所见符号大多与奥托汉神话和宗教有关。\n\n收容主要依靠监测与隐瞒。基金会卫星持续观测太阳，驻科研机构的人员发布误导性解释，有关符号的信息也受到审查。档案记载，2017 年 1 月之后事件急剧增加：一团辐射云遮蔽了夜空，随后发生了一系列事件，包括一艘商业飞船在飞往空间站途中损失一半质量并造成机组全员遇难、国际空间站通讯中断、柏林一场抗议活动中出现的法术通道，以及纽约市的一场爆炸。\n\n档案是一份包含六个文件的终端会话。其中两份为监督者议会的表决记录，其中一项关于终止“面纱”协议的动议，投票未完成。另一项提议将 SCP-1548 重新归类为 Thaumiel，并人为诱发其事件，表决几乎五五开，结果未予记录。其余文件包括探测器 Seraph-1 的探测记录、SCP-3417 的一段信号，一份针对一个抵达火星的实体的行动摘要，以及一名监督者留下的短信。\n\n文件的结构为按日期排列的条目、记录文本以及最后的终端交互。多段内容标注为审查中或待解密，因此仅凭档案无法完全确定事件的全部经过。"
+ },
+ "places": [
+  {
+   "stated": "in front of the Reichstag in Berlin, Germany",
+   "label": {
+    "en": "Reichstag, Berlin",
+    "zh": "柏林国会大厦"
+   },
+   "position": [
+    13.376,
+    52.519
+   ],
+   "precision": "site",
+   "country": "Germany",
+   "sources": [
+    "scp-1548"
+   ]
+  },
+  {
+   "stated": "Times Square",
+   "label": {
+    "en": "Times Square, New York City",
+    "zh": "纽约时代广场"
+   },
+   "position": [
+    -73.986,
+    40.758
+   ],
+   "precision": "site",
+   "country": "United States of America",
+   "sources": [
+    "scp-1548"
+   ]
+  }
+ ],
+ "related": [
+  "scp-3417",
+  "scp-2821",
+  "scp-179",
+  "scp-2713"
+ ],
+ "notes": [
+  {
+   "en": "The two places are recent phenomena that the page lists after the January 2017 events; the page does not state directly that they were caused by SCP-1548. The results of the Overseer votes are recorded as N/A, and much of the Seraph-1 material is pending declassification. The file gives no death toll for the New York explosion.",
+   "zh": "这两个地点是页面在 2017 年 1 月事件之后列出的近期现象，页面并未直接说明它们由 SCP-1548 所致。监督者议会表决的结果记为 N/A，Seraph-1 的大部分资料仍待解密。页面未给出纽约爆炸的死亡人数。"
+  }
+ ],
+ "sources": [
+  "scp-1548"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "scp-2845",
+ "type": "anomaly",
+ "designation": "SCP-2845",
+ "name": {
+  "en": "SCP-2845",
+  "zh": "SCP-2845"
+ },
+ "objectClass": "Extreme",
+ "summary": {
+  "en": "SCP-2845 is a large extraterrestrial quadruped that reached Earth in a fragment of a comet in 2011, then cut a path through the Sierra Nevada before it was contained at Site-100. Its containment depends on a ritual performed once every 378 days, which the page describes as extremely demanding.",
+  "zh": "SCP-2845是一只巨大的地外四足生物，于2011年随彗星碎片抵达地球，之后穿越内华达山脉，最终被收容于Site-100。其收容依赖一套每378天进行一次的仪式，仪式要求极为严苛。"
+ },
+ "body": {
+  "en": "SCP-2845 is a quadruped about three metres tall at the shoulder, with antlers 4.8 metres across and a neck that ends in a humanoid face. Behind its skull, a band of ice particles hangs in the air, interrupted by spheres of metallic hydrogen and helium. It can transmute matter almost instantly, and the results stay in their new state. It can attack distant targets with directed transmutations, and the page records pre-emptive attacks on both military and civilian targets. Organisms it has changed, designated SCP-2845-1, are hexagonal columns whose enlarged brains appear to communicate with one another.\n\nThe timeline begins with a comet fragment that struck the Pacific about 124 kilometres off the western American coast on 21 December 2011. The resulting tsunami caused very high casualties, and the creature was first seen in civilian footage on Christmas Day. Artillery bombardment failed to stop its advance, and it cut through the Sierra Nevada toward a predetermined area. The Overseer Council declared a VK-class event, and the creature was declared contained on 19 February 2012 after containment procedures were finalised.\n\nContainment is run jointly by the Foundation and several national and international bodies. Site-100 has a central chamber with a hydrogen, helium and ammonia atmosphere held at -110 degrees Celsius and surrounded by concentric rings with chambers set at fixed compass points. Every 378 days, at an Earth-Saturn conjunction, six containment staff carry out a sequence of ceremonies at six locations. The page describes these in detail, including ritual acts that harm people; this entry does not reproduce them. The ceremonies cannot be changed without breaking containment.\n\nThe entry ends with a statement from a containment consultant to the Ethics Committee. The consultant argues that the ritual works by repeating arbitrary criteria that fix the creature in a pattern of behaviour, and that a single mistake would undo it. The page also marks its information as restricted and notes that misinformation about the case is a serious risk.",
+  "zh": "SCP-2845是一只肩高约三米的四足生物，鹿角展幅达4.8米，颈部末端是一张类人的面孔。它的头骨后方悬浮着一圈冰粒，被金属氢和金属氦构成的球体打断。它能够近乎瞬间地转化物质，且转化后的结构保持稳定。它还能对远处的目标进行定向转化攻击，页面记录了它对军事目标和平民目标都曾发动先发制人的攻击。它所改造的生物被称为SCP-2845-1，外形为六棱柱体，其增大的大脑似乎彼此进行着通讯。\n\n时间线始于2011年12月21日，一块彗星碎片在美国西岸以西约124千米处撞入太平洋。随之而来的海啸造成了极其惨重的伤亡。圣诞节当日，这一生物首次出现在民间录像中。炮击未能阻止其前进，它穿越内华达山脉，朝预定的区域推进。监督者议会宣布为VK级事件，收容程序定型后，于2012年2月19日宣布该生物已被收容。\n\n收容工作由基金会与多个国家及国际机构共同负责。Site-100设有一间中央收容室，室内维持氢、氦和氨的混合大气，温度为零下110摄氏度，外围是同心环状结构，各室依罗盘方位排列。每378天，即地球与土星合时，六名收容人员会在六个地点依序进行一系列仪式。页面对这些仪式有详细描述，其中包括伤害人身的仪式行为，本条目不予复述。仪式一旦设定便无法更改，否则将导致收容失效。\n\n条目最后附有一份收容顾问致伦理委员会的陈述。顾问认为，仪式之所以有效，是靠重复一些任意的条件，将该生物固定在某种行为模式之中，任何一处失误都会使之瓦解。页面同时标注了此类信息的限制级别，并指出关于本事件的错误信息具有严重风险。"
+ },
+ "places": [
+  {
+   "stated": "Pacific Ocean, 124 km off the western American coast",
+   "label": {
+    "en": "Pacific Ocean, off the western US coast",
+    "zh": "太平洋（美国西岸外海）"
+   },
+   "position": [
+    -124.8,
+    37.5
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-2845"
+   ]
+  },
+  {
+   "stated": "Sierra Nevada Mountains",
+   "label": {
+    "en": "Sierra Nevada",
+    "zh": "内华达山脉"
+   },
+   "position": [
+    -119,
+    37.5
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-2845"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-100"
+ ],
+ "notes": [
+  {
+   "en": "The page gives the fragment's impact point only as about 124 kilometres off the western American coast, so the point is an approximate position off California. The Sierra Nevada point is a regional centre.",
+   "zh": "页面只给出碎片撞击点位于美国西岸以西约124千米，因此标注点是加利福尼亚外海的近似位置。内华达山脉标注点为区域中心。"
+  },
+  {
+   "en": "The page's object class is 'Anomalous Entity' and its containment class is 'Extreme'; the containment class is used here. The location of Site-100 is not given, so it is not placed.",
+   "zh": "页面的物件等级为“Anomalous Entity”，收容等级为“Extreme”；此处采用收容等级。Site-100的位置未给出，故未标注。"
+  },
+  {
+   "en": "The page gives a nuclear device at Site-100 and a Pacific impact casualty estimate. Only the event and the general scale are stated here.",
+   "zh": "页面提到Site-100设有核装置，并给出了太平洋撞击的伤亡估计。此处只记录事件及大致规模。"
+  }
+ ],
+ "sources": [
+  "scp-2845"
+ ]
+}

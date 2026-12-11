@@ -1,0 +1,50 @@
+{
+ "id": "scp-076-mongolia-18xx",
+ "kind": "discovery",
+ "title": {
+  "en": "Discovery of SCP-076 in Mongolia",
+  "zh": "SCP-076 在蒙古被发现"
+ },
+ "summary": {
+  "en": "SCP-076 was found in Mongolia by a team of archaeologists from England, and all members of the expedition died on the return voyage.",
+  "zh": "SCP-076 由一支来自英格兰的考古队在蒙古发现，考察队全部成员在返程途中死亡。"
+ },
+ "date": {
+  "from": 1800,
+  "to": 1899,
+  "stated": "18██"
+ },
+ "place": {
+  "stated": "Mongolia",
+  "label": {
+   "en": "Mongolia",
+   "zh": "蒙古国"
+  },
+  "position": [
+   103.85,
+   46.86
+  ],
+  "precision": "country",
+  "country": "Mongolia",
+  "sources": [
+   "scp-076"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-076",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-076",
+   "says": {
+    "en": "The file says the object was found in Mongolia in the 1800s by English archaeologists, and that the expedition's members were killed on the way home.",
+    "zh": "档案称，该物体于 1800 年代由英格兰考古学家在蒙古发现，考察队成员在返程中死亡。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

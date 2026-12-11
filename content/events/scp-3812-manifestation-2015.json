@@ -1,0 +1,50 @@
+{
+ "id": "scp-3812-manifestation-2015",
+ "kind": "other",
+ "title": {
+  "en": "Manifestation at its current location",
+  "zh": "在当前位置显现"
+ },
+ "summary": {
+  "en": "Over the South Pacific, SCP-3812 appeared in its present form at the location it still occupies.",
+  "zh": "SCP-3812以现在的形态在其当前位置（南太平洋上空）显现。"
+ },
+ "date": {
+  "from": 2015,
+  "to": 2015,
+  "stated": "July 19th, 2015"
+ },
+ "place": {
+  "stated": "South Pacific Ocean, its current location",
+  "label": {
+   "en": "South Pacific Ocean",
+   "zh": "南太平洋"
+  },
+  "position": [
+   -137.941,
+   -26.447
+  ],
+  "precision": "sea",
+  "country": null,
+  "sources": [
+   "scp-3812"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-3812",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-3812",
+   "says": {
+    "en": "The page states that on 19 July 2015 the entity appeared in its present form at the place it still occupies, and locates that place by coordinates over the South Pacific.",
+    "zh": "页面称该实体于2015年7月19日以现在的形态在当前位置显现，并以南太平洋上空的坐标给出位置。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

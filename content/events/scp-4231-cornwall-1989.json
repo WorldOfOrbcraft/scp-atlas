@@ -1,0 +1,50 @@
+{
+ "id": "scp-4231-cornwall-1989",
+ "kind": "incident",
+ "title": {
+  "en": "The Cornwall incident at North Access",
+  "zh": "北通道镇的康沃尔事件"
+ },
+ "summary": {
+  "en": "Containment investigators from London entered the town of North Access, Cornwall, after suspicious calls, and found a large number of dead residents and animals.",
+  "zh": "伦敦的收容调查员在接到可疑来电后进入康沃尔郡北通道镇，发现大量居民与动物死亡。"
+ },
+ "date": {
+  "from": 1989,
+  "to": 1989,
+  "stated": "August 1st, 1989"
+ },
+ "place": {
+  "stated": "North Access, Cornwall",
+  "label": {
+   "en": "Cornwall",
+   "zh": "康沃尔郡"
+  },
+  "position": [
+   -4.7,
+   50.4
+  ],
+  "precision": "county",
+  "country": "United Kingdom",
+  "sources": [
+   "scp-4231"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-4231",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-4231",
+   "says": {
+    "en": "The page's textbook excerpt dates the entry of the investigation team into North Access to the early morning of 1 August 1989, and describes the town's dead.",
+    "zh": "页面的教科书摘录称，调查队于1989年8月1日凌晨进入北通道镇，并描述了镇上的死亡情况。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

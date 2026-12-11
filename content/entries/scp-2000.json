@@ -1,0 +1,45 @@
+{
+ "id": "scp-2000",
+ "type": "anomaly",
+ "designation": "SCP-2000",
+ "name": {
+  "en": "SCP-2000",
+  "zh": "SCP-2000"
+ },
+ "objectClass": "Thaumiel",
+ "summary": {
+  "en": "SCP-2000 is a deep underground Foundation installation, disguised as a disused ranger station in Yellowstone National Park, meant to rebuild human civilization after a global catastrophe. The file says it has been activated at least twice.",
+  "zh": "SCP-2000 是一座深埋地下的基金会设施，入口伪装成黄石国家公园内一处废弃的护林站。它的设计目的是在全球性灾难后重建人类文明，据记载至少被启动过两次。"
+ },
+ "body": {
+  "en": "SCP-2000 is a subterranean complex intended to restart human society if a global end-of-world scenario cannot be stopped. Most of its engineering is described as ordinary: a thorium reactor and a geothermal backup supply power, and water, air and food systems are present. Its mission-critical sections run from about 75 m to 100 m below ground. The file also describes a set of replicators that can produce large numbers of people of any chosen age from stored genetic data.\n\nAccess is controlled by clearance levels, and staff submit to regular neural scans. Personnel stationed on site may not leave the national park during an assignment. The entrance is ringed by reality anchors and temporal stabilisers, and an entry manifold must remain open at all times. According to the file, no trespasser has ever breached the entrance.\n\nThe main events in the file concern past activations and a fault in the replicators. During one malfunction, the system produced a large population of humans with unusual biology, and these individuals died within weeks. Another note sets out how a rebuilt world would be reset to a chosen date, and a later addendum reports remains, dated to several centuries earlier, beside a note asking why the installation had been built.\n\nThe file is a collection of memos, technical documents, researcher notes and addenda written by different administrators across several activations. Many passages are expunged, and some notes contradict each other, so the dates and sequence of events are often unclear.",
+  "zh": "SCP-2000 是一座位于地下的设施，目的是在全球性末日情境无法阻止时，让人类社会重新开始。大部分工程被描述为普通技术：电力来自钍反应堆，并有地热发电作为备用；设施内也有水、空气和食物的供应系统。关键区域位于地下约 75 米至 100 米处。档案还提到一组复制设备，可以依据存储的基因数据，批量制造任意指定年龄的人。\n\n设施采用分级权限管理，工作人员需要定期接受神经扫描。驻守人员在任务期间不得离开黄石公园。入口周围布有现实锚定装置和时间稳定器，入口处的流形必须始终保持开启。据档案记载，至今没有擅入者成功突破入口。\n\n档案的主要内容围绕过去的几次启动以及复制系统的一次故障。故障期间，系统制造出一大批生理结构异常的人类，他们在数周内相继死亡。另有一份记录说明重建后的世界会被重置到某个选定的日期；此后的附录则提到，人们发现了数个世纪前的遗骸，旁边留有一张便条，质问这座设施为何被建造。\n\n这份档案由备忘录、技术文件、研究人员笔记和附录组成，作者是不同时期的管理人员。大量段落已被删除，部分记录彼此矛盾，因此事件的日期与先后顺序往往难以确定。"
+ },
+ "places": [
+  {
+   "stated": "Yellowstone National Park",
+   "label": {
+    "en": "Yellowstone National Park",
+    "zh": "黄石国家公园"
+   },
+   "position": [
+    -110.5,
+    44.43
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-2000"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page gives the year of the installation's expected return to normal function as several overlapping values, so the date is unclear. The date of its construction and its records before the first activation are lost. The place is the national park as a whole; the facility's exact location is not given.",
+   "zh": "页面给出的设施预计恢复正常运行的年份为多个相互重叠的数值，因此日期不明确。设施的建造日期及首次启动前的记录已经遗失。地点只能确定到整个国家公园，设施的具体位置未给出。"
+  }
+ ],
+ "sources": [
+  "scp-2000"
+ ]
+}

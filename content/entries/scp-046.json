@@ -1,0 +1,45 @@
+{
+ "id": "scp-046",
+ "type": "anomaly",
+ "designation": "SCP-046",
+ "name": {
+  "en": "SCP-046",
+  "zh": "SCP-046"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-046 is a plant mass in southwestern Kentucky that appears to draw in animals and people with serious illnesses or injuries and then consume them. Its classification and description were rewritten by order, and the file records a dispute about that change.",
+  "zh": "SCP-046是位于肯塔基州西南部的一团植物，似乎会吸引患有重病或受重伤的动物与人类，并将其逐步分解吞食。其分级与描述曾经被下令改写，档案中记录了对这一改动的争议。"
+ },
+ "body": {
+  "en": "SCP-046 is a mass of vegetation in southwestern Kentucky, made up mainly of native oaks, hollies and honeysuckle, with a bare clearing around its base. The file says it draws in creatures suffering from serious injury, illness or psychological distress through a compulsion that reaches about 50 km. Those affected recall a dream in which they rest beside it and feel relief, and the file says the process ends with the body being covered by plant growth and fully broken down.\n\nThe current containment rules cover the land with purchased ground, fencing and traps, and require medical and mental screening for staff within 50 km. Vegetation and animals near the object are removed, and anyone injured is taken to a hospital outside the zone. An older version of the entry, reproduced in the file, describes the object as Safe and allows voluntary access for those who want relief, and it sets out a separate offshoot document, Document 046-07, with its own restricted rules.\n\nThe file's addenda show the dispute. One addendum orders the object reclassified as Euclid and rewritten to stress its predatory nature. A later addendum from the lead researcher argues there is no evidence it preys on anything unwilling, and asks that voluntary access be restored. The researcher was then removed from the project. An addendum also notes that memetic effects among staff are under investigation, with access restricted to Level 4 personnel.",
+  "zh": "SCP-046是位于肯塔基州西南部的一团植物，主要由本地的橡树、冬青与忍冬组成，其根部周围是一片裸露的空地。档案称，它会通过一种波及约50千米的强迫性吸引力，将患有严重伤病或心理困扰的动物与人类拉过来。受影响者通常会描述一个躺在它身边、获得解脱的梦境，档案称这一过程最终以植物生长覆盖遗体并使其完全分解告终。\n\n目前的收容规则包括：购买周边土地并设置围栏与陷阱，要求50千米范围内的工作人员接受医疗与心理筛查；清除附近的植物与动物，伤员则送往区域外的医院。档案中保留的旧版条目则将其列为Safe级，并允许自愿者前往接受缓解；另有一份名为046-07的独立子文档，涉及同名的另一分支，适用各自的受限规定。\n\n档案中的附录展示了这场争议。一份附录下令将其重新分级为Euclid，并改写为强调其掠食性质。之后，首席研究员提交的附录认为，没有证据表明它会捕食不自愿靠近的生物，并要求恢复自愿接触。该研究员随后被调离项目。另有附录指出，员工中可能出现的记忆效应仍在调查，相关资料仅限四级人员查阅。"
+ },
+ "places": [
+  {
+   "stated": "southwestern Kentucky",
+   "label": {
+    "en": "Southwestern Kentucky",
+    "zh": "肯塔基州西南部"
+   },
+   "position": [
+    -87.45,
+    36.9
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-046"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page holds two versions with different object classes (Safe and Euclid) and contradictory descriptions. The entry follows the Euclid version given at the head of the page. The point is placed at region level because the page names only the region.",
+   "zh": "页面中并存两个版本，项目等级（Safe与Euclid）与描述相互矛盾。本条目以页首的Euclid版本为准。由于页面仅给出区域名，地点定位在区域一级。"
+  }
+ ],
+ "sources": [
+  "scp-046"
+ ]
+}

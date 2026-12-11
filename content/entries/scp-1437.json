@@ -1,0 +1,61 @@
+{
+ "id": "scp-1437",
+ "type": "anomaly",
+ "designation": "SCP-1437",
+ "name": {
+  "en": "SCP-1437",
+  "zh": "SCP-1437"
+ },
+ "objectClass": "Safe",
+ "summary": {
+  "en": "SCP-1437 is an apparently bottomless hole in a desert that seems to open into other universes. Its objects and the people who have emerged from it suggest several different worlds, and the page keeps the differing versions of its file.",
+  "zh": "SCP-1437是沙漠中一个看似没有底部的洞穴，似乎通往其他宇宙。从其中出现的物品与人员显示存在多个不同的世界，页面保留了关于它的各版本档案。"
+ },
+ "body": {
+  "en": "SCP-1437 is a shaft about three metres square that appears to have no bottom. Digging into its sides meets only solid rock, so the only way in is through the entrance above ground. Objects emerge from it at high speed, among them coins, gold discs with messages, maps, a statue, and a bottle. Several people have also come out of it, but all of them arrived dead, each carrying documents that appear to describe SCP-1437 from their own universe.\n\nContainment uses a two-metre electric fence patrolled by security officers. Trespassers are arrested or handled according to the version in force, and every item that comes out is tested for hazards and then examined. The file reads the emergences as messages from other worlds, and some of the items seem to be requests or gifts sent in reply.\n\nThe page keeps four versions of the file, each apparently written in a different universe. They differ in location, object class, and the containment rules they set, from gift handling and auctions to a religious holding that treats the hole as a gateway to an underworld. One version ends with a note from the O5 Council that bans the removal of any object from containment.\n\nA footnote suggests that the crossing itself kills living things, which would explain why every emerging person arrived dead.",
+  "zh": "SCP-1437是一个约三米见方的竖井，看上去没有底部。从侧面挖掘只会遇到坚硬的岩石，因此唯一的进出途径是地面上的入口。物品会以极高的速度从中冒出，包括硬币、刻有字迹的金质圆盘、地图、一尊雕像和一个瓶子。也有人从中出现，但他们全部已经死亡，且都携带着一份似乎描述了其所在宇宙中SCP-1437的文件。\n\n收容措施包括一圈两米高的通电围栏，并有保安巡逻。擅自闯入者会被逮捕或依当时版本的规定处理；所有冒出的物品都需先进行危害检测，再进一步检验。档案将这些冒出的事物解读为来自其他世界的讯息，其中部分物品似乎是回应或馈赠。\n\n页面保留了四个版本的档案，各版本似乎都由不同宇宙中的机构撰写。它们在地点、项目等级和收容规则上各不相同，从礼物处理、拍卖，到将此洞视为通往冥界之门的宗教性保管。其中一个版本以O5议会的注记结束，禁止任何物品被移出收容。\n\n一条脚注推测，穿越本身会杀死活体，这也解释了为什么每一个出现的人都已经死亡。"
+ },
+ "places": [
+  {
+   "stated": "Outback",
+   "label": {
+    "en": "Australian Outback",
+    "zh": "澳大利亚内陆（Outback）"
+   },
+   "position": [
+    135,
+    -25
+   ],
+   "precision": "region",
+   "country": "Australia",
+   "sources": [
+    "scp-1437"
+   ]
+  },
+  {
+   "stated": "Zone 29 of the Brazilian Sector",
+   "label": {
+    "en": "Brazil",
+    "zh": "巴西"
+   },
+   "position": [
+    -53,
+    -10
+   ],
+   "precision": "country",
+   "country": "Brazil",
+   "sources": [
+    "scp-1437"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The four versions of the file give different locations and object classes (Safe, Safe for Public, Little threat, and an 'Unforgivable' religious rating). The entry reports the first version's Safe class. The desert and town in the other versions are masked or fictional, so they are not placed. The Brazilian point is placed at country level because the page names a Foundation-style sector in Brazil and not an exact site.",
+   "zh": "档案的四个版本给出了不同的地点与项目等级（Safe、面向公众安全、轻度威胁，以及“不可饶恕”的宗教级别）。本条目采用第一版的Safe级。其他版本中的沙漠与城镇已被遮盖或属于虚构，因此不予定位。巴西的定位只到国家一级，因为页面给出的是某个类似基金会的“区域”，而非确切地点。"
+  }
+ ],
+ "sources": [
+  "scp-1437"
+ ]
+}

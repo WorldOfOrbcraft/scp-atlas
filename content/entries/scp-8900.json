@@ -1,0 +1,49 @@
+{
+ "id": "scp-8900",
+ "type": "anomaly",
+ "designation": "SCP-8900",
+ "name": {
+  "en": "SCP-8900",
+  "zh": "SCP-8900"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-8900 is an altered human skull whose interior holds a steady flame that appears to answer questions about the future. Its 1996 history at Site-19 includes repeated security breaches and a fatal experiment.",
+  "zh": "SCP-8900是一个内部保持稳定火焰的人类颅骨，似乎能回答有关未来的问题。1996年，它在Site-19站点引发了多次安全漏洞，并导致一次致命的实验事故。"
+ },
+ "body": {
+  "en": "SCP-8900 is a human skull whose interior burns with a flame. When it is fed documents or memories, the flame forms images that seem to answer questions about the future. It was recovered in October 1996 from a deteriorating building in a rural district near Hama, Syria, where police had been investigating disappearances and deaths, and it was moved through Site-88b to Site-19.\n\nIts heat output rose after repeated testing, and rose further after a staff member burned documents in its chamber. A senior researcher was later found to have used his credentials to access it without authorisation, and he was transferred for detention. The transcripts record the flame calling itself Ianthou and describing a pantheon of gods; the staff who read them were divided over whether it was sentient.\n\nIn December 1996 an authorised test placed a human subject in the cell with a question about how a debt could be paid. The cell's temperature climbed into the thousands of degrees, the subject died, and the containment failed, as the automated log records in detail. The item was later moved to permanent high-value storage at Site-19 while its security was reviewed.\n\nThe page is an archive of action reports, memos, transcripts, error notices and a log. Many sections are masked, failed to load or are redacted, and the reports come from several sites and staff members in order of date.",
+  "zh": "SCP-8900是一个人类颅骨，其内部燃烧着火焰。当它被投喂文件或记忆时，火焰会形成似乎能回答未来相关问题的影像。1996年10月，它在叙利亚哈马附近一个农村地区的一栋破败建筑中被回收。当地警方曾调查过多起失踪与死亡事件。它随后经由Site-88b站点被转运至Site-19站点。\n\n它的热量输出在反复测试后上升，在一名工作人员于其舱室中焚烧文件后又进一步增加。之后有人发现，一名高级研究人员未经授权使用自己的权限接触了它，他随后被转移看管。记录显示，火焰自称伊安索（Ianthou），并描述了一个神祇的万神殿；阅读这些记录的工作人员对其是否具有智慧存在分歧。\n\n1996年12月，一次经授权的测试将一名人类受试者放入舱室，询问如何偿还一笔债务。舱室温度升至数千摄氏度，受试者死亡，收容随之失效，自动记录对此有详细记载。此后，该物品在安全评估期间被转入Site-19站点的永久高价值物品储存区。\n\n本页面是一份归档材料，包括行动报告、备忘录、访谈记录、错误通知与日志。大量内容被遮盖、加载失败或已被删除，各份报告来自多个站点与人员，按时间顺序排列。"
+ },
+ "places": [
+  {
+   "stated": "Hama, Syria (rural district)",
+   "label": {
+    "en": "Hama, Syria",
+    "zh": "叙利亚哈马"
+   },
+   "position": [
+    36.65,
+    35.15
+   ],
+   "precision": "region",
+   "country": "Syria",
+   "sources": [
+    "scp-8900"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-88b",
+  "site-19"
+ ],
+ "notes": [
+  {
+   "en": "Many records are masked or failed to load, and some research staff names are spelled differently in different reports. The Hama location is given only as a rural district about thirty kilometres from the city centre, so the point is approximate. The object class Euclid comes from a 1996 memorandum.",
+   "zh": "许多记录被遮盖或加载失败，部分研究人员的姓名在不同报告中拼写不一。哈马的位置仅给出为距市中心约三十公里的农村地区，因此坐标为近似值。项目等级“Euclid”来自1996年的一份备忘录。"
+  }
+ ],
+ "sources": [
+  "scp-8900"
+ ]
+}

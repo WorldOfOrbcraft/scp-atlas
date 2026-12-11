@@ -1,0 +1,37 @@
+{
+ "id": "goi-gru-division-p",
+ "type": "group",
+ "name": {
+  "en": "GRU Division “P”",
+  "zh": "格鲁乌“P”部"
+ },
+ "summary": {
+  "en": "The psychotronics division of the Soviet and Russian military intelligence directorate. It acquired and built anomalies for Soviet policy and, after drastic budget cuts, still operates in Russia on a much smaller scale.",
+  "zh": "苏联及俄罗斯军事情报总局（GRU）下属的超心理学部门。它为苏联政策获取并制造异常物品；在经历大幅预算削减后，如今仍在俄罗斯境内以远小于从前的规模运作。"
+ },
+ "body": {
+  "en": "GRU Division “P” is a unit within the Soviet and Russian military intelligence apparatus, known as the GRU. The \"P\" stands for Psychotronics, a term for psychic abilities used in Soviet paranormal research. The division acquired and created anomalies useful for Soviet economic and political aims, watched the Soviet Union's adversaries, and suppressed paranormal criminal and religious groups.\n\nIt began in 1935 as the ChD AKN, an investigation commission ordered by Stalin to examine the murder of Sergei Kirov. In the Second World War it was folded into the reorganised GRU, developing paranormal weapons to meet anomalies from the Nazi regime. During the Cold War it turned to the United States and its allies, and it took control of Foundation sites and anomalous assets within the Soviet Bloc.\n\nAfter 1991, restructuring and budget cuts cost the division many anomalies and staff. The Foundation acquired some of them, and a glut of its former items reached Europe's underground market, while personnel were recruited by private firms, above all Marshall, Carter and Dark. Others went to the Chaos Insurgency. The division still exists within the Russian Federation with a drastically reduced budget, and no longer hampers Foundation work in Russia.",
+  "zh": "格鲁乌“P”部是苏联及俄罗斯联邦军事情报总局下属的一个部门。“P”代表“超心理学”（Psychotronics），即苏联超自然研究中使用的超能力术语。该部门为苏联的经济与政治目标获取和制造有用的异常物品，监视苏联的对手，并镇压超自然界的犯罪与宗教团体。\n\n该部门始于1935年，当时名为ChD AKN，是斯大林下令成立、负责调查谢尔盖·基洛夫遇刺案的调查委员会。二战期间，它被并入改组后的格鲁乌，研发超自然武器以应对纳粹政权带来的异常。冷战期间，它将矛头转向美国及其盟友，并在苏联集团境内夺取了基金会的设施与异常物品的控制权。\n\n1991年后，重组与预算削减使该部门失去了大量异常物品与人员。基金会收回了其中一部分，欧洲黑市则涌入了大量其前拥有的物品，部分人员被私营企业（尤其是马歇尔、卡特与达克）招募，另有人转投混沌分裂者。该部门目前仍存在于俄罗斯联邦境内，但预算已大幅缩减，也不再妨碍基金会在俄罗斯的工作。"
+ },
+ "places": [
+  {
+   "stated": "Russian Federation",
+   "label": {
+    "en": "Russian Federation",
+    "zh": "俄罗斯"
+   },
+   "position": [
+    100,
+    60
+   ],
+   "precision": "country",
+   "country": "Russia",
+   "sources": [
+    "groups-of-interest"
+   ]
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

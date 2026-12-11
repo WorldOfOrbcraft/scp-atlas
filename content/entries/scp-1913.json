@@ -1,0 +1,80 @@
+{
+ "id": "scp-1913",
+ "type": "anomaly",
+ "designation": "SCP-1913",
+ "name": {
+  "en": "SCP-1913 (“The Furies”)",
+  "zh": "SCP-1913（“复仇女神”）"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-1913 is a trio of linked entities: a talking ceramic cat, a skeletal figure and a burning black dog. The last two pursue the cat, and none of the three can be permanently destroyed, so containment relies on sulfur and glass rings.",
+  "zh": "SCP-1913是由三个相关实体组成的集合：一只会说话的陶瓷猫、一具骨骸，以及一只燃烧的黑狗。后两者持续追捕陶瓷猫，三者都无法被永久摧毁，因此收容依靠硫磺与玻璃环。"
+ },
+ "body": {
+  "en": "SCP-1913-1 is a ceramic cat about 20 cm tall that speaks in a young woman's voice. Its eyes, mouth and paws are covered in an ink that dissolves living tissue on contact, though the ink is harmless when diluted and cannot affect dead tissue. SCP-1913-2 is an animate skeleton with a human frame and a canine skull that attacks people wearing lab coats or armour. SCP-1913-3 is a dog that has holes in its face that spit grey fire at up to about 1,200 degrees Celsius. None of them stays dead, and all three avoid sulfur, which blocks their ability to find one another.\n\nUnder the current revision, the cat is kept in a lead case and must not know where it is, and the three entities are held at least 1,600 km apart in glass rings filled with sulfur dust. A mobile convoy moves the cat across underpopulated parts of the United States, and personnel must wear gloves and wash off any ink at once. The file records that staff who are contaminated and whose stains spread are to be terminated before symptoms appear.\n\nThe history covers the cat's recovery from a shipwreck in 191█, its arrival at a Foundation site that was attacked, and a later attempt by Convoy Omega-8 to contain the pursuers that failed. An interview with an agent describes a convoy in which a staff member was badly injured, and a closing note says that the other two may create a fourth entity if they reach the cat, a claim the cat confirms and the dog denies.\n\nThe page is a set of containment revisions, encounter reports, a recovery note and an interview, and several details, including the year of recovery and some site identifiers, are masked.",
+  "zh": "SCP-1913-1是一只约20厘米高的陶瓷猫，以年轻女性的声音说话。它的双眼、嘴部与爪子上覆盖着一种墨水，这种墨水接触活体皮肤会将其溶解，但稀释后无害，且对死亡组织无效。SCP-1913-2是一具有人类骨架、犬类头骨的活动骷髅，会攻击穿着实验服或护甲的人。SCP-1913-3是一只面部有孔洞的狗，孔洞中会喷出最高约1200摄氏度的灰色火焰。三者都无法被彻底杀死，并且都回避硫磺，硫磺会阻断它们相互定位的能力。\n\n根据现行修订版，陶瓷猫被放在铅盒中，且不得得知自己的位置。三个实体需保持至少1600公里的间距，分别放置在填满硫磺粉的玻璃环中。一支机动车队负责将陶瓷猫运送至美国人口稀少的地区，人员须戴手套，并立即清洗沾到的墨水。档案记载，若有工作人员受到污染且污渍扩散，须在症状出现前将其处决。\n\n历史部分涵盖陶瓷猫在191█年于一艘沉船中被回收，它抵达一处基金会站点后遭到袭击，以及此后收容编号为Omega-8的车队追捕失败的经过。一名特工的访谈描述了某次车队行动中一名工作人员受到重伤的情况。档案末尾的注记称，若另外两个实体抵达陶瓷猫身边，可能会产生第四个实体。该说法得到了陶瓷猫的确认，但被狗否认。\n\n本页面由收容修订、遭遇报告、回收记录与一份访谈构成，其中包括回收年份与部分站点编号在内的若干细节均已被遮盖。"
+ },
+ "places": [
+  {
+   "stated": "Las Vegas (Site-45-C)",
+   "label": {
+    "en": "Las Vegas",
+    "zh": "拉斯维加斯"
+   },
+   "position": [
+    -115.139,
+    36.17
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-1913"
+   ]
+  },
+  {
+   "stated": "Site-██, Orlando, Fla.",
+   "label": {
+    "en": "Orlando, Florida",
+    "zh": "奥兰多（佛罗里达州）"
+   },
+   "position": [
+    -81.379,
+    28.538
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-1913"
+   ]
+  },
+  {
+   "stated": "Site-██, New York City",
+   "label": {
+    "en": "New York City",
+    "zh": "纽约市"
+   },
+   "position": [
+    -74.006,
+    40.713
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-1913"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-45-c"
+ ],
+ "notes": [
+  {
+   "en": "The locations come from footnote 1 of the document, in a version that may be out of date, and the Orlando and New York sites are masked. The recovery year and the location of the shipwreck are masked as well. The point for each city is placed at the city centre.",
+   "zh": "这些地点来自档案中注释1所引的文件版本，该版本可能已过时；奥兰多与纽约的站点编号已被遮盖。回收年份及沉船地点同样被遮盖。各城市的坐标均取市中心。"
+  }
+ ],
+ "sources": [
+  "scp-1913"
+ ]
+}

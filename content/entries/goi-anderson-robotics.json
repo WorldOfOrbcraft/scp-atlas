@@ -1,0 +1,28 @@
+{
+ "id": "goi-anderson-robotics",
+ "type": "group",
+ "name": {
+  "en": "Anderson Robotics",
+  "zh": "安德森机器人公司"
+ },
+ "summary": {
+  "en": "A company based in the Three Portlands free port that supplies anomalous androids, robots, AI systems and cybernetic parts. It has grown into a significant paratechnology firm that has tried to sway the United States government.",
+  "zh": "总部设于异次元城邦三波特兰自由港的公司，出售异常仿生人、机器人、人工智能与义体。它已发展为重要的超技术企业，并曾试图影响美国政府。"
+ },
+ "body": {
+  "en": "Anderson Robotics specialises in selling anomalous androids, robots, artificial intelligences and cybernetic parts. It operates from Three Portlands, a free port, which it uses as cover to avoid direct confrontation with the Foundation. The company is led by Vincent Anderson, a thaumaturge and native of Three Portlands. Foundation records first mention it in 2007, when SCP-1360 was captured.\n\nAfter absorbing assets from the defunct Prometheus Labs and gaining support within the Maxwellist Church, the company became a notable force in paratechnology during the 2000s and 2010s. Its espionage capability and popularity in the free port add to its resilience.\n\nThe FBI Unusual Incidents Unit has scrutinised the company for trying to sway the US government, and Vincent Anderson is a person of interest to its Three Portlands Field Office.",
+  "zh": "安德森机器人公司专营异常仿生人、机器人、人工智能与义体零件。公司基地位于自由港三波特兰，借此躲避与基金会的正面冲突。公司由出生于三波特兰的施法者文森特·安德森领导。公司首次出现在基金会记录中是2007年收容SCP-1360之时。\n\n在吸收已倒闭的普罗米修斯实验室的部分资产并在麦克斯韦教会中获得支持后，该公司在2000年代至2010年代成为超技术领域的重要力量。其间谍能力以及在自由港的声望，使其颇具韧性。\n\n美国联邦调查局异常事件调查处（FBI Unusual Incidents Unit）因该公司试图影响美国政府而对其展开调查，文森特·安德森本人也是该局三波特兰外勤办公室的关注对象。"
+ },
+ "related": [
+  "scp-1360"
+ ],
+ "notes": [
+  {
+   "en": "Three Portlands is an extradimensional city-state, so no Earth location is recorded for the company.",
+   "zh": "三波特兰是异次元城邦，因此未为该公司记录任何地球上的地点。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

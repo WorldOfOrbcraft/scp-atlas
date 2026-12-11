@@ -1,0 +1,61 @@
+{
+ "id": "scp-4000",
+ "type": "anomaly",
+ "designation": "SCP-4000",
+ "name": {
+  "en": "SCP-4000 (\"Taboo\")",
+  "zh": "SCP-4000（“禁忌”）"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-4000 is an extradimensional forest that can be entered through a ritual performed at a fireplace. Its inhabitants and places cannot be named under the Foundation's protocols, and naming them is treated as a hazard in itself.",
+  "zh": "SCP-4000 是一片位于异次元中的森林，可以通过在壁炉边进行的仪式进入。依据基金会规程，其中的居民与地点都不得命名，而对它们使用名称本身即被视为一种危险。"
+ },
+ "body": {
+  "en": "SCP-4000 is an extradimensional wood with its own local laws. Visitors arrive through a brick well on the forest floor and must follow a single dirt path. The path can be walked in one direction only, and leaving it, or turning back, cuts contact with the expedition. The layout is inconsistent, with routes that should meet failing to do so, and the only reliable way out is to walk the whole path to its far end. The native inhabitants are intelligent and often temperamental, and the file records that their physical forms change when no one is watching.\n\nThe main hazard is naming. The protocol forbids applying names, titles or designations to the forest, its inhabitants or its landmarks, and descriptions must vary each time. Documented effects of naming include headaches, hallucinations, lost memories, odd physical changes, and sudden transport into the forest. Expeditions must follow a set of exploration rules on conduct, including greetings, gifts and what to eat, and an order requires at least one expedition each year.\n\nThe appendix records notable breaches. A 1954 breach in rural Connecticut began when a team found an abandoned house; several agents were lost and others were physically affected. In 1966, a student detained in Portland, Oregon was carrying a book describing the entry ritual, which the file calls the first recorded civilian-triggered breach. Later sections describe breaches among staff who used names inside the forest, and a building that appeared inside a facility after one such breach.\n\nThe file is built from restricted documents, access screens, interview logs and footnotes, and some of it is marked expunged. The interview archive presents a researcher's repeated meetings with the inhabitants. Its wording suggests that the researcher's own name was affected by the forest, and the researcher's later whereabouts are unknown.",
+  "zh": "SCP-4000 是一片有自身规则的异次元森林。进入者需经由林地上的一口砖砌古井出入，并且必须沿着唯一的一条土路行走。这条路只能朝一个方向走，一旦离开路线或折返，就会与探险队失去联系。路线布局不合常理，本该相交的路径并不相交，唯一可靠的离开方式是走完整条路直到另一端。林中的原住居民有智慧，脾气往往很差，档案记录称，他们的身体形态会在无人观察时发生变化。\n\n主要的危险在于“命名”。规程禁止为森林、居民或地标赋予名称、头衔或编号，描述也必须每次变换措辞。已记录的命名后果包括头痛、幻觉、记忆丧失、古怪的身体变化，以及被突然送入森林之中。探险人员必须遵守一套行为规范，包括问候、礼物和饮食等方面的规定，另有命令要求每年至少进行一次探险。\n\n附录记录了几起重大的突破事件。1954 年，一支小队在康涅狄格州乡村发现一座废弃的房屋，突破由此开始，多名特工失踪，其余人员身体受到影响。1966 年，俄勒冈州波特兰市的一名学生被拘留，她随身携带一本描述进入仪式的书，档案称这是首次有平民引发的突破记录。后文还记述了一些人员在森林中使用名称后的突破，以及一次突破后出现在设施内的建筑。\n\n档案由受限文件、访问界面、访谈记录和脚注组成，部分内容已被删除。访谈档案记录了一名研究人员多次与居民会面的经过，其措辞显示该研究人员的名字也受到了森林的影响，而他之后的去向不明。"
+ },
+ "places": [
+  {
+   "stated": "rural Connecticut",
+   "label": {
+    "en": "Connecticut",
+    "zh": "康涅狄格州"
+   },
+   "position": [
+    -72.7,
+    41.6
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-4000"
+   ]
+  },
+  {
+   "stated": "Portland, Oregon",
+   "label": {
+    "en": "Portland, Oregon",
+    "zh": "俄勒冈州波特兰"
+   },
+   "position": [
+    -122.676,
+    45.523
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-4000"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The item number and most procedures are restricted. This entry follows the file's own rule and refers to the forest, its inhabitants and its landmarks only by description; it gives no ritual steps and no names. Interview archive 4000-0215 is marked expunged on the page, and parts of the breach records are redacted.",
+   "zh": "编号及大部分程序均为受限内容。本条目遵循档案自身的规定，仅以描述方式指代森林、居民与地标，不记录仪式步骤，也不记录任何名称。页面中，访谈档案 4000-0215 被标注为已删除，部分突破记录亦经过删改。"
+  }
+ ],
+ "sources": [
+  "scp-4000"
+ ]
+}

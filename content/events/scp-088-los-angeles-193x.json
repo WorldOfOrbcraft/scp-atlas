@@ -1,0 +1,50 @@
+{
+ "id": "scp-088-los-angeles-193x",
+ "kind": "discovery",
+ "title": {
+  "en": "Recovery beneath Los Angeles",
+  "zh": "在洛杉矶地下的回收"
+ },
+ "summary": {
+  "en": "SCP-088 and the remains of 23 similar beings were recovered from a subterranean complex beneath Los Angeles; the year is partly masked.",
+  "zh": "SCP-088与另外23具相似的遗骸在洛杉矶地下的一处遗迹中被回收，年份部分被遮蔽。"
+ },
+ "date": {
+  "from": 1930,
+  "to": 1939,
+  "stated": "193█"
+ },
+ "place": {
+  "stated": "Los Angeles, California",
+  "label": {
+   "en": "Los Angeles",
+   "zh": "洛杉矶"
+  },
+  "position": [
+   -118.244,
+   34.052
+  ],
+  "precision": "city",
+  "country": "United States of America",
+  "sources": [
+   "scp-088"
+  ]
+ },
+ "participants": [
+  {
+   "id": "scp-088",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-088",
+   "says": {
+    "en": "According to the page, the subject and the mummified remains of 23 similar beings were taken out of an underground ruin in Los Angeles in 193█.",
+    "zh": "页面称该生物于193█年从洛杉矶地下的遗迹中被回收，同时找到23具相似的木乃伊化遗骸。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "medium"
+}

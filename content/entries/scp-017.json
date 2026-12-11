@@ -1,0 +1,21 @@
+{
+ "id": "scp-017",
+ "type": "anomaly",
+ "designation": "SCP-017",
+ "name": {
+  "en": "SCP-017",
+  "zh": "SCP-017"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-017 is a child-sized, smoke-like shadowy figure that seizes any object casting a shadow onto it, leaving no trace. It is kept in a sealed acrylic cage under constant bright light, and staff must keep the lamps working at all times.",
+  "zh": "SCP-017 是一个身形如幼童、外观似烟雾的黑影。任何将影子投射到它身上的物体都会被它抓住，并不留下痕迹。它被关在密封的亚克力笼中，在持续的强光下收容，工作人员必须保证灯光始终正常运行。"
+ },
+ "body": {
+  "en": "SCP-017 is a humanoid figure about 80 centimetres tall, shaped like a small child and wrapped in a smoke-like shroud with no visible features. Nothing has been found beneath the shroud, though this has not been ruled out. When an object casts a shadow on it, SCP-017 lunges at that object and encloses it. It then returns to its normal size, and the object is gone.\n\nThe figure is held in an acrylic cage at the centre of a concrete room, lit by high-intensity arc lamps on every surface so that no shadow can reach it. Staff in the control room monitor the lamps and the emergency generator, and they must call for maintenance immediately if a lamp fails. Entry is allowed only to replace lamps, in reflective full-body suits, and staff must never step in front of a working spotlight.\n\nThe page carries a note directing staff with higher clearance to a separate document, 017-1, which is not part of this page's text.",
+  "zh": "SCP-017 是一个身高约 80 厘米、形似幼童的人形实体，外覆烟雾般的黑影，看不出任何明显特征。黑影之下是否藏有物体，尚未找到证据，但也无法排除。只要有物体将影子投在它身上，它便会扑向该物体将其包住，随后恢复原本的大小，而那个物体则不复存在。\n\n它被关在混凝土房间中央的亚克力笼内，房间各个表面都装有高强度弧光灯，确保任何影子都无法投在它身上。控制室人员需监控灯具与应急发电机，若灯具损坏必须立即请求维修。只有在更换灯具时才允许进入，人员须穿着反光全身防护服，且不得站在运行中的聚光灯前。\n\n页面附有一条注释，指示拥有更高权限的人员另行查阅文件 017-1，该文件不在本页正文之中。"
+ },
+ "sources": [
+  "scp-017"
+ ]
+}

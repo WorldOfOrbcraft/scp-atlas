@@ -1,0 +1,48 @@
+{
+ "id": "scp-076",
+ "type": "anomaly",
+ "designation": "SCP-076",
+ "name": {
+  "en": "SCP-076",
+  "zh": "SCP-076"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-076 is a sealed stone cube, about ten thousand years old, that holds a human-like entity. The entity can revive, attack people and rebuild after death, and its containment is a flooded, fortified facility built to take the worst-case response.",
+  "zh": "SCP-076 是一个封闭的石立方体，年代约为一万年，内部关着一个类人实体。该实体会复苏、攻击人员，并且死后会重新形成。收容设施是一座可以注水、加固的地下设施，专为最坏情况下的应对而设计。"
+ },
+ "body": {
+  "en": "SCP-076 consists of a black stone cube, about 3 m on a side, and a humanoid entity inside it. The cube is covered in engravings that match no known culture and has a door with a lock that no one has the key for. Inside, a stone coffin is held shut by chains. The entity resembles a man in his late twenties and has superhuman strength and speed, a remarkable tolerance for pain, and the ability to produce bladed weapons from a small void. Each time it is killed, it decays to dust, and the cube and coffin close again so that the entity can reform over several hours to decades.\n\nThe containment is an underground chamber at 200 m below sea level, reached by a shaft that is flooded when not in use. The primary chamber can be flooded, and a long corridor with electric defences leads to it from the support area. A security station at the corridor's entrance must always be staffed by armed guards. The plan includes an explicit fallback: if a breach is not resolved within ninety minutes and no stand-down order is given, the whole facility is to be flooded, which the file acknowledges would kill everyone on site.\n\nThe history of the object is set out in several sections. It was found in Mongolia by an expedition, and its members died on the voyage home. It was later kept in a museum-style display before the entity escaped, and a long hunt followed. After its capture, the entity was held under supervision and killed repeatedly, with breaches at the facility resulting in many deaths, which the file leaves unrecorded. The file also lists an addendum on a project and a task force, whose text is not reproduced on this page.\n\nThe file is a containment record followed by a memo from a researcher objecting to a proposed revision of the document. The memo, which is written in strong language, argues that the public record should acknowledge the earlier failures, and the file's own sections are heavily redacted.",
+  "zh": "SCP-076 由一个边长约 3 米的黑色石立方体，以及其中的一个类人实体组成。立方体表面刻有与已知文明都不相符的纹饰，门上有一把无人持有钥匙的锁。内部有一具石棺，以锁链封闭。该实体外貌像一名二十多岁的男性，具有超人的力量与速度，对疼痛的耐受力极强，还能从一个微小的虚空中抽出刀刃。每次被杀死后，它都会化为尘土，立方体与石棺随之重新闭合，实体则会在数小时至数十年内重新形成。\n\n收容设施位于海平面以下 200 米处的地下，由一条竖井进入，竖井在不使用时会注满海水。主收容室可以注水，一条配有电击防御的长走廊从后勤区通向该室。走廊入口的安保站必须始终有武装人员值守。应急计划明确规定：若突破事件在九十分钟内未得到解决，又未收到解除令，整座设施将被注水，档案承认这会导致现场所有人员死亡。\n\n档案分节记录了该物体的历史。它由一支考察队在蒙古发现，队员在返程途中全部死亡。此后它曾被以陈列的方式保存，之后实体逃脱，随即展开长时间的搜捕。被捕获后，实体在监管下被反复击杀，设施多次被突破，造成大量人员死亡，但档案未予记录具体数字。档案另列有一份关于某个项目与一支特遣队的附录，本页未收录其正文。\n\n本文件是收容记录，其后附有一份研究人员的备忘录，反对拟议中的文件修订。备忘录措辞激烈，主张公开记录应承认过去的失误，而档案本身的大部分内容已被删改。"
+ },
+ "places": [
+  {
+   "stated": "Mongolia",
+   "label": {
+    "en": "Mongolia",
+    "zh": "蒙古国"
+   },
+   "position": [
+    103.85,
+    46.86
+   ],
+   "precision": "country",
+   "country": "Mongolia",
+   "sources": [
+    "scp-076"
+   ]
+  }
+ ],
+ "heldAt": [
+  "area-25b"
+ ],
+ "notes": [
+  {
+   "en": "The page gives the place of discovery as a redacted location in Mongolia, so only the country is shown. The page describes Containment Area-25 as the earlier site that housed the object and was destroyed in a breach; Containment Area 25b is the planned facility in the procedures. The exact location of either site is not given. The dates of the escape and the years of the containment are redacted, and the count of deaths is expunged.",
+   "zh": "页面将发现地点写为蒙古的一处被删节地名，因此只标注到国家。页面称，早前收容该物体的 Area-25 已在一次突破中被毁；收容程序中则规划了 Area-25b 作为新设施。两处设施的具体位置均未给出。逃脱日期及收容年份均已删节，死亡人数已删除。"
+  }
+ ],
+ "sources": [
+  "scp-076"
+ ]
+}

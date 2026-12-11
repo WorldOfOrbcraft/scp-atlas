@@ -1,0 +1,45 @@
+{
+ "id": "scp-146",
+ "type": "anomaly",
+ "designation": "SCP-146",
+ "name": {
+  "en": "SCP-146",
+  "zh": "SCP-146"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-146 is a hollow bronze head whose silver-inlaid eyes bring viewers back to memories of guilt and shame. Covering or confining the head makes its effects stronger, so containment has been strictly limited.",
+  "zh": "SCP-146是一个空心的青铜头像，镶嵌银质的双眼会让注视者重新回想起内疚与羞耻的记忆。遮盖或封存都会加强其效应，因此收容规定受到严格限制。"
+ },
+ "body": {
+  "en": "SCP-146 is a hollow bronze head of a crowned figure, apparently a fragment of a larger statue, with eyes of beaten silver. Anyone who makes eye contact with it starts to recall recent and then older memories linked to guilt or shame. After roughly thirty minutes these memories become hallucinations, and in the experiments recorded in the file, prolonged exposure led to coma and death, sometimes after self-harm.\n\nContainment is restricted because covering the head or keeping it in a small bin increased its effect. The standard storage room is a large space with a painted sky, plenty of plants and a decor style chosen to suit the object's apparent preferences. Staff must avoid eye contact, and blinders and screens are used during maintenance. Covering the head for more than two days is restricted to Level 3 personnel, and experiments beyond seven days are forbidden by order of the O5 Council, because the effect then reaches people outside the field of vision.\n\nThe head was acquired at auction in Birmingham, where its previous owner began to show symptoms and was institutionalised. The Foundation's experiment logs show that the effect depended on how the head was kept, and a researcher's note argues that the original setting kept it at a weaker level.\n\nThe entry is a containment record followed by experiment logs and researcher notes. Some names and data are expunged, and the file also refers to a restricted document on the previous owner's mental state.",
+  "zh": "SCP-146是一个空心的青铜头像，表现为一名戴冠人物，似乎是某尊大型雕像的残片，双眼为锤打成型的银质。任何与它对视的人都会开始回想与内疚或羞耻相关的近期及久远的记忆。约三十分钟后，这些记忆会转化为幻觉。档案中记录的实验显示，长时间暴露会导致昏迷乃至死亡，其中部分人还曾自残。\n\n收容受到严格限制，因为遮盖头像或将其放进小型储物箱都会加强其效应。标准储存室是一个宽敞的房间，天花板绘有晴空，摆放大量植物，装饰风格经过挑选，以符合该物体的偏好。工作人员必须避免与之对视，维护时需使用眼罩与屏风。遮盖超过两天需三级人员批准，超过七天的实验则被O5议会下令禁止，因为届时其效应会波及视野之外的人。\n\n该头像是在伯明翰的一场拍卖会上被购得的，其前主人开始出现症状后被送进机构。基金会的实验记录显示，效应强弱取决于头像的保存方式；一位研究人员的注记认为，最初的保存环境使其效应维持在较弱的水平。\n\n本条目是一份收容记录，后附实验日志与研究人员注记。部分人名与数据已被删除，档案还提及一份关于前主人精神状态的受限文件。"
+ },
+ "places": [
+  {
+   "stated": "Birmingham, UK",
+   "label": {
+    "en": "Birmingham",
+    "zh": "伯明翰"
+   },
+   "position": [
+    -1.902,
+    52.481
+   ],
+   "precision": "city",
+   "country": "United Kingdom",
+   "sources": [
+    "scp-146"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The page says the head was acquired from a man in Birmingham, so the point marks the acquisition, not the place where the head was first found. The storage room's location is expunged.",
+   "zh": "页面称该头像是从伯明翰的一名男子处取得的，因此该地点标记的是取得之处，而非头像最初被发现的地点。存储室的位置已被删除。"
+  }
+ ],
+ "sources": [
+  "scp-146"
+ ]
+}

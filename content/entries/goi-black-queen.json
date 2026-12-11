@@ -1,0 +1,25 @@
+{
+ "id": "goi-black-queen",
+ "type": "group",
+ "name": {
+  "en": "The Black Queen",
+  "zh": "黑王后"
+ },
+ "summary": {
+  "en": "A figure who goes by one pseudonym and whose identity, number and affiliations are disputed. She is consistently hostile to the Foundation, claims to be the daughter of a Foundation scientist, and has repeatedly breached its security.",
+  "zh": "一位使用同一化名的人物，其身份、人数与所属关系均存在争议。她一贯敌视基金会，声称自己是某位基金会科学家的女儿，并多次突破基金会的安保。"
+ },
+ "body": {
+  "en": "We know little about the Black Queen, a figure who presents under a single pseudonym. Reports disagree, so one person, several people, or an anomalous factor could lie behind the name. She is described as acting alone at times, among other Black Queens at others, and working with other groups, among them Marshall, Carter & Dark and the Chicago Spectre.\n\nHer steadiest link seems to run to the Serpent's Hand. Several sources say the Black Queen is an alias of \"L.S.\", the group's rumoured leader. Others argue that the link comes only from both groups using the Wanderers' Library, and that the initials are shorthand for novices, the \"Little Sisters\".\n\nShe is openly hostile to the Foundation. She insists she is Alison Chao, whose mother is Leanne Chao and whose father is Dr. Charles Gears, and says the Foundation pressed her father into service. Genetic inconsistencies and signs of multiversal travel mean the claim cannot be verified, although she appears to believe it. Many of her attacks concern Dr. Gears and the research he did. With few resources, she shows detailed knowledge of Foundation structures and contained anomalies, and has breached Foundation security more than once.",
+  "zh": "关于关注人物“黑王后”，我们所知甚少。相关报告相互矛盾，因此无法确定这个名号背后是一个人、几个人，还是某种异常因素。她有时独自行动，有时身处其他“黑王后”之中，也曾与马歇尔、卡特与达克、混沌分裂者以及芝加哥幽灵等团体合作。\n\n她与“蛇之手”的关系似乎最为稳定。多方消息称，“黑王后”是该组织传言中的领袖“L.S.”的化名；也有人认为两组织之间的联系仅源于都使用“流浪者图书馆”，而“L.S.”指的是“小姐妹”，即新入门的黑王后。\n\n黑王后一贯敌视基金会。她声称自己是莉安·赵与查尔斯·吉尔斯博士的女儿“艾莉森·赵”，并称基金会迫使其父为之效力。由于遗传物质存在不一致之处，且有多元宇宙穿越的迹象，这一说法无法证实，但她似乎深信不疑。她的许多袭击与吉尔斯博士及其研究有关。尽管资源有限，她对基金会的架构、行动与收容物都有深入了解，并屡次突破基金会的安保。"
+ },
+ "notes": [
+  {
+   "en": "Her identity, number and affiliations are disputed. The claim to be Alison Chao cannot be verified, according to the page.",
+   "zh": "根据原文，她的身份、人数与所属关系存在争议，她自称“艾莉森·赵”的说法无法核实。"
+  }
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

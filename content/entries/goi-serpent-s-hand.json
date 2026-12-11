@@ -1,0 +1,22 @@
+{
+ "id": "goi-serpent-s-hand",
+ "type": "group",
+ "name": {
+  "en": "The Serpent's Hand",
+  "zh": "蛇之手"
+ },
+ "summary": {
+  "en": "GoI-α-019: a small but well-coordinated organisation behind several Foundation security breaches. It is believed to favour humanoid and sentient SCPs and is hostile to the Global Occult Coalition.",
+  "zh": "GoI-α-019，一个规模不大但组织严密的团体，曾造成多起基金会安保漏洞。据信其偏好人形和具有智慧的SCP，并与全球超自然联盟敌对。"
+ },
+ "body": {
+  "en": "The Serpent's Hand (GoI-α-019) is a small but capable organisation linked to several security breaches. At least three individuals have been encountered, each using possible or confirmed anomalous items to infiltrate sites. Among the items used was SCP-268, which had been taken from the Foundation after the Foundation itself recovered it in a raid on a Chaos Insurgency facility. The group's size, technology and threat level are unknown, but it appears highly coordinated and possibly dangerous. A leader known as “L.S.” is thought to be responsible for two breaches at Foundation sites.\n\nFoundation knowledge of the group is limited, and most of it comes from Global Occult Coalition intelligence. The group appears to accept and promote paranormal items, especially humanoid and sentient SCPs. It has publicly criticised the containment and destruction of such SCPs, particularly those who are fully human and not especially dangerous.\n\nIts relations with the Chaos Insurgency and ORIA are strained, and its relationship with the GOC is openly hostile. Its only recorded unprovoked attacks have targeted GOC agents. The group seems centred on the Wanderers' Library, a building reached through portals in many parts of the world. Direct assaults have so far been unfeasible, and although infiltration attempts continue, the group appears to have little control over the place.",
+  "zh": "蛇之手（GoI-α-019）是一个规模不大但颇有能力的组织，与多起安保漏洞事件有关。目前已有至少三名成员被人遭遇，他们都曾使用疑似或已确认的异常物品进行渗透。其中所用物品包括SCP-268，该物品是基金会在突袭一处混沌分裂者设施时回收的，之后又从基金会被窃取。该组织的规模、技术水平与威胁程度均不明，但看似高度协调，而且可能十分危险。一名名为“L.S.”的人物被认为应为基金会两处站点的安全漏洞负责。\n\n基金会对该组织所知甚少，几乎全部情报都来自全球超自然联盟。该组织似乎接纳并推崇超自然物品，尤其是人形和具有智慧的SCP。它曾公开批评对这类SCP的收容与销毁，尤其是那些完全属于人类、且并不特别危险的个体。\n\n该组织与混沌分裂者和ORIA的关系并不融洽，与全球超自然联盟则公开敌对；已知其唯一无端的暴力行为，都是针对全球超自然联盟特工的。该组织似乎以“流浪者图书馆”为中心，那是一座可通过分布在世界各地的传送门进入的异常建筑。直接强攻至今不可行，渗透行动仍在进行，但该组织似乎对这一地点并无多少掌控力。"
+ },
+ "related": [
+  "scp-268"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

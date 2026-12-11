@@ -1,0 +1,36 @@
+{
+  "name": "scp-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "dev": "vite",
+    "data": "bun scripts/build-data.ts",
+    "build": "bun scripts/build-data.ts && vite build && bun scripts/postbuild.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
+    "test": "bun test tests",
+    "check": "bun run typecheck && bun scripts/build-data.ts --check && bun test tests",
+    "sources:fetch": "bun scripts/sources/fetch.ts"
+  },
+  "dependencies": {
+    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.15.9.tgz",
+    "d3-geo": "3.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/d3-geo": "^3.1.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "playwright-core": "1.65.2",
+    "polygon-clipping": "0.15.7",
+    "topojson-client": "3.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "world-atlas": "2.0.2"
+  }
+}

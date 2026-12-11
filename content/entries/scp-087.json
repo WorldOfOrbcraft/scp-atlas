@@ -1,0 +1,27 @@
+{
+ "id": "scp-087",
+ "type": "anomaly",
+ "designation": "SCP-087",
+ "name": {
+  "en": "SCP-087",
+  "zh": "SCP-087"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-087 is an unlit staircase inside a building on an unnamed campus, which seems to descend without end. Distressed cries come from far below, and the file reports that four explorations found no bottom. The entrance is now a padded, locked door.",
+  "zh": "SCP-087 是位于某校园建筑内的一段无照明楼梯，似乎没有尽头。下方远处不断传来痛苦的呼喊，文件记录的四次探索均未找到底部。入口现为一扇加装衬垫的上锁门。"
+ },
+ "body": {
+  "en": "SCP-087 is an unlit stair that drops steeply, with 13 steps to each semicircular landing, where the direction of descent reverses. Its layout limits what a visitor can see, and light brighter than a modest lamp appears to be absorbed. A child's distressed voice seems to come from roughly 200 metres below the first landing, but the sound never grows closer as explorers descend. The deepest exploration implies a depth far beyond what the building or the local geology could hold, and it is unknown whether the stair has an end.\n\nFour video-recorded explorations were carried out by Class-D personnel. Each one encountered a faceless entity, SCP-087-1, whose blank face shows no pupils, nostrils or mouth. The file says the entity is not where the pleading comes from. Explorers felt intense paranoia and fear, though the file cannot say whether such reactions are abnormal. The entrance is a reinforced steel door disguised as a janitorial closet, with an electro-release lock and thick foam padding inside. After the final exploration, no personnel are permitted access.\n\nAbout two weeks after the last exploration, staff and students on the campus reported regular knocking from inside the door, roughly every one to two seconds. The door was then fitted with thicker padding, and the reports stopped. The explorations are recorded in separate transcripts, which are referenced in the file; one of them is expunged. The file is restricted to authorised personnel.",
+  "zh": "SCP-087 是一段没有灯光的楼梯，以约 38 度的角度向下延伸，每段 13 级台阶后抵达一处半圆形平台，并在平台处转向 180 度。其结构限制了人的视野，比普通台灯更亮的光源似乎会被吸收。下方约 200 米深处不时传来一名疑似儿童的痛苦呼喊，但探索者无论向下走多远，声音都没有变近。最长一次探索的估算深度远超建筑及当地地质所能容纳的范围，目前无法确定这段楼梯是否有尽头。\n\n文件记录了四次由 D 级人员进行的录像探索。每次探索者都遇到一个名为 SCP-087-1 的实体：一张没有可见瞳孔、鼻孔和嘴的脸。文件认为它并非哭声的来源。探索者会感到强烈的偏执与恐惧，但文件无法判断这种反应是否异常。入口是一扇加固钢门，伪装成清洁间，配有电磁释放锁，门内衬以厚重的泡沫衬垫。最后一次探索之后，禁止任何人员进入。\n\n最后一次探索约两周后，校园内的员工与学生多次报告，门内传来规律的敲击声，间隔约为一到两秒。门随后加装了更厚的衬垫，此后再无相关报告。探索记录另有独立的文件可供查阅，其中一份已被删除。本文件仅供获授权人员查阅。"
+ },
+ "notes": [
+  {
+   "en": "The campus and building are redacted, so no place is given. The source of the cries is unknown.",
+   "zh": "校园及建筑名称均已涂黑，因此不提供地点。哭声的来源未知。"
+  }
+ ],
+ "sources": [
+  "scp-087"
+ ]
+}

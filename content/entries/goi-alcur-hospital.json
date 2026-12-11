@@ -1,0 +1,19 @@
+{
+ "id": "goi-alcur-hospital",
+ "type": "group",
+ "name": {
+  "en": "The Alcur Hospital",
+  "zh": "阿尔卡医院"
+ },
+ "summary": {
+  "en": "A medical practice that treats anomalous illnesses from within extradimensional space. A multiversal deity runs it, and it works with the Global Occult Coalition, yet its ethics clash with the Foundation's in every reality where it operates.",
+  "zh": "一家在异次元空间内运营的医疗机构，专门治疗异常疾病，由一位多元宇宙神明主持，并与全球超自然联盟合作。它本性合作友好，但在其活动的每个现实中，其理念都与基金会相冲突。"
+ },
+ "body": {
+  "en": "The Alcur Hospital is a clinic that specialises in curing anomalous ailments. It works from extradimensional space and spans an unknown, possibly unlimited, number of alternate dimensions. Its leader is a multiversal deity called Dr. Alcur, and many of its staff are anomalous themselves, with therians especially common.\n\nThe hospital will treat anyone in need and works with the Global Occult Coalition. Its view of how humanity should be protected differs from the Foundation's, and it has reversed the effects of amnestics, objected to the way the Foundation handles sapient anomalies, and breached the Veil when it judged lives to be at stake.\n\nThe security staff are trained in advanced ontokinetics and carry advanced eigenmechs, which they use both inside their own dimension and beyond it. The page says this force is used with great restraint, and no deaths from hostile contact with the hospital have been recorded. Foundation personnel may not seek its treatment unless authorised for operational necessity or undercover work.",
+  "zh": "阿尔卡医院是一家专门治疗异常疾病的诊所。它运营于异次元空间，业务覆盖数量未知、或许无限的平行维度。院长是一位名为阿尔卡博士的多元宇宙神明，院内许多员工本身就具有异常特性，其中兽人（therian）尤为常见。\n\n医院愿意救治所有需要帮助的人，并与全球超自然联盟合作。它对如何保护人类的看法与基金会不同：曾逆转遗忘剂的效果，抗议基金会对有智慧异常体的处理方式，并在认为生命受到威胁时打破帷幕。\n\n医院的安保人员接受过高级本体动力学训练，装备有高级本征机甲，既在自身维度内也在维度之外使用。原文称其武力使用极为克制，目前没有与医院发生敌对接触而导致死亡的记录。基金会人员除非因作战需要或卧底任务获得授权，否则不得在该院就医。"
+ },
+ "sources": [
+  "groups-of-interest"
+ ]
+}

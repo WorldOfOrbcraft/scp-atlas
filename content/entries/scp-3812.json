@@ -1,0 +1,132 @@
+{
+ "id": "scp-3812",
+ "type": "anomaly",
+ "designation": "SCP-3812",
+ "name": {
+  "en": "SCP-3812 (\"A Voice Behind Me\")",
+  "zh": "SCP-3812（“我身后的声音”）"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-3812 is a reality-altering entity, once a man believed to have died in 1996. It can reshape events to avoid containment, its perception of the world has deteriorated over twenty years, and its random outbursts are fatal to nearby life.",
+  "zh": "SCP-3812是一个能够改变现实的实体，它曾是一名被认为于1996年去世的男子。它能改写事件以逃避收容，其对世界的感知在二十年间持续恶化，随机爆发的能力会致使附近的生命死亡。"
+ },
+ "body": {
+  "en": "SCP-3812 is a reality-altering entity. It is so unstable that it is nearly impossible to describe. It is believed to have been a non-anomalous man who died in 1996, and was later seen rising from his grave and disappearing. Its appearance changes constantly, and it has become increasingly less humanoid over time.\n\nThe entity is not contained in any cell. It can alter reality to remove a cell or move itself, and it cannot be sedated or amnesticised, because it changes events to remove threats to its freedom of movement. Containment therefore focuses on reducing damage and managing its symptoms, and a task force keeps a quarantined zone around it. The page's proposal includes fiat authority for the team leader, and information security teams monitor digital media to prevent public awareness.\n\nThe page covers a range of psychiatric symptoms that have worsened over twenty years. Early interviews show a patient who sought help. Later, the entity became withdrawn and then unresponsive, and its random outbursts of temporal and spatial distortion are fatal to living things nearby. The page reports incidents in several places, including the demolition of a building in Warsaw and events at sea and on land. Because the entity can change records of events, its full impact cannot be known.\n\nThe file is structured as a containment proposal, an interview from 1999, and a memo from a senior researcher. The memo argues that the entity cannot be measured by the Foundation's standard instruments, which raises the possibility that it operates at a level of reality the Foundation does not understand. The page is Level 5 classified, and parts of the file are redacted.",
+  "zh": "SCP-3812是一个能够改变现实的实体，其不稳定性使其几乎无法被准确描述。据信它原是一名非异常的男子，于1996年去世，之后有人看到它从墓中爬起并随即消失。它的外形不断变化，随着时间推移，越来越不像人类。\n\n该实体无法被任何收容舱收容。它可以改写现实以移除收容舱或自行移动，也无法被镇静或施用记忆消除，因为它会改写事件以清除任何威胁其行动自由的因素。因此收容工作的重点是减轻损害和控制症状；由特遣队在其周围维持隔离区，并由信息安全团队监控数字媒体，防止公众知晓。页面的收容提案还赋予队长以“法令权”（fiat authority）。\n\n页面记录了二十年间不断恶化的一系列精神症状。早期访谈显示它曾主动寻求帮助；此后它变得孤僻、继而毫无反应，其随机爆发造成的时空扭曲对附近的生命致命。页面报告了若干地点的事件，包括华沙一栋公寓楼的拆除，以及海上和陆地上的事件。由于它能改动事件记录，其全部影响无从得知。\n\n档案由收容提案、1999年的一次访谈以及一名资深研究员的备忘录组成。备忘录认为，该实体无法被基金会的标准仪器测量，这可能意味着它在基金会尚未理解的现实层级中运作。页面为五级机密，部分内容已被遮蔽。"
+ },
+ "places": [
+  {
+   "stated": "Warsaw, Poland",
+   "label": {
+    "en": "Warsaw",
+    "zh": "华沙"
+   },
+   "position": [
+    21.012,
+    52.23
+   ],
+   "precision": "city",
+   "country": "Poland",
+   "sources": [
+    "scp-3812"
+   ]
+  },
+  {
+   "stated": "Blythe, California",
+   "label": {
+    "en": "Blythe, California",
+    "zh": "加利福尼亚州布莱思"
+   },
+   "position": [
+    -114.597,
+    33.61
+   ],
+   "precision": "city",
+   "country": "United States of America",
+   "sources": [
+    "scp-3812"
+   ]
+  },
+  {
+   "stated": "South Pacific Ocean, its current location",
+   "label": {
+    "en": "South Pacific Ocean",
+    "zh": "南太平洋"
+   },
+   "position": [
+    -137.941,
+    -26.447
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-3812"
+   ]
+  },
+  {
+   "stated": "off the coast of California",
+   "label": {
+    "en": "Off the coast of California",
+    "zh": "加利福尼亚外海"
+   },
+   "position": [
+    -120,
+    33.5
+   ],
+   "precision": "sea",
+   "country": null,
+   "sources": [
+    "scp-3812"
+   ]
+  },
+  {
+   "stated": "Eastern Russia",
+   "label": {
+    "en": "Eastern Russia",
+    "zh": "俄罗斯远东地区"
+   },
+   "position": [
+    135,
+    60
+   ],
+   "precision": "region",
+   "country": "Russia",
+   "sources": [
+    "scp-3812"
+   ]
+  },
+  {
+   "stated": "Louisiana (childhood home)",
+   "label": {
+    "en": "Louisiana",
+    "zh": "路易斯安那州"
+   },
+   "position": [
+    -91.9,
+    31
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-3812"
+   ]
+  }
+ ],
+ "heldAt": [
+  "site-17"
+ ],
+ "notes": [
+  {
+   "en": "The current location is given as coordinates over the South Pacific (26°26'49\"S 137°56'27\"W), which are converted to decimal degrees. The off-California island and the Eastern Russia explosion are stated only in general terms, so their points are approximate. Site-17 is listed because the 1999 interview took place there after initial containment; it is not the current site.",
+   "zh": "当前位置以南太平洋坐标（26°26'49\"S 137°56'27\"W）给出，已换算为十进制度数。加利福尼亚外海的岛屿和俄罗斯远东的爆炸仅以概括方式描述，故标注点为近似位置。Site-17之所以列入，是因为1999年的访谈在最初收容后于该站进行，并非现时的收容地点。"
+  },
+  {
+   "en": "The page states that the entity was 'found' as a man who died in 1996; its location in Louisiana is taken from a caption about a childhood home. The page redacts the full list of its effects, so only the places named clearly are placed.",
+   "zh": "页面称该实体曾是一名于1996年去世的男子；路易斯安那州的位置取自关于其童年住所的图注。页面对其影响的完整清单已遮蔽，因此只标注明确提及的地点。"
+  }
+ ],
+ "sources": [
+  "scp-3812"
+ ]
+}

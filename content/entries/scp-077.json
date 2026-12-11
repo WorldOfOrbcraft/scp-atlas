@@ -1,0 +1,45 @@
+{
+ "id": "scp-077",
+ "type": "anomaly",
+ "designation": "SCP-077",
+ "name": {
+  "en": "SCP-077",
+  "zh": "SCP-077"
+ },
+ "objectClass": "Euclid",
+ "summary": {
+  "en": "SCP-077 is a human skull engraved with runes that must be read aloud at least once a day, or it releases a harmful green vapour. It was taken from an Irish village where it had once been venerated.",
+  "zh": "SCP-077是一个刻有符文的人类头骨，必须每二十四小时内至少朗读一次符文，否则会释放一种有害的绿色气体。它取自爱尔兰的一座村庄，那里曾经对其进行崇拜。"
+ },
+ "body": {
+  "en": "SCP-077 is the upper portion of a human skull, with runes engraved into it and filled with a black resin. The runes change on a schedule tied to the lunar month, the solstices and equinoxes, and eclipses visible from Ireland. If the runes go unread for a day, the skull releases a green vapour that turns living matter into a foul ooze. Reading the runes has short-term effects on the reader, including nausea, fever and fugue states, and these effects grow stronger with repeated or frequent readings.\n\nIt is kept in a reinforced chamber, and trained D-class personnel read the runes aloud in groups at regular intervals. A microphone and speech-recognition system check pronunciation, and linguists prepare translations of each new rune set. Personnel must complete a training course, and a minimum number of D-class staff are kept in training at all times. The site cafeteria is barred from serving potatoes, because the ooze produced by the vapour has been identified as rotted potato tissue.\n\nThe addendum records that the skull was recovered from a village in Ireland, where residents had built a shrine around it and held a nightly ritual. Surviving records from the 1840s describe it in praise, calling it a protector and provider, while records from the 1860s describe it with fear and euphemism. The village's name is redacted.\n\nThe entry is a containment document with a single addendum, and it cites archive numbers for translations and historical documents that are not reproduced on the page.",
+  "zh": "SCP-077看上去是一个人类头骨的上半部分，其上刻有符文，凹槽内填满黑色树脂。符文会按照农历月、二分二至以及爱尔兰可见的日食与月食定期更换。如果一天之内无人朗读符文，头骨就会释放绿色气体，使活体物质变成污秽的糊状物。朗读符文会对朗读者造成短期影响，包括恶心、发热与意识恍惚，且频繁或连续朗读会使这些影响加重。\n\n它被收容在加固的房间内，受过训练的D级人员会按时分组朗读符文。麦克风与语音识别系统负责检查发音是否合规，语言学家则为每套新符文准备译文。所有参与人员都必须完成培训，且站点内始终保持一定数量的D级人员处于培训状态。站点食堂禁止供应土豆，因为气体所产生的糊状物已被鉴定为腐烂的马铃薯组织。\n\n附录记载，头骨取自爱尔兰的一座村庄，村民曾围绕它建起神龛，并每晚举行仪式。1840年代的残存记录对其多有赞美，称之为守护者与供养者；1860年代的记录则以恐惧与委婉的措辞来描述它。村庄的名称已被编辑。\n\n本条目是一份带有单篇附录的收容文件，引用了译文与历史文献的档案编号，但这些档案并未在页面中转载。"
+ },
+ "places": [
+  {
+   "stated": "Ireland",
+   "label": {
+    "en": "Ireland",
+    "zh": "爱尔兰"
+   },
+   "position": [
+    -7.7,
+    53.2
+   ],
+   "precision": "country",
+   "country": "Ireland",
+   "sources": [
+    "scp-077"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "en": "The village is redacted, so the point is placed at country level. The page gives the containment location as Research Sector-861, which is not a facility id in the Site or Area form and is therefore not listed under heldAt.",
+   "zh": "村庄名称已被编辑，因此地点定位在国家一级。页面给出的收容位置为“研究区域861”（Research Sector-861），它不属于“站点”或“区域”编号格式，因此未列入heldAt。"
+  }
+ ],
+ "sources": [
+  "scp-077"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "goi-three-moons-initiative",
+ "type": "group",
+ "name": {
+  "en": "The Three Moons Initiative",
+  "zh": "三月倡议"
+ },
+ "summary": {
+  "en": "GoI-419: an extradimensional human military organisation based in the afterlife SCP-2922-C (Corbenic). It keeps an unstable peace with the Foundation, and its military strength is seen as a risk to public safety.",
+  "zh": "GoI-419，一支以死后世界SCP-2922-C（科尔贝尼克）为基地的跨维度人类军事组织。它与基金会维持着脆弱的和平，其军事实力被视为对公共安全的潜在威胁。"
+ },
+ "body": {
+  "en": "The Three Moons Initiative (GoI-419) is an extradimensional human military organisation based in SCP-2922-C, an afterlife also known as Corbenic. In alliance with the Corbenese deity JALAKÅRA, it acts as a multidimensional security force protecting humankind.\n\nMembers believe they serve humanity's interests. Even so, excessive military action, weak communication, internal red tape and a strength far beyond our own make the Initiative a possible hazard to people in this dimension.\n\nThe Foundation therefore keeps an unstable peace with the Initiative, and its personnel must be approached with great care.",
+  "zh": "三月倡议（GoI-419）是一个以死后世界SCP-2922-C（又称科尔贝尼克）为基地的跨维度人类军事组织。它与科尔贝尼斯神祇JALAKÅRA结盟，作为一支跨维度安保力量守护人类。\n\n成员相信自己服务于人类的利益。然而，过度的军事行动、欠佳的沟通、内部繁文缛节，再加上其军事力量远超我方，使该组织可能对我们这一维度的人们构成隐患。\n\n因此，基金会与三月倡议维持着一种不稳定的和平，接触其人员时须格外谨慎。"
+ },
+ "related": [
+  "scp-2922-c"
+ ],
+ "sources": [
+  "groups-of-interest"
+ ]
+}

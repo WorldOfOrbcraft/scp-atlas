@@ -1,0 +1,48 @@
+{
+ "id": "scp-165",
+ "type": "anomaly",
+ "designation": "SCP-165",
+ "name": {
+  "en": "SCP-165",
+  "zh": "SCP-165"
+ },
+ "objectClass": "Keter",
+ "summary": {
+  "en": "SCP-165 is a colony of mites, numbering in the hundreds of billions, that forms a moving dune and attacks animals in swarms. It was found in an abandoned desert town in Arizona and is contained at Area-14 under strict sterilisation and heat-based measures.",
+  "zh": "SCP-165 是一个由数千亿只螨虫组成的群体，它们聚集成会移动的沙丘，并以群体形式攻击动物。它在亚利桑那州一座废弃的沙漠小镇中被发现，目前在第 14 区接受严格的消毒隔离，并以加热作为主要控制手段。"
+ },
+ "body": {
+  "en": "SCP-165 is a colony of microscopic-to-small mites, each about 0.75 mm long, that carry grains of sand on their backs. The colony numbers in the hundreds of billions and forms a large dune. Each mite is competitive rather than cooperative, and the swarm is efficient enough to strip the flesh from the bones of large animals within minutes. The mites locate prey by chemical cues such as carbon dioxide and sugars, and their bite releases a numbing toxin. Victims may not wake up while the mites feed.\n\nThe mites are resistant to most pesticides, but they avoid heat and seek shade, and they are most active at night. Containment therefore relies on heat and on microwave generators that keep the dune within its enclosure. The colony is fed a large animal on a fixed schedule, and it is held at the containment site under the highest sterilisation and quarantine rules.\n\nThe file's acquisition history begins with a ghost town in Arizona, where the Foundation had known of the dunes for some eighty years. A cavalry troop that spent a night in an abandoned hotel lost its horses; all but four soldiers fled, and those four were never seen again. In the late 1950s the US military turned the area into a bombing range, and later Mobile Task-Force Epsilon-9 used flame accelerators to reduce the dune to a manageable size. About four metric tons were then moved to Area-14.\n\nThe file is an acquisition history with a containment section and a set of photographs recovered from the task force, which are described by their captions. The account is told as a sequence of dated events, with the Foundation's earlier knowledge placed before the operation.",
+  "zh": "SCP-165 是一个由螨虫组成的群体，每只螨虫长约 0.75 毫米，背上会驮着沙粒。群体数量达数千亿，并形成一座大型沙丘。每只螨虫之间是竞争关系而非合作关系，但群体的聚集效率很高，能在数分钟内把大型动物的血肉啃食殆尽。螨虫依靠二氧化碳与糖类等化学信号寻找猎物，叮咬时会释放一种麻醉性毒素，因此受害者在被啃食时可能不会醒来。\n\n螨虫对大多数杀虫剂有抗性，但它们会躲避热量、寻找阴影，并以夜间最为活跃。因此，收容依赖于加热以及微波发生器，用以把沙丘限制在收容范围之内。设施按固定时间投喂大型动物，并以最高等级的消毒与隔离规程进行管理。\n\n档案的获取经过始于亚利桑那州的一座鬼镇。基金会早已知晓这些沙丘约八十年。一支骑兵部队曾在废弃旅馆中过夜，他们损失了全部马匹；除四人外的士兵都逃离了，而那四人再未出现。1950 年代末，美军将该地区改作轰炸靶场；之后，特遣队 Epsilon-9 使用火焰装置将沙丘压缩到可控的规模，随后约四公吨的沙丘被转移到第 14 区。\n\n本档案以获取经过为主线，包括收容部分，并附有从特遣队回收的一组照片，照片以原说明文字描述。记述以按时间排列的事件为序，基金会此前的认识被放在行动之前叙述。"
+ },
+ "places": [
+  {
+   "stated": "Fredricksburg, Arizona, in the Tule Desert",
+   "label": {
+    "en": "Arizona",
+    "zh": "亚利桑那州"
+   },
+   "position": [
+    -111.66,
+    34.17
+   ],
+   "precision": "region",
+   "country": "United States of America",
+   "sources": [
+    "scp-165"
+   ]
+  }
+ ],
+ "heldAt": [
+  "area-14"
+ ],
+ "notes": [
+  {
+   "en": "The page names the ghost town of Fredricksburg, Arizona, which is not a town this entry can place precisely. Following the rule for fictional towns stated to lie inside a real state, the point is placed at the centre of Arizona at region precision. The task force photographs are dated only as 198█. The count of mites and the dune's mass are given as approximations.",
+   "zh": "页面所称的亚利桑那州鬼镇 Fredricksburg 无法精确定位。依据“位于真实州内的虚构城镇”的处理规则，该点按区域精度标注于亚利桑那州中部。特遣队照片仅标注为 198█ 年。螨虫数量与沙丘质量均为页面给出的约略数值。"
+  }
+ ],
+ "sources": [
+  "scp-165"
+ ]
+}
