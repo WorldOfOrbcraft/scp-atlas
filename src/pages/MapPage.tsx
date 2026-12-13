@@ -1,3 +1,4 @@
+import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // Home page: the real Earth (measured: Natural Earth countries) with the fiction on top (facilities, anomalies and
 // events placed where the SCP Wiki pages put them). The two are drawn and listed apart: a legend keeps them in two
 // groups, and the side panel says which kind of thing a pick is.
@@ -111,7 +112,7 @@ export default function MapPage({language}: {language: Language}) {
           groups.push(...ofKind)
         }
         drawn.current = {groups, projection: frame.projection}
-        if (!performance.getEntriesByName('map-drawn').length) performance.mark('map-drawn')
+        markDrawn()
       },
       onPick: pixel => {
         const hit = drawn.current && pickMapPoint(drawn.current.groups, pixel, 10)
@@ -203,3 +204,5 @@ export default function MapPage({language}: {language: Language}) {
     </div>
   )
 }
+
+const markDrawn = createDrawMarker('map-drawn', 'page')
