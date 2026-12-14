@@ -1,5 +1,5 @@
 // Language of the page: ?lang=en|zh, else the reader's last choice, else the browser's language.
-import type {LocalizedText} from '@dajiaohuang/orbcraft/content'
+import {localized, type LocalizedText} from '@dajiaohuang/orbcraft/content'
 
 export type Language = 'zh' | 'en'
 
@@ -16,8 +16,8 @@ export function keepLanguage(language: Language) {
   try {localStorage.setItem('scp-atlas:lang', language)} catch {}
 }
 
-/** Text in the language, falling back to English (required in every record). */
-export const tx = (text: LocalizedText | undefined, language: Language): string => !text ? '' : language === 'zh' ? text.zh ?? text.en : text.en
+/** Text in the language, falling back to English (required in every record): the library's `localized`. */
+export const tx = (text: LocalizedText | undefined, language: Language): string => localized(text, language)
 
 const strings = {
   title: {en: 'SCP Atlas', zh: 'SCP 地图集'},

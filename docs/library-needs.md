@@ -32,3 +32,7 @@ Last reviewed with 0.17.0 (2026-12-11).
 ## Orbcraft 0.20.0 (2026-12-12)
 - Adopted: `Placement.precision` (per place, replacing the facility `precision` attribute), `poleSnap` for Antarctica, `isEncodingCheckError`, `gzipFallback: ['bin']` (upload 2,783 KiB).
 - Still open: the site keeps its own precision wording ("state, province or region", "sea or coast") because `precisionLabel` has shorter built-in labels; a profile-level label override for the built-in precisions would let it drop the table in EntryPage.
+
+## Orbcraft 0.23.0 (2026-12-15)
+- Adopted: `localized` behind `tx`.
+- Still open: a profile-level override for the built-in precision labels (the entry page keeps its own wording).
