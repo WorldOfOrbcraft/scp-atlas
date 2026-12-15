@@ -6,7 +6,9 @@ import {useEffect, useMemo, useRef, useState} from 'react'
 import type {GeoProjection} from 'd3-geo'
 import {geoGraticule10} from 'd3-geo'
 import {fitZoom, matchZoom, type ProjectionId} from '@dajiaohuang/orbcraft'
-import {decodeRecords, decodeRegionTopology, type DetailLevels, type RegionTopology} from '@dajiaohuang/orbcraft/content'
+import {decodeRecords, decodeRegionTopology, EARTH_RADIUS_M, type DetailLevels, type RegionTopology} from '@dajiaohuang/orbcraft/content'
+import {placementRadiusM} from '@dajiaohuang/orbcraft/content/model'
+import {geodesicCircle} from '@dajiaohuang/orbcraft/geodesy'
 import {createRegionPainter, featurePaths, groupMapPoints, pickMapPoint, pointInView, projectMapPoints, drawPointBubbles, type RegionPainter} from '@dajiaohuang/orbcraft/overlays'
 import {mountMapView, prepareMapCanvas, type MapViewFrame} from '@dajiaohuang/orbcraft/view'
 import countriesUrl from '../generated/countries.bin?url'
@@ -14,6 +16,7 @@ import markersUrl from '../generated/markers.bin?url'
 import {binary} from '../data/load'
 import {t, type Language} from '../i18n'
 import {navigate} from '../router'
+import {world} from '../data/world'
 import {loadProjection, projectionChoices, projectionReady, readProjection} from '../map/projections'
 
 export interface Marker {id: string; ref: string; kind: 'facility' | 'anomaly' | 'goi' | 'tale' | 'event'; en: string; zh: string; precision: string; country: string | null; geometry: {type: 'Point'; coordinates: [number, number]}}
@@ -26,6 +29,13 @@ const KIND_STYLE: Record<Kind, {fill: string; stroke: string; label: {en: string
   event: {fill: '#e3b64f', stroke: '#fbf0d2', label: {en: 'Incidents', zh: '事件'}},
 }
 const KINDS = Object.keys(KIND_STYLE) as Kind[]
+// A point placed only to a county, region, country or sea is drawn with a disc of that precision's typical radius
+// (orbcraft's placementRadiusM: 40, 200 or 500 km). The radius is illustrative, not a stated extent; the legend says so.
+const DISC_FROM_M = 40_000
+const discOf = (m: Marker) => {
+  const radius = placementRadiusM({precision: m.precision}, world.registry)
+  return radius !== undefined && radius >= DISC_FROM_M ? geodesicCircle(m.geometry.coordinates, radius, EARTH_RADIUS_M, {steps: 48}) : null
+}
 const COLORS = {ocean: '#16222c', sphere: '#1b2a36', land: '#3a4048', landHeld: '#4b5560', border: '#5f6872', subregion: '#8a97a3', graticule: 'rgba(200,215,230,0.10)', selected: '#ffd166'}
 
 interface MapData {topology: RegionTopology; detail?: DetailLevels; markers: Marker[]}
@@ -46,10 +56,11 @@ export default function MapPage({language}: {language: Language}) {
   const [projection, setProjection] = useState<ProjectionId>(() => readProjection(new URLSearchParams(location.search).get('projection')))
   const [shown, setShown] = useState<Record<Kind, boolean>>({facility: true, anomaly: true, goi: true, tale: true, event: true})
   const [subregions, setSubregions] = useState(false)
+  const [discs, setDiscs] = useState(true)
   const [selection, setSelection] = useState<Selection>(null)
   const [ready, setReady] = useState(() => projectionReady(projection))
-  const state = useRef({projection, shown, subregions, selection, language})
-  state.current = {projection, shown, subregions, selection, language}
+  const state = useRef({projection, shown, subregions, selection, language, discs})
+  state.current = {projection, shown, subregions, selection, language, discs}
   const view = useRef<ReturnType<typeof mountMapView> | null>(null)
   const camera = useRef<MapViewFrame['camera'] | null>(null)
   const drawn = useRef<{groups: ReturnType<typeof groupMapPoints<Marker & {x: number; y: number}>>; projection: GeoProjection} | null>(null)
@@ -71,7 +82,7 @@ export default function MapPage({language}: {language: Language}) {
     for (const m of data?.markers ?? []) if (m.kind === 'facility' && m.country) count.set(m.country, (count.get(m.country) ?? 0) + 1)
     return count
   }, [data])
-  const markerPoints = useMemo(() => (data?.markers ?? []).map(m => ({...m, position: m.geometry.coordinates})), [data])
+  const markerPoints = useMemo(() => (data?.markers ?? []).map(m => ({...m, position: m.geometry.coordinates, disc: discOf(m)})), [data])
 
   useEffect(() => {
     if (!host.current || !canvas.current || !painters || !ready) return
@@ -90,7 +101,7 @@ export default function MapPage({language}: {language: Language}) {
         const paths = featurePaths(frame.projection, {pointRadius: 0})
         ctx.fillStyle = COLORS.sphere; ctx.fill(paths(sphere))
         ctx.strokeStyle = COLORS.graticule; ctx.lineWidth = 0.6; ctx.stroke(paths(graticule))
-        const {selection: picked, shown: kinds, subregions: showSub, language: lang} = state.current
+        const {selection: picked, shown: kinds, subregions: showSub, language: lang, discs: showDiscs} = state.current
         const selectedCountry = picked?.type === 'country' ? picked.id : null
         painters.countries.draw(ctx, frame.projection, {
           fill: region => heldCountries.has(region.id) ? COLORS.landHeld : COLORS.land,
@@ -103,6 +114,15 @@ export default function MapPage({language}: {language: Language}) {
         // Fiction on top: markers in view, grouped per kind so a cluster never mixes kinds.
         const inView = pointInView(frame.projection)
         const visible = markerPoints.filter(m => kinds[m.kind] && inView(m.position))
+        if (showDiscs) {
+          ctx.lineWidth = 0.8
+          for (const m of visible) if (m.disc) {
+            const path = paths(m.disc)
+            ctx.globalAlpha = 0.14; ctx.fillStyle = KIND_STYLE[m.kind].fill; ctx.fill(path)
+            ctx.globalAlpha = 0.45; ctx.strokeStyle = KIND_STYLE[m.kind].fill; ctx.setLineDash([3, 3]); ctx.stroke(path)
+          }
+          ctx.globalAlpha = 1; ctx.setLineDash([])
+        }
         const projected = projectMapPoints(frame.projection, visible)
         const selectedId = picked?.type === 'marker' && picked.markers.length === 1 ? picked.markers[0].id : null
         const groups: ReturnType<typeof groupMapPoints<typeof projected[number]>> = []
@@ -130,7 +150,7 @@ export default function MapPage({language}: {language: Language}) {
     return () => {mounted.dispose(); view.current = null}
   }, [painters, ready, heldCountries, markerPoints])
 
-  useEffect(() => {view.current?.invalidate()}, [shown, subregions, selection, language])
+  useEffect(() => {view.current?.invalidate()}, [shown, subregions, selection, language, discs])
 
   const chooseProjection = async (next: ProjectionId) => {
     // matchZoom needs both maps known: fetch and register a lazy one first.
@@ -161,6 +181,11 @@ export default function MapPage({language}: {language: Language}) {
               <i className="swatch dot" style={{background: KIND_STYLE[kind].fill}} />{KIND_STYLE[kind].label[language]}
               <span className="muted"> {markerPoints.filter(m => m.kind === kind).length}</span></label>
           ))}
+          <label><input type="checkbox" checked={discs} onChange={e => setDiscs(e.target.checked)} />
+            <i className="swatch dot disc" />{language === 'zh' ? '定位精度范围' : 'Placement precision'}</label>
+          <p className="muted small">{language === 'zh'
+            ? '只定位到县、州省、国家或海域的点画成虚线圆盘，半径取该精度的典型值（40、200、500 公里），只是示意，不是原文给出的范围。'
+            : 'Points placed only to a county, state, country or sea get a dashed disc of that precision’s typical radius (40, 200 or 500 km): illustrative, not an extent the pages state.'}</p>
           <h2>{t('measured', language)}</h2>
           <label><i className="swatch" style={{background: COLORS.landHeld}} />{language === 'zh' ? '有设施的国家' : 'Countries with facilities'}</label>
           <label><input type="checkbox" checked={subregions} onChange={e => setSubregions(e.target.checked)} />{language === 'zh' ? '联合国次区域界线' : 'UN subregion outlines'}</label>
