@@ -1,11 +1,12 @@
 // One entry: a facility, an anomaly, a group or an incident. Every entry shows what it is based on (attribution as
 // CC BY-SA asks: author, revision and date for each page, in the Sources section), and an incident shows its evidence
-// in orbcraft's EvidenceList: each statement with its nature and confidence, the page that makes it and how it bears
-// on the account (supports, contradicts, context).
+// in orbcraft's EvidenceList: each statement with its nature and confidence, the page that makes it (credited in
+// full beside the statement: title, authors, revision, date and licence, renderSource) and how it bears on the
+// account (supports, contradicts, context).
 import {indexClaims, indexEntities, relationsOf, tallyLinks, type ContentEntity, type ContentEvent, type ContentPack, type SourceRecord} from '@dajiaohuang/orbcraft/content'
 import {precisionLabel} from '@dajiaohuang/orbcraft/content/model'
 import {EvidenceList} from '@dajiaohuang/orbcraft/react/content'
-import {SourceLine} from '../credits'
+import {SourceCredit, SourceLine} from '../credits'
 import {loadFilled, loadOutline, useAsync} from '../data/load'
 import {PRODUCER, world} from '../data/world'
 import {t, tx, type Language} from '../i18n'
@@ -122,7 +123,8 @@ function EventView({event, pack, outline, language}: {event: ContentEvent; pack:
       </dl>
       <section>
         <h2>{t('evidence', language)} <span className="muted small">{t('supports', language)} {tally.supports} · {t('contradicts', language)} {tally.contradicts} · {t('contextualizes', language)} {tally.contextualizes} · {tally.sources} {language === 'zh' ? '个来源' : 'sources'}</span></h2>
-        <EvidenceList claimIds={event.claims} index={index} language={language} registry={world.registry} />
+        <EvidenceList claimIds={event.claims} index={index} language={language} registry={world.registry}
+          renderSource={(source, _link, label) => source ? <SourceCredit source={source} language={language} /> : label} />
       </section>
       <Attribution sources={sourcesOf(pack, event.claims).filter(s => s.publisher === 'SCP Wiki')} language={language} />
     </article>
