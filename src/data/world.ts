@@ -48,6 +48,12 @@ export const scpProfile: ContentProfile = {
     {id: 'actor', label: L('actor', '行动方')}, {id: 'affected', label: L('affected', '受影响')},
   ],
   metrics: [{id: 'casualties', label: L('Casualties', '伤亡'), unit: 'people', higherIsSevere: true}],
+  // The atlas's wording for how finely a place is placed (the built-in ranks, radii and meanings stay): read by
+  // precisionLabel with world.registry.
+  relabel: {placementPrecisions: {
+    site: L('the named site', '具体地点'), city: L('city', '城市'), county: L('county or district', '县/区'),
+    region: L('state, province or region', '州/省/地区'), country: L('country', '国家'), sea: L('sea or coast', '海域/近岸'),
+  }},
 }
 
 export const WORLD_OPTIONS = {id: 'scp-earth', title: L('Earth of the SCP Wiki', 'SCP Wiki 中的地球'), profiles: [coreProfile, settingProfile, scpProfile]}

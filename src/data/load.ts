@@ -1,6 +1,7 @@
 // Loading what scripts/build-data.ts delivers. Content files are content-addressed (their name holds a digest) and
 // fetched once per page view; the two encoded maps are Vite assets, sent Brotli-compressed by the host (site.config.mjs).
 import {useEffect, useState} from 'react'
+import {fetchBytes} from '@dajiaohuang/orbcraft/data/bytes'
 import {fillContentOutline, mergeContentPacks, type ContentPack} from '@dajiaohuang/orbcraft/content'
 import delivery from '../generated/delivery.json'
 
@@ -20,12 +21,9 @@ async function json<T>(url: string): Promise<T> {
   return response.json() as Promise<T>
 }
 
-/** Bytes of an encoded map. */
-export async function binary(url: string): Promise<Uint8Array> {
-  const response = await fetch(url)
-  if (!response.ok) throw Error(`${url}: HTTP ${response.status}`)
-  return new Uint8Array(await response.arrayBuffer())
-}
+/** Bytes of an encoded map: a status other than 2xx throws; the limit is far above the countries map (about 0.5 MB).
+ *  The -identity fallback is stored gzip and sent with Content-Encoding: gzip, so fetch has decoded it already. */
+export const binary = (url: string): Promise<Uint8Array> => fetchBytes(url, {maximumBytes: 16 * 1024 * 1024})
 
 export const loadOutline = () => once('outline', () => json<ContentPack>(delivery.outline))
 export const loadSearchIndex = () => once('search', () => json<import('@dajiaohuang/orbcraft/content').SearchIndex>(delivery.search))

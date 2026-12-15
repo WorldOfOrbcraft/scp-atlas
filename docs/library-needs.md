@@ -36,3 +36,10 @@ Last reviewed with 0.17.0 (2026-12-11).
 ## Orbcraft 0.23.0 (2026-12-15)
 - Adopted: `localized` behind `tx`.
 - Still open: a profile-level override for the built-in precision labels (the entry page keeps its own wording).
+
+## Orbcraft 0.24.0 (2026-12-15)
+- Resolved: the profile-level precision wording. `scpProfile.relabel.placementPrecisions` holds the atlas's words and the entry page reads them with `precisionLabel(p, lang, world.registry)`; the `PRECISION` table in EntryPage is gone (same six labels in both languages).
+- Resolved: the first-screen budget (`firstScreen: {from: 'manifest', include: ['MapPage']}` in site.config.mjs, `orbcraft-site size` in `bun run build`); scripts/postbuild.ts is gone (same 3 files, 124.3 KiB Brotli 11).
+- Adopted: `fetchBytes` for the encoded maps (src/data/load.ts); Natural Earth II and Goode's interrupted homolosine join the projections (a smoke route draws the interrupted map).
+- Still open: need 4 (cluster members from `groupMapPoints`); `createPointCloud` gives stable source indices but no clusters, so the bubbles stay.
+- Not adopted this round: `EventLedger`/`EvidenceList` on the ledger and entry pages (each CC BY-SA attribution field has to be checked in the components first), precision discs with `PlacementBadge`, search facets and evidence chunks.
