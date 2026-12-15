@@ -5,14 +5,18 @@ import {t, type Language} from './i18n'
 
 const authorsOf = (s: SourceRecord) => Array.isArray(s.authors) ? s.authors.join(', ') : s.authors ?? ''
 
-export function SourceLine({source, language}: {source: SourceRecord; language: Language}) {
+/** One page's credit, in a line of a list or inside another sentence: title with its link, authors, publisher, revision and licence. */
+export function SourceCredit({source, language}: {source: SourceRecord; language: Language}) {
   const wiki = source.publisher === 'SCP Wiki'
   return (
-    <li className="source">
+    <>
       “{source.url ? <a href={source.url} rel="noopener">{source.title}</a> : source.title}”
       {source.authors && <> {t('by', language)} {authorsOf(source)}</>}
       {wiki ? <span className="muted small"> · SCP Wiki · {source.locator?.replace('revision', t('revision', language)).replace('last edited', t('edited', language))} · {source.license}</span>
         : <span className="muted small"> · {source.publisher ?? ''} {source.license ? `· ${source.license}` : ''}</span>}
-    </li>
+    </>
   )
 }
+
+export const SourceLine = ({source, language}: {source: SourceRecord; language: Language}) =>
+  <li className="source"><SourceCredit source={source} language={language} /></li>
