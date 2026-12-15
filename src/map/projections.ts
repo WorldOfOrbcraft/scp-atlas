@@ -1,45 +1,22 @@
-// Projections a reader can choose. The five Orbcraft core maps come with the map chunk; the others are fetched when
-// first chosen (@dajiaohuang/orbcraft/projections/<id>, one chunk each) and registered. Names are Orbcraft's labels.
+// Projections a reader can choose, from Orbcraft's projection catalogue (./projections/catalog): each choice carries
+// its id, its name in English and Chinese, its group and its loader; the five core maps come with the map chunk, the
+// others are fetched when first chosen (one chunk each) and registered.
 import {
-  azimuthalEquidistantLabel, equalEarthLabel, equirectangularLabel, interruptedHomolosineLabel, mercatorLabel, mollweideLabel,
-  naturalEarth2Label, naturalEarthLabel, orthographicLabel, robinsonLabel, winkelTripelLabel, type ProjectionLabel,
-  registeredProjections, type ProjectionId,
-} from '@dajiaohuang/orbcraft'
+  azimuthalEquidistantChoice, equalEarthChoice, equirectangularChoice, interruptedHomolosineChoice, mercatorChoice, mollweideChoice,
+  naturalEarth2Choice, naturalEarthChoice, orthographicChoice, projectionReady, robinsonChoice, winkelTripelChoice, type ProjectionChoice,
+} from '@dajiaohuang/orbcraft/projections/catalog'
+import type {ProjectionId} from '@dajiaohuang/orbcraft'
 
-export const projectionChoices: readonly {id: ProjectionId; label: ProjectionLabel}[] = [
-  {id: 'equal-earth', label: equalEarthLabel},
-  {id: 'natural-earth', label: naturalEarthLabel},
-  {id: 'orthographic', label: orthographicLabel},
-  {id: 'mercator', label: mercatorLabel},
-  {id: 'equirectangular', label: equirectangularLabel},
-  {id: 'robinson', label: robinsonLabel},
-  {id: 'winkel-tripel', label: winkelTripelLabel},
-  {id: 'mollweide', label: mollweideLabel},
-  {id: 'natural-earth-2', label: naturalEarth2Label},
+export {projectionReady}
+export const projectionChoices: readonly ProjectionChoice[] = [
+  equalEarthChoice, naturalEarthChoice, orthographicChoice, mercatorChoice, equirectangularChoice, robinsonChoice, winkelTripelChoice,
+  mollweideChoice, naturalEarth2Choice,
   // Goode's interrupted homolosine: the oceans are cut, so the land (and the facilities on it) keeps its shape.
-  {id: 'interrupted-homolosine', label: interruptedHomolosineLabel},
-  {id: 'azimuthal-equidistant', label: azimuthalEquidistantLabel},
+  interruptedHomolosineChoice,
+  azimuthalEquidistantChoice,
 ]
-
-const lazy: Partial<Record<ProjectionId, () => Promise<{register(): void}>>> = {
-  robinson: () => import('@dajiaohuang/orbcraft/projections/robinson'),
-  'winkel-tripel': () => import('@dajiaohuang/orbcraft/projections/winkel-tripel'),
-  mollweide: () => import('@dajiaohuang/orbcraft/projections/mollweide'),
-  'natural-earth-2': () => import('@dajiaohuang/orbcraft/projections/natural-earth-2'),
-  'interrupted-homolosine': () => import('@dajiaohuang/orbcraft/projections/interrupted-homolosine'),
-  'azimuthal-equidistant': () => import('@dajiaohuang/orbcraft/projections/azimuthal-equidistant'),
-}
-const loads = new Map<ProjectionId, Promise<void>>()
-export const projectionReady = (id: ProjectionId) => !lazy[id] || registeredProjections().includes(id)
 export function loadProjection(id: ProjectionId): Promise<void> {
-  if (projectionReady(id)) return Promise.resolve()
-  let load = loads.get(id)
-  if (!load) {
-    load = lazy[id]!().then(module => module.register())
-    load.catch(() => loads.delete(id))
-    loads.set(id, load)
-  }
-  return load
+  return projectionChoices.find(choice => choice.id === id)?.load() ?? Promise.resolve()
 }
 export function readProjection(value: string | null): ProjectionId {
   return projectionChoices.find(choice => choice.id === value)?.id ?? 'equal-earth'
