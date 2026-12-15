@@ -29,7 +29,7 @@ or fonts are used.
 | `scripts/build-data.ts` | Builds the orbcraft content pack (each placed point with its orbcraft `placement`), validates and audits it (with orbcraft's model profile), checks every placed point against the country it claims, splits it into content-addressed chunks, builds the search index, encodes the map points (records/v1) |
 | `scripts/build-geo.ts` | The base map: countries cut at the antimeridian (orbcraft `splitLayerAtAntimeridian`), subregions dissolved from them, shared arcs ranked for levels of detail, region encoding v2 checked at every level (`roundingGuardWith`) |
 | `site.config.mjs` | Host rules (vercel.json is generated from it), Brotli precompression, the site checks and the smoke test (`orbcraft-site`) |
-| `scripts/postbuild.ts` | The home page's first-screen budget (160 KB Brotli) |
+| `orbcraft-site size` (site.config.mjs `firstScreen`) | The home page's first-screen budget (160 KB Brotli), run by `bun run build` |
 | `scripts/check-overlap.ts` | Fails when a text shares 10+ consecutive words with the page it cites (own-words check; needs the local page snapshots) |
 | `scripts/sources/fetch.ts` | Fetches pages and their attribution into `.local/` and `content/sources.json` (1.5 s between requests) |
 

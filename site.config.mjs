@@ -3,6 +3,7 @@
 //   orbcraft-site precompress        Brotli 11 copies of /assets and /content, with exactly the extensions vercel.json routes
 //   orbcraft-site check              vercel.json against the build, .vercelignore, docs/licensing.md
 //   orbcraft-site serve | smoke      serve the build as vercel.json says; open every route in a browser
+//   orbcraft-site size               the home page's first screen (entry, map page and their imports, Vite's manifest)
 // Both folders hold only hashed (Vite) or content-addressed (sha-256 in the name) files, so both are immutable. The
 // encoded maps (.bin) are Brotli'd with the rest: 29 KB less than gzip -9 for the countries.
 import { defineSite, PRECOMPRESS_DATA_EXTENSIONS, PRECOMPRESS_EXTENSIONS } from '@dajiaohuang/orbcraft/site'
@@ -33,6 +34,7 @@ export default defineSite({
     spa: PAGES,
     headers: [{ source: '/(.*)', headers: [{ key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }] }],
   },
+  firstScreen: { from: 'manifest', include: ['MapPage'], budget: 160 * 1024 },
   smoke: {
     context: { locale: 'en-US' },
     checks: [licenceNotice],
@@ -55,6 +57,8 @@ export default defineSite({
         },
       },
       { path: '/?lang=zh&projection=orthographic', name: 'map-phone', mark: 'map-drawn', canvas: true, viewports: ['phone'] },
+      // An interrupted map (fetched on demand): countries and markers draw within the lobes.
+      { path: '/?lang=en&projection=interrupted-homolosine', name: 'map-goode', mark: 'map-drawn', canvas: true, viewports: ['desktop'] },
       { path: '/facilities', name: 'facilities', text: 'Site-11' },
       { path: '/e/site-11', name: 'entry', text: 'Lansing', act: async page => {
         const credit = await page.locator('.attribution').first().textContent()
