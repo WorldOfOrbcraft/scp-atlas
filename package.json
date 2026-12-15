@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "data": "bun scripts/build-data.ts",
-    "build": "bun scripts/build-data.ts && vite build && bun scripts/postbuild.ts && orbcraft-site precompress",
+    "build": "bun scripts/build-data.ts && vite build && orbcraft-site size && orbcraft-site precompress",
     "site:check": "orbcraft-site vercel --check && orbcraft-site check",
     "smoke": "orbcraft-site smoke",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
@@ -16,7 +16,7 @@
     "sources:fetch": "bun scripts/sources/fetch.ts"
   },
   "dependencies": {
-    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.23.0.tgz",
+    "@dajiaohuang/orbcraft": "file:vendor/dajiaohuang-orbcraft-0.24.0.tgz",
     "d3-geo": "3.1.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
