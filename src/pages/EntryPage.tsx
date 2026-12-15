@@ -2,6 +2,7 @@
 // CC BY-SA asks), and an incident shows its evidence: each statement with the page that makes it and how it bears on
 // the account (supports, contradicts, context).
 import {indexClaims, indexEntities, relationsOf, tallyLinks, type ContentEntity, type ContentEvent, type ContentPack, type SourceRecord} from '@dajiaohuang/orbcraft/content'
+import {precisionLabel} from '@dajiaohuang/orbcraft/content/model'
 import {SourceLine} from '../credits'
 import {loadFilled, loadOutline, useAsync} from '../data/load'
 import {PRODUCER, world} from '../data/world'
@@ -10,10 +11,6 @@ import {Markdown} from '../markdown'
 import {onLink} from '../router'
 import {idOfRef} from '../search'
 
-const PRECISION: Record<string, {en: string; zh: string}> = {
-  site: {en: 'the named site', zh: '具体地点'}, city: {en: 'city', zh: '城市'}, county: {en: 'county or district', zh: '县/区'},
-  region: {en: 'state, province or region', zh: '州/省/地区'}, country: {en: 'country', zh: '国家'}, sea: {en: 'sea or coast', zh: '海域/近岸'},
-}
 export const yearsOf = (time: ContentEvent['time']) => ({from: 1950 - time.older, to: 1950 - time.younger})
 export function formatYears(time: ContentEvent['time']): string {
   const {from, to} = yearsOf(time)
@@ -80,7 +77,7 @@ function EntityView({entity, pack, outline, language}: {entity: ContentEntity; p
           <dl className="facts">
             {stated.map((s, i) => <div key={i}><dt>{t('located', language)}</dt><dd>“{s}”</dd></div>)}
             {entity.places?.map((p, i) => <div key={`p${i}`}><dt>{language === 'zh' ? '地图位置' : 'On the map'}</dt><dd>{tx(p.label, language)} · {p.position[1].toFixed(2)}°, {p.position[0].toFixed(2)}°
-              {p.placement?.precision && PRECISION[p.placement.precision] && <span className="muted small"> · {t('placement', language)}: {PRECISION[p.placement.precision][language]}</span>}</dd></div>)}
+              {p.placement?.precision && <span className="muted small"> · {t('placement', language)}: {precisionLabel(p.placement.precision, language, world.registry)}</span>}</dd></div>)}
             {!entity.places?.length && <div><dt /><dd className="muted">{t('redacted', language)}</dd></div>}
           </dl>
         </section>
