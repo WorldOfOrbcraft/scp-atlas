@@ -1,8 +1,10 @@
 // One entry: a facility, an anomaly, a group or an incident. Every entry shows what it is based on (attribution as
-// CC BY-SA asks), and an incident shows its evidence: each statement with the page that makes it and how it bears on
-// the account (supports, contradicts, context).
+// CC BY-SA asks: author, revision and date for each page, in the Sources section), and an incident shows its evidence
+// in orbcraft's EvidenceList: each statement with its nature and confidence, the page that makes it and how it bears
+// on the account (supports, contradicts, context).
 import {indexClaims, indexEntities, relationsOf, tallyLinks, type ContentEntity, type ContentEvent, type ContentPack, type SourceRecord} from '@dajiaohuang/orbcraft/content'
 import {precisionLabel} from '@dajiaohuang/orbcraft/content/model'
+import {EvidenceList} from '@dajiaohuang/orbcraft/react/content'
 import {SourceLine} from '../credits'
 import {loadFilled, loadOutline, useAsync} from '../data/load'
 import {PRODUCER, world} from '../data/world'
@@ -104,8 +106,8 @@ function EntityView({entity, pack, outline, language}: {entity: ContentEntity; p
 }
 
 function EventView({event, pack, outline, language}: {event: ContentEvent; pack: ContentPack; outline: ContentPack; language: Language}) {
-  const {claims} = indexClaims(pack.claims, pack.sources)
-  const sources = new Map(pack.sources.map(s => [s.id, s]))
+  const index = indexClaims(pack.claims, pack.sources)
+  const {claims} = index
   const evidence = event.claims.map(id => claims.get(id)).filter(c => c !== undefined)
   const tally = tallyLinks(evidence.flatMap(c => c.links))
   return (
@@ -120,17 +122,7 @@ function EventView({event, pack, outline, language}: {event: ContentEvent; pack:
       </dl>
       <section>
         <h2>{t('evidence', language)} <span className="muted small">{t('supports', language)} {tally.supports} · {t('contradicts', language)} {tally.contradicts} · {t('contextualizes', language)} {tally.contextualizes} · {tally.sources} {language === 'zh' ? '个来源' : 'sources'}</span></h2>
-        <ol className="evidence">
-          {evidence.map(claim => (
-            <li key={claim.id}>
-              <p>{tx(claim.statement, language)}</p>
-              <p className="muted small">{t('confidence', language)}: {claim.confidence} · {claim.links.map(link => {
-                const s = sources.get(link.sourceId)
-                return <span key={link.sourceId}><span className={`relation ${link.relation}`}>{t(link.relation, language)}</span> {s?.url ? <a href={s.url} rel="noopener">{s.title}</a> : link.sourceId}</span>
-              })}</p>
-            </li>
-          ))}
-        </ol>
+        <EvidenceList claimIds={event.claims} index={index} language={language} registry={world.registry} />
       </section>
       <Attribution sources={sourcesOf(pack, event.claims).filter(s => s.publisher === 'SCP Wiki')} language={language} />
     </article>
