@@ -1,7 +1,7 @@
 // The atlas's world: Earth (orbcraft earthWorld, the present-day frame, years before 1950 as the time axis) with a
 // vocabulary for the SCP Wiki's fiction on top of the core and setting profiles. Measured geography and the fiction
 // share the frame but not their claims: country boundaries cite Natural Earth, everything else cites wiki pages.
-import {coreProfile, earthWorld, settingProfile, type ContentProfile, type LocalizedText} from '@dajiaohuang/orbcraft/content'
+import {coreProfile, earthWorld, gregorianCalendar, settingProfile, type ContentProfile, type LocalizedText, type TimeAxis} from '@dajiaohuang/orbcraft/content'
 
 const L = (en: string, zh: string): LocalizedText => ({en, zh})
 /** Places as the pages word them, and the editors' notes on what is redacted, uncertain or contradictory. */
@@ -58,3 +58,7 @@ export const scpProfile: ContentProfile = {
 
 export const WORLD_OPTIONS = {id: 'scp-earth', title: L('Earth of the SCP Wiki', 'SCP Wiki 中的地球'), profiles: [coreProfile, settingProfile, scpProfile]}
 export const world = earthWorld(WORLD_OPTIONS)
+
+/** In-story years as plain Common Era years (no digit grouping: "1998 CE"), for the ledger and the evidence lists. */
+export const YEARS: TimeAxis = {kind: 'system', system: {id: 'scp-ce', nature: 'earth', label: L('Common Era', '公元纪年'),
+  calendars: [{...gregorianCalendar, grouping: false} as typeof gregorianCalendar]}}
