@@ -16,7 +16,7 @@ import {
   type AgeInterval, type Claim, type ContentEntity, type ContentEvent, type ContentPack, type ContentRelation, type SourceRecord,
 } from '@dajiaohuang/orbcraft/content'
 import {modelProfile, modelRules} from '@dajiaohuang/orbcraft/content/model'
-import {precisionFacet, searchFacetsOf} from '@dajiaohuang/orbcraft/content/search-facets'
+import {fieldFacet, precisionFacet, searchFacetsOf} from '@dajiaohuang/orbcraft/content/search-facets'
 import type {Placement} from '@dajiaohuang/orbcraft/content'
 import type {Entry, Facility, PageSource, PlaceNote, StoryEvent} from '../src/data/model'
 import {PRODUCER, WORLD_OPTIONS, world} from '../src/data/world'
@@ -258,9 +258,12 @@ for (const doc of documents) {
 const index = JSON.stringify(buildSearchIndex(documents))
 const indexName = `search.${(await contentPackDigest({...pack, id: index} as ContentPack)).slice(0, 12)}.json`
 writeFileSync(join(pub, indexName), index)
-// Search facets beside the index (orbcraft.facets/v1): how finely each item is placed, to filter hits by; the values
-// stay out of the reader's text.
-const facets = JSON.stringify(searchFacetsOf(pack, [precisionFacet]))
+// Search facets beside the index (orbcraft.facets/v1): how finely each item is placed and an anomaly's object class
+// (a field of the site's own: fieldFacet; the Wiki's standard classes as they are, anything else filed as Other), to
+// filter hits by; the values stay out of the reader's text.
+const OBJECT_CLASSES = new Set(['Safe', 'Euclid', 'Keter', 'Thaumiel', 'Neutralized'])
+const objectClassFacet = fieldFacet('objectClass', 'attributes.objectClass', {on: ['entity'], map: value => OBJECT_CLASSES.has(value) ? value : 'Other'})
+const facets = JSON.stringify(searchFacetsOf(pack, [precisionFacet, objectClassFacet]))
 const facetsName = `facets.${(await contentPackDigest({...pack, id: facets} as ContentPack)).slice(0, 12)}.json`
 writeFileSync(join(pub, facetsName), facets)
 const delivery = {outline: `/content/${outlineName}`, search: `/content/${indexName}`, facets: `/content/${facetsName}`, chunks: files, index: manifest.index ?? {}}
