@@ -43,3 +43,13 @@ Last reviewed with 0.17.0 (2026-12-11).
 - Adopted: `fetchBytes` for the encoded maps (src/data/load.ts); Natural Earth II and Goode's interrupted homolosine join the projections (a smoke route draws the interrupted map).
 - Still open: need 4 (cluster members from `groupMapPoints`); `createPointCloud` gives stable source indices but no clusters, so the bubbles stay.
 - Not adopted this round: `EventLedger`/`EvidenceList` on the ledger and entry pages (each CC BY-SA attribution field has to be checked in the components first), precision discs with `PlacementBadge`, search facets and evidence chunks.
+
+## Orbcraft 0.25.0 (2026-12-15)
+- Resolved need 4: `groupMapPoints` groups carry `members`; a tap on a cluster lists exactly what it gathers (the 22 px guess in MapPage is gone).
+- Resolved: the projection menu reads `./projections/catalog` (`<name>Choice`, `load()`, `projectionReady`); src/map/projections.ts keeps only the list (the same eleven maps).
+- Closed: the first-screen budget. `firstScreen` keeps only what to measure (`{from: 'manifest', include: ['MapPage']}`); `orbcraft-site size` prints, nothing fails on bytes.
+- Adopted: `EventLedger` on the ledger (sort by date, casualties or duration; cards or a table; kind filter kept) with plain CE years (`gregorianCalendar` with `grouping: false`); `EvidenceList` with `ClaimBadge` on incident pages. `EvidenceList` shows a source's title and year only, so the full CC BY-SA line (author, revision, date, licence) stays in the entry's own Sources section under it.
+- Adopted: precision discs on the map (`placementRadiusM` and `geodesicCircle`, 40/200/500 km, labelled illustrative in the legend) and a precision facet in the search box (`searchFacetsOf` with `precisionFacet`, `facetFilter`, `facetCounts`).
+- Not adopted: `PlacementBadge` (the placements have a precision but no basis, and the badge shows nothing without one); evidence chunks (the events chunk is the only one the ledger loads).
+- New: `EvidenceList` could take a `renderSource(source, link)` so a licence-bound site shows its full attribution (authors, revision, date, licence) in the list itself rather than beside it.
+- New: `EventLedger` has no kind filter of its own; a `kindFilter` control (with the registry's labels) would save each site the select box.
