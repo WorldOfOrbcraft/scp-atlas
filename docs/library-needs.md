@@ -53,3 +53,9 @@ Last reviewed with 0.17.0 (2026-12-11).
 - Not adopted: `PlacementBadge` (the placements have a precision but no basis, and the badge shows nothing without one); evidence chunks (the events chunk is the only one the ledger loads).
 - New: `EvidenceList` could take a `renderSource(source, link)` so a licence-bound site shows its full attribution (authors, revision, date, licence) in the list itself rather than beside it.
 - New: `EventLedger` has no kind filter of its own; a `kindFilter` control (with the registry's labels) would save each site the select box.
+
+## Orbcraft 0.26.0 (2026-12-15)
+- Resolved: `EvidenceList.renderSource(source, link, label)` — incident pages credit each page in the list itself with `SourceCredit` (title and link, authors, SCP Wiki, revision, last-edited date, licence); the Sources section below stays.
+- Resolved: `EventLedger` `kindFilter={{registry}}` with `onStateChange` replaces the site's select box over the kinds (same words, from the profile's event kinds).
+- Resolved: search facets over the site's own fields. `fieldFacet('objectClass', 'attributes.objectClass', {on: ['entity'], map})` joins `precisionFacet` in `facets.json` (the Wiki's Safe, Euclid, Keter, Thaumiel and Neutralized as stated, any other class filed as Other), and the search box shows both with `FacetFilter` and `facetFilter`; the site's own chip buttons and precision ordering code in src/search.tsx are gone (the options now run most items first, as `facetOptions` orders them, not finest first).
+- Not adopted: a `basis` facet with `missing: 'unstated'` and `PlacementBadge` — no place has a basis, only a precision, so the facet would have one value and the badge would have to invent a basis for each place.
