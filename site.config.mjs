@@ -3,7 +3,8 @@
 //   orbcraft-site precompress        Brotli 11 copies of /assets and /content, with exactly the extensions vercel.json routes
 //   orbcraft-site check              vercel.json against the build, .vercelignore, docs/licensing.md
 //   orbcraft-site serve | smoke      serve the build as vercel.json says; open every route in a browser
-//   orbcraft-site size               the home page's first screen (entry, map page and their imports, Vite's manifest)
+//   orbcraft-site size               reports the home page's first screen (entry, map page and their imports, Vite's
+//                                    manifest); a report only, no budget (Orbcraft 0.25)
 // Both folders hold only hashed (Vite) or content-addressed (sha-256 in the name) files, so both are immutable. The
 // encoded maps (.bin) are Brotli'd with the rest: 29 KB less than gzip -9 for the countries.
 import { defineSite, PRECOMPRESS_DATA_EXTENSIONS, PRECOMPRESS_EXTENSIONS } from '@dajiaohuang/orbcraft/site'
@@ -34,7 +35,7 @@ export default defineSite({
     spa: PAGES,
     headers: [{ source: '/(.*)', headers: [{ key: 'X-Content-Type-Options', value: 'nosniff' }, { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' }] }],
   },
-  firstScreen: { from: 'manifest', include: ['MapPage'], budget: 160 * 1024 },
+  firstScreen: { from: 'manifest', include: ['MapPage'] },
   smoke: {
     context: { locale: 'en-US' },
     checks: [licenceNotice],
