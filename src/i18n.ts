@@ -42,7 +42,6 @@ const strings = {
   edited: {en: 'last edited', zh: '最后编辑'},
   by: {en: 'by', zh: '作者'},
   located: {en: 'Location as stated', zh: '原文所述位置'},
-  placement: {en: 'Placed at', zh: '定位精度'},
   holds: {en: 'Holds (per the page)', zh: '收容（据原页）'},
   related: {en: 'Related', zh: '相关'},
   evidence: {en: 'Evidence', zh: '证据链'},
