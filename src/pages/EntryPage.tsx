@@ -6,6 +6,7 @@
 import {indexClaims, indexEntities, relationsOf, tallyLinks, type ContentEntity, type ContentEvent, type ContentPack, type SourceRecord} from '@dajiaohuang/orbcraft/content'
 import {precisionLabel} from '@dajiaohuang/orbcraft/content/model'
 import {EvidenceList} from '@dajiaohuang/orbcraft/react/content'
+import {PlacementBadge} from '@dajiaohuang/orbcraft/react/model'
 import {SourceCredit, SourceLine} from '../credits'
 import {loadFilled, loadOutline, useAsync} from '../data/load'
 import {PRODUCER, world} from '../data/world'
@@ -80,7 +81,8 @@ function EntityView({entity, pack, outline, language}: {entity: ContentEntity; p
           <dl className="facts">
             {stated.map((s, i) => <div key={i}><dt>{t('located', language)}</dt><dd>“{s}”</dd></div>)}
             {entity.places?.map((p, i) => <div key={`p${i}`}><dt>{language === 'zh' ? '地图位置' : 'On the map'}</dt><dd>{tx(p.label, language)} · {p.position[1].toFixed(2)}°, {p.position[0].toFixed(2)}°
-              {p.placement?.precision && <span className="muted small"> · {t('placement', language)}: {precisionLabel(p.placement.precision, language, world.registry)}</span>}</dd></div>)}
+              {p.placement && <span className="muted small"> · <PlacementBadge placement={p.placement} language={language} registry={world.registry}
+                renderPrecision={precision => precisionLabel(precision, language, world.registry)} /></span>}</dd></div>)}
             {!entity.places?.length && <div><dt /><dd className="muted">{t('redacted', language)}</dd></div>}
           </dl>
         </section>
