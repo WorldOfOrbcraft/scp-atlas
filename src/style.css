@@ -52,6 +52,7 @@ h2 { font-size: 1.1rem; margin: 1.6em 0 .5em; color: #c7cfd7; }
 .legend label.select select { margin-top: .2rem; }
 .swatch { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; flex: none; }
 .swatch.dot { border-radius: 50%; }
+.swatch.disc { background: rgba(200,215,230,.14); border: 1px dashed rgba(200,215,230,.6); }
 .pick { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .6rem; }
 .pick h3 { font-size: 1rem; margin: .2rem 0; }
 .pick-list { list-style: none; padding: 0; margin: .3rem 0; }
