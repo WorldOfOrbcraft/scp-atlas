@@ -117,15 +117,9 @@ export default function MapPage({language}: {language: Language}) {
       onPick: pixel => {
         const hit = drawn.current && pickMapPoint(drawn.current.groups, pixel, 10)
         if (hit) {
-          const near = drawn.current!.groups.filter(g => g.point.kind === hit.point.kind && Math.hypot(g.point.x - hit.point.x, g.point.y - hit.point.y) < 1)
-          // A cluster: list the markers it gathers (those of its kind within its cell).
-          const members = hit.count > 1
-            ? markerPoints.filter(m => m.kind === hit.point.kind && state.current.shown[m.kind]).filter(m => {
-              const p = drawn.current!.projection(m.position)
-              return p && Math.hypot(p[0] - hit.point.x, p[1] - hit.point.y) < 22
-            })
-            : near.map(g => g.point)
-          setSelection({type: 'marker', markers: members.length ? members : [hit.point]})
+          // The markers the bubble gathers, exactly (Orbcraft 0.25's groupMapPoints members).
+          const members = hit.members ? [...hit.members] : [hit.point]
+          setSelection({type: 'marker', markers: members})
         } else {
           const region = drawn.current && painters.countries.pick(drawn.current.projection, pixel)
           setSelection(region ? {type: 'country', id: region.id, name: {en: region.name.en, zh: region.name.zh ?? region.name.en}} : null)
@@ -173,7 +167,7 @@ export default function MapPage({language}: {language: Language}) {
           <p className="muted small">Natural Earth 1:50m · {language === 'zh' ? '公有领域' : 'public domain'}</p>
           <label className="select">{t('projection', language)}
             <select value={projection} onChange={e => void chooseProjection(e.target.value as ProjectionId)}>
-              {projectionChoices.map(choice => <option key={choice.id} value={choice.id}>{choice.label[language]}</option>)}
+              {projectionChoices.map(choice => <option key={choice.id} value={choice.id}>{choice.name[language]}</option>)}
             </select>
           </label>
         </section>
