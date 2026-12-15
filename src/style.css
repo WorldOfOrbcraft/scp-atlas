@@ -34,6 +34,9 @@ h2 { font-size: 1.1rem; margin: 1.6em 0 .5em; color: #c7cfd7; }
 .hits li { padding: .1rem 0; }
 .hits button { width: 100%; text-align: left; background: none; border: 0; color: var(--text); font: inherit; padding: .3rem .4rem; cursor: pointer; border-radius: 3px; }
 .hits button:hover, .hits button:focus { background: #262c33; }
+.hits .facets { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; padding: .2rem .3rem .4rem; border-bottom: 1px solid var(--line); font-size: .8rem; }
+.hits .facets button { width: auto; padding: .1rem .4rem; border: 1px solid var(--line); }
+.hits .facets button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); }
 
 .main { flex: 1; width: 100%; max-width: 64rem; margin: 0 auto; padding: 1rem 16px 2rem; }
 .main.map-main { max-width: none; padding: 0; display: flex; }

@@ -27,6 +27,7 @@ export const binary = (url: string): Promise<Uint8Array> => fetchBytes(url, {max
 
 export const loadOutline = () => once('outline', () => json<ContentPack>(delivery.outline))
 export const loadSearchIndex = () => once('search', () => json<import('@dajiaohuang/orbcraft/content').SearchIndex>(delivery.search))
+export const loadSearchFacets = () => once('facets', () => json<import('@dajiaohuang/orbcraft/content/search-facets').SearchFacets>(delivery.facets))
 export const loadChunk = (id: string) => once(`chunk:${id}`, () => {
   const url = (delivery.chunks as Record<string, string>)[id]
   if (!url) return Promise.reject(Error(`no chunk ${id}`))
