@@ -1,3 +1,8 @@
+import {createMapLabels, drawMapLabel} from '@dajiaohuang/orbcraft/labels'
+import {labelStyle} from '@dajiaohuang/orbcraft/themes'
+import {LayerToggles, Legend, ProjectionSelect, Swatch} from '@dajiaohuang/orbcraft/react/map-ui'
+import {mergeTheme, themeFor} from '@dajiaohuang/orbcraft/themes'
+import {StateMessage} from '@dajiaohuang/orbcraft/react/ui'
 import { createDrawMarker } from '@dajiaohuang/orbcraft/view'
 // Home page: the real Earth (measured: Natural Earth countries) with the fiction on top (facilities, anomalies and
 // events placed where the SCP Wiki pages put them). The two are drawn and listed apart: a legend keeps them in two
@@ -7,7 +12,7 @@ import type {GeoProjection} from 'd3-geo'
 import {geoGraticule10} from 'd3-geo'
 import {fitZoom, matchZoom, type ProjectionId} from '@dajiaohuang/orbcraft'
 import {decodeRecords, decodeRegionTopology, EARTH_RADIUS_M, type DetailLevels, type RegionTopology} from '@dajiaohuang/orbcraft/content'
-import {placementRadiusM} from '@dajiaohuang/orbcraft/content/model'
+import {placementRadiusM, precisionLabel} from '@dajiaohuang/orbcraft/content/model'
 import {geodesicCircle} from '@dajiaohuang/orbcraft/geodesy'
 import {createRegionPainter, featurePaths, groupMapPoints, pickMapPoint, pointInView, projectMapPoints, drawPointBubbles, type RegionPainter} from '@dajiaohuang/orbcraft/overlays'
 import {mountMapView, prepareMapCanvas, type MapViewFrame} from '@dajiaohuang/orbcraft/view'
@@ -37,6 +42,11 @@ const discOf = (m: Marker) => {
   return radius !== undefined && radius >= DISC_FROM_M ? geodesicCircle(m.geometry.coordinates, radius, EARTH_RADIUS_M, {steps: 48}) : null
 }
 const COLORS = {ocean: '#16222c', sphere: '#1b2a36', land: '#3a4048', landHeld: '#4b5560', border: '#5f6872', subregion: '#8a97a3', graticule: 'rgba(200,215,230,0.10)', selected: '#ffd166'}
+
+const mapTheme = mergeTheme(themeFor('darkScientific'), {
+  ocean: COLORS.sphere, background: COLORS.ocean, region: {land: COLORS.land, stroke: {stroke: COLORS.border}, selected: {stroke: COLORS.selected}},
+  graticule: {stroke: COLORS.graticule, width: 0.6}, point: {radius: 4.5, clusterRadius: 9, countColor: '#0d1318'},
+})
 
 interface MapData {topology: RegionTopology; detail?: DetailLevels; markers: Marker[]}
 let dataLoad: Promise<MapData> | null = null
@@ -97,15 +107,15 @@ export default function MapPage({language}: {language: Language}) {
       render: frame => {
         const ctx = prepareMapCanvas(canvas.current!, frame)
         const {width, height} = frame.viewport
-        ctx.fillStyle = COLORS.ocean; ctx.fillRect(0, 0, width, height)
+        ctx.fillStyle = mapTheme.background; ctx.fillRect(0, 0, width, height)
         const paths = featurePaths(frame.projection, {pointRadius: 0})
-        ctx.fillStyle = COLORS.sphere; ctx.fill(paths(sphere))
-        ctx.strokeStyle = COLORS.graticule; ctx.lineWidth = 0.6; ctx.stroke(paths(graticule))
+        ctx.fillStyle = mapTheme.ocean; ctx.fill(paths(sphere))
+        ctx.strokeStyle = mapTheme.graticule.stroke; ctx.lineWidth = mapTheme.graticule.width; ctx.stroke(paths(graticule))
         const {selection: picked, shown: kinds, subregions: showSub, language: lang, discs: showDiscs} = state.current
         const selectedCountry = picked?.type === 'country' ? picked.id : null
         painters.countries.draw(ctx, frame.projection, {
           fill: region => heldCountries.has(region.id) ? COLORS.landHeld : COLORS.land,
-          stroke: COLORS.border, strokeWidth: 0.5, selected: selectedCountry, selectedStroke: COLORS.selected, fillOpacity: 1,
+          theme: mapTheme, strokeWidth: 0.5, selected: selectedCountry, fillOpacity: 1,
           label: frame.camera.zoom > 3.2 ? region => (lang === 'zh' ? region.name.zh : region.name.en) ?? null : undefined,
           font: '11px system-ui, sans-serif', labelColor: 'rgba(225,232,240,0.55)',
         })
@@ -128,8 +138,21 @@ export default function MapPage({language}: {language: Language}) {
         const groups: ReturnType<typeof groupMapPoints<typeof projected[number]>> = []
         for (const kind of KINDS) {
           const ofKind = groupMapPoints(projected.filter(p => p.kind === kind), frame.camera.zoom > 5 ? 0 : 14, selectedId)
-          drawPointBubbles(ctx, ofKind, {fill: KIND_STYLE[kind].fill, stroke: KIND_STYLE[kind].stroke, selected: selectedId, radius: 4.5, clusterRadius: 9, countColor: '#0d1318'})
+          drawPointBubbles(ctx, ofKind, {fill: KIND_STYLE[kind].fill, stroke: KIND_STYLE[kind].stroke, selected: selectedId, theme: mapTheme})
           groups.push(...ofKind)
+        }
+        if (frame.camera.zoom >= 4) {
+          const style = labelStyle(mapTheme, 'place')
+          const labels = createMapLabels()
+          ctx.font = style.font
+          const localMarkers = groups.flatMap(group => group.members.length === 1 ? group.members : [])
+          for (const marker of localMarkers) {
+            const isCoarse = (placementRadiusM({precision: marker.precision}, world.registry) ?? 0) >= DISC_FROM_M
+            if (marker.id !== selectedId && (isCoarse || (frame.camera.zoom < 6 && marker.kind !== 'facility'))) continue
+            labels.point(marker.x, marker.y, ctx.measureText(marker[lang]).width, 14, marker[lang], {id: marker.id, font: style.font, marker: 5, offset: 4,
+              priority: marker.id === selectedId ? 10 : marker.kind === 'facility' ? 2 : 1})
+          }
+          for (const label of labels.layout({width, height})) drawMapLabel(ctx, label, style)
         }
         drawn.current = {groups, projection: frame.projection}
         markDrawn()
@@ -168,42 +191,40 @@ export default function MapPage({language}: {language: Language}) {
     <div className="map-page">
       <div className="map-host" ref={host} tabIndex={0} aria-label={t('map', language)}>
         <canvas ref={canvas} />
-        {!data && !error && <p className="map-status">{t('loading', language)}</p>}
-        {error && <p className="map-status">{error}</p>}
+        {!data && !error && <StateMessage kind="loading" className="map-status">{t('loading', language)}</StateMessage>}
+        {error && <StateMessage kind="error" className="map-status">{error}</StateMessage>}
       </div>
       <aside className="map-side">
         <h1 className="map-title">{t('title', language)}</h1>
         <p className="muted small">{t('tagline', language)}</p>
         <section className="legend">
+          <ProjectionSelect choices={projectionChoices} value={projection} language={language} grouped={false} load={false}
+            onChange={choice => void chooseProjection(choice.id)} />
           <h2>{t('fiction', language)}</h2>
-          {KINDS.filter(kind => markerPoints.some(m => m.kind === kind)).map(kind => (
-            <label key={kind}><input type="checkbox" checked={shown[kind]} onChange={e => setShown({...shown, [kind]: e.target.checked})} />
-              <i className="swatch dot" style={{background: KIND_STYLE[kind].fill}} />{KIND_STYLE[kind].label[language]}
-              <span className="muted"> {markerPoints.filter(m => m.kind === kind).length}</span></label>
-          ))}
-          <label><input type="checkbox" checked={discs} onChange={e => setDiscs(e.target.checked)} />
-            <i className="swatch dot disc" />{language === 'zh' ? '定位精度范围' : 'Placement precision'}</label>
+          <LayerToggles label={t('fiction', language)}
+            layers={KINDS.filter(kind => markerPoints.some(m => m.kind === kind)).map(kind => ({id: kind,
+              swatch: {kind: 'point', color: KIND_STYLE[kind].fill},
+              label: <>{KIND_STYLE[kind].label[language]} <span className="muted">{markerPoints.filter(m => m.kind === kind).length}</span></>}))}
+            values={shown} onChange={(id, on) => setShown(previous => ({...previous, [id]: on}))} />
+          <LayerToggles layers={[{id: 'discs', label: language === 'zh' ? '定位精度范围' : 'Placement precision',
+            swatch: {kind: 'point', color: 'rgba(200,215,230,.25)'}}]} values={{discs}} onChange={(_id, on) => setDiscs(on)} />
           <p className="muted small">{language === 'zh'
             ? '只定位到县、州省、国家或海域的点画成虚线圆盘，半径取该精度的典型值（40、200、500 公里），只是示意，不是原文给出的范围。'
             : 'Points placed only to a county, state, country or sea get a dashed disc of that precision’s typical radius (40, 200 or 500 km): illustrative, not an extent the pages state.'}</p>
           <h2>{t('measured', language)}</h2>
-          <label><i className="swatch" style={{background: COLORS.landHeld}} />{language === 'zh' ? '有设施的国家' : 'Countries with facilities'}</label>
-          <label><input type="checkbox" checked={subregions} onChange={e => setSubregions(e.target.checked)} />{language === 'zh' ? '联合国次区域界线' : 'UN subregion outlines'}</label>
+          <Legend items={[{kind: 'fill', color: COLORS.landHeld, label: language === 'zh' ? '有设施的国家' : 'Countries with facilities'}]} />
+          <LayerToggles layers={[{id: 'subregions', label: language === 'zh' ? '联合国次区域界线' : 'UN subregion outlines'}]} values={{subregions}} onChange={(_id, on) => setSubregions(on)} />
           <p className="muted small">Natural Earth 1:50m · {language === 'zh' ? '公有领域' : 'public domain'}</p>
-          <label className="select">{t('projection', language)}
-            <select value={projection} onChange={e => void chooseProjection(e.target.value as ProjectionId)}>
-              {projectionChoices.map(choice => <option key={choice.id} value={choice.id}>{choice.name[language]}</option>)}
-            </select>
-          </label>
+
         </section>
         <section className="pick" aria-live="polite">
           {selection?.type === 'marker' && (
             <ul className="pick-list">
               {selection.markers.slice(0, 30).map(m => (
                 <li key={m.kind + m.id}>
-                  <i className="swatch dot" style={{background: KIND_STYLE[m.kind].fill}} />
+                  <Swatch item={{kind: 'point', color: KIND_STYLE[m.kind].fill}} />
                   <a href={`/e/${encodeURIComponent(m.id)}`} onClick={e => {e.preventDefault(); navigate(`/e/${encodeURIComponent(m.id)}`)}}>{name(m)}</a>
-                  <span className="muted small"> · {KIND_STYLE[m.kind].label[language]}</span>
+                  <span className="muted small"> · {KIND_STYLE[m.kind].label[language]} · {precisionLabel(m.precision, language, world.registry)}</span>
                 </li>
               ))}
             </ul>

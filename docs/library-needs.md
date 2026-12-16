@@ -60,3 +60,9 @@ Last reviewed with 0.17.0 (2026-12-11).
 - Resolved: search facets over the site's own fields. `fieldFacet('objectClass', 'attributes.objectClass', {on: ['entity'], map})` joins `precisionFacet` in `facets.json` (the Wiki's Safe, Euclid, Keter, Thaumiel and Neutralized as stated, any other class filed as Other), and the search box shows both with `FacetFilter` and `facetFilter`; the site's own chip buttons and precision ordering code in src/search.tsx are gone (the options now run most items first, as `facetOptions` orders them, not finest first).
 - Resolved: `PlacementBadge` on entry pages (basis and precision: "Stated in the work, city"). The 0.25 and earlier 0.26 notes were wrong that the places have no basis: scripts/build-data.ts has written `basis: 'stated'` on every placement since the content model was adopted (5c60e66), the editors' placing of a place a page states.
 - Not adopted: a `basis` facet (`fieldFacet` with `missing: 'unstated'`): every placement has the same basis, `stated`, so the filter would offer one choice that keeps every hit. Nothing to filter, not a missing capability.
+
+## Orbcraft 0.27.0
+- Adopted shared shell, routing, language, badges, map projection/legend/layers and the dark-scientific map theme. The SCP palette, track of language choices, placement terminology and per-source CC BY-SA credits live here.
+- Resolved ledger composition with `renderControls`: the original kind, sort and view controls remain available and the control area reports the matching count.
+- Placed facilities get collision-managed labels at regional zoom, joined by other sufficiently precise placements at closer zoom. The selection reports the source record's precision; the atlas does not infer finer coordinates from it.
+- Editorial coverage adds two dated events from the credited SCP-011 maintenance file and containment note. Neither event has a separate stated location in its source.

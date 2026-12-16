@@ -3,19 +3,6 @@ import {localized, type LocalizedText} from '@dajiaohuang/orbcraft/content'
 
 export type Language = 'zh' | 'en'
 
-export function initialLanguage(): Language {
-  const query = new URLSearchParams(location.search).get('lang')
-  if (query === 'en' || query === 'zh') return query
-  try {
-    const kept = localStorage.getItem('scp-atlas:lang')
-    if (kept === 'en' || kept === 'zh') return kept
-  } catch {}
-  return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
-}
-export function keepLanguage(language: Language) {
-  try {localStorage.setItem('scp-atlas:lang', language)} catch {}
-}
-
 /** Text in the language, falling back to English (required in every record): the library's `localized`. */
 export const tx = (text: LocalizedText | undefined, language: Language): string => localized(text, language)
 

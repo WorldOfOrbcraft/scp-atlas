@@ -1,0 +1,34 @@
+{
+ "id": "scp-011-containment-ended",
+ "kind": "incident",
+ "title": {
+  "en": "SCP-011 containment procedures withdrawn",
+  "zh": "SCP-011 收容程序取消"
+ },
+ "summary": {
+  "en": "The containment note says the procedures were withdrawn in 2004.",
+  "zh": "收容说明记载，相关程序于 2004 年取消。"
+ },
+ "date": {
+  "from": 2004,
+  "to": 2004,
+  "stated": "2004"
+ },
+ "participants": [
+  {
+   "id": "scp-011",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-011",
+   "says": {
+    "en": "The containment note says the procedures were withdrawn in 2004.",
+    "zh": "收容说明记载，相关程序于 2004 年取消。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}

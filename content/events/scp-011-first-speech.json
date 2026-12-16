@@ -1,0 +1,34 @@
+{
+ "id": "scp-011-first-speech",
+ "kind": "incident",
+ "title": {
+  "en": "First recorded speech of SCP-011",
+  "zh": "SCP-011 首次有记录的说话"
+ },
+ "summary": {
+  "en": "The maintenance timeline records the first time the statue answered a caretaker in a human-sounding voice.",
+  "zh": "维护时间线记录，雕像首次以听起来像人类的声音回应看守人员。"
+ },
+ "date": {
+  "from": 2000,
+  "to": 2000,
+  "stated": "5.3.2000"
+ },
+ "participants": [
+  {
+   "id": "scp-011",
+   "role": "subject"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "scp-011",
+   "says": {
+    "en": "The maintenance timeline records the first time the statue answered a caretaker in a human-sounding voice.",
+    "zh": "维护时间线记录，雕像首次以听起来像人类的声音回应看守人员。"
+   },
+   "relation": "supports"
+  }
+ ],
+ "confidence": "high"
+}
