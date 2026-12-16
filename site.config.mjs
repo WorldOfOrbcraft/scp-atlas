@@ -71,7 +71,7 @@ export default defineSite({
         // Search, then the language switch.
         await page.fill('.search input', 'Lansing')
         await page.waitForFunction(() => [...document.querySelectorAll('.hits button')].some(b => b.textContent?.includes('Site-11')), null, { timeout: 10000 })
-        await page.click('.lang button:first-child')
+        await page.click('.oc-language')
         await page.waitForFunction(() => document.querySelector('footer')?.textContent?.includes('非官方'), null, { timeout: 5000 })
       } },
     ],

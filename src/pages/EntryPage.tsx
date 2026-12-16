@@ -1,3 +1,4 @@
+import {Badge} from '@dajiaohuang/orbcraft/react/ui'
 // One entry: a facility, an anomaly, a group or an incident. Every entry shows what it is based on (attribution as
 // CC BY-SA asks: author, revision and date for each page, in the Sources section), and an incident shows its evidence
 // in orbcraft's EvidenceList: each statement with its nature and confidence, the page that makes it (credited in
@@ -70,8 +71,8 @@ function EntityView({entity, pack, outline, language}: {entity: ContentEntity; p
   const wiki = sourcesOf(pack, entity.claims).filter(s => s.publisher === 'SCP Wiki')
   return (
     <article className="entry">
-      <p className="badges"><span className="badge fiction">{t('fiction', language)}</span><span className="badge">{typeLabel(entity.type, language)}</span>
-        {typeof a.objectClass === 'string' && <span className="badge">{t('objectClass', language)}: {a.objectClass}</span>}</p>
+      <p className="badges"><Badge tone="illustrative">{t('fiction', language)}</Badge><Badge>{typeLabel(entity.type, language)}</Badge>
+        {typeof a.objectClass === 'string' && <Badge>{t('objectClass', language)}: {a.objectClass}</Badge>}</p>
       <h1>{tx(entity.name, language)}</h1>
       {entity.summary && <p className="lede">{tx(entity.summary, language)}</p>}
       {entity.body && <div className="body"><Markdown text={tx(entity.body, language)} /></div>}
@@ -115,7 +116,7 @@ function EventView({event, pack, outline, language}: {event: ContentEvent; pack:
   const tally = tallyLinks(evidence.flatMap(c => c.links))
   return (
     <article className="entry">
-      <p className="badges"><span className="badge fiction">{t('fiction', language)}</span><span className="badge">{tx(world.registry.eventKinds.get(event.kind)?.label, language)}</span></p>
+      <p className="badges"><Badge tone="illustrative">{t('fiction', language)}</Badge><Badge>{tx(world.registry.eventKinds.get(event.kind)?.label, language)}</Badge></p>
       <h1>{tx(event.title, language)}</h1>
       {event.summary && <p className="lede">{tx(event.summary, language)}</p>}
       <dl className="facts">

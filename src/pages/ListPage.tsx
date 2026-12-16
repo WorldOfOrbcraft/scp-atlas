@@ -1,3 +1,4 @@
+import {Badge} from '@dajiaohuang/orbcraft/react/ui'
 // Lists of the outline's entities: facilities (grouped by country) or the other entries (by type), with a filter.
 import {useMemo, useState} from 'react'
 import type {ContentEntity} from '@dajiaohuang/orbcraft/content'
@@ -29,7 +30,7 @@ export default function ListPage({kind, language}: {kind: 'facility' | 'entries'
   return (
     <div className="list-page">
       <h1>{t(kind === 'facility' ? 'facilities' : 'entries', language)} <span className="muted small">{shown.length}</span></h1>
-      <p className="badges"><span className="badge fiction">{t('fiction', language)}</span></p>
+      <p className="badges"><Badge tone="illustrative">{t('fiction', language)}</Badge></p>
       <div className="filters">
         <input type="search" value={filter} onChange={e => setFilter(e.target.value)} placeholder={language === 'zh' ? '筛选…' : 'Filter…'} aria-label="Filter" />
         {kind === 'entries' && types.length > 1 && (
