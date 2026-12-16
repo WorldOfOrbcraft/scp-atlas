@@ -16,8 +16,35 @@ import {splitLayerAtAntimeridian} from '@dajiaohuang/orbcraft/content/antimeridi
 import {roundingGuardWith} from '@dajiaohuang/orbcraft/content/repair'
 
 const ROOT = join(import.meta.dir, '..')
-export const DETAIL_TOLERANCES = [0.01, 0.03, 0.08, 0.2, 0.5]
+export const DETAIL_TOLERANCES = [0.003, 0.01, 0.03, 0.08, 0.2, 0.5]
 export const NE_CLAIM = 'geo:natural-earth-50m'
+const GB_COAST_CLAIM = 'geo:natural-earth-10m-great-britain'
+
+function polygonParts(geometry: Polygon | MultiPolygon): MultiPolygon['coordinates'] {
+  return geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates
+}
+
+function southernBritishIsland(polygon: MultiPolygon['coordinates'][number]): boolean {
+  return polygon[0].every(([lon, lat]) => lon >= -7 && lon <= 2 && lat >= 49.8 && lat <= 52.5)
+}
+
+function britishCoast(base: Polygon | MultiPolygon): MultiPolygon {
+  const topo = JSON.parse(readFileSync(join(ROOT, 'node_modules/world-atlas/countries-10m.json'), 'utf8')) as Topology<{countries: GeometryCollection<{name: string}>}>
+  const uk = feature(topo, topo.objects.countries).features.find(f => f.id === '826')
+  if (!uk) throw Error('Natural Earth 1:10m is missing the United Kingdom')
+  const isGreatBritain = (polygon: MultiPolygon['coordinates'][number]) => {
+    // Great Britain is the only UK polygon spanning both Cornwall and eastern England.
+    return polygon[0].some(([lon, lat]) => lon < -5 && lat < 51)
+      && polygon[0].some(([lon]) => lon > 1)
+  }
+  const coarse = polygonParts(base)
+  const fine = polygonParts(uk.geometry as Polygon | MultiPolygon)
+  if (coarse.filter(isGreatBritain).length !== 1 || fine.filter(isGreatBritain).length !== 1) {
+    throw Error('Expected one Great Britain mainland polygon at each scale')
+  }
+  const replace = (polygon: MultiPolygon['coordinates'][number]) => isGreatBritain(polygon) || southernBritishIsland(polygon)
+  return {type: 'MultiPolygon', coordinates: [...coarse.filter(p => !replace(p)), ...fine.filter(replace)]}
+}
 
 interface CountryRow {a3: string; iso2: string | null; zh: string; continent: string; subregion: string}
 export const SUBREGION_ZH: Record<string, string> = {
@@ -37,11 +64,13 @@ export function countryLayer(): RegionLayer {
   const regions: Region[] = collection.features.map(f => {
     const row = names[f.properties.name]
     if (!row) throw Error(`no name row for ${f.properties.name}`)
+    const geometry = f.geometry as Polygon | MultiPolygon
+    const uk = row.a3.toLowerCase() === 'gbr'
     return {
       id: row.a3.toLowerCase(), name: {en: f.properties.name, zh: row.zh}, kind: 'land',
-      geometry: f.geometry as Polygon | MultiPolygon,
+      geometry: uk ? britishCoast(geometry) : geometry,
       attributes: {iso2: row.iso2, continent: row.continent, subregion: row.subregion},
-      claims: [NE_CLAIM],
+      claims: uk ? [NE_CLAIM, GB_COAST_CLAIM] : [NE_CLAIM],
     }
   })
   const ids = new Set<string>()

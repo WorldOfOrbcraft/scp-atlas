@@ -58,6 +58,21 @@ export default defineSite({
         },
       },
       { path: '/?lang=zh&projection=orthographic', name: 'map-phone', mark: 'map-drawn', canvas: true, viewports: ['phone'] },
+      {
+        path: '/?lang=en&projection=orthographic', name: 'cornwall-detail', mark: 'map-drawn', canvas: true, viewports: ['desktop', 'phone'],
+        act: async page => {
+          await page.getByRole('searchbox', {name: 'Find a reference town or city'}).fill('普利茅斯')
+          await page.getByRole('button', {name: 'Plymouth', exact: true}).click()
+          await page.locator('.pick').getByText('NE_ID 1159135121', {exact: false}).waitFor()
+          const canvas = page.locator('.map-host canvas')
+          await canvas.scrollIntoViewIfNeeded()
+          const box = await canvas.boundingBox()
+          await page.mouse.click(box.x + box.width * 0.2, box.y + box.height * 0.2)
+          await page.locator('.pick').getByText('Plymouth', {exact: true}).waitFor({state: 'hidden'})
+          await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+          await page.locator('.pick').getByText('Plymouth', {exact: true}).waitFor({timeout: 5000})
+        },
+      },
       // An interrupted map (fetched on demand): countries and markers draw within the lobes.
       { path: '/?lang=en&projection=interrupted-homolosine', name: 'map-goode', mark: 'map-drawn', canvas: true, viewports: ['desktop'] },
       { path: '/facilities', name: 'facilities', text: 'Site-11' },
