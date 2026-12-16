@@ -78,7 +78,7 @@ export function countryLayer(): RegionLayer {
     if (ids.has(region.id)) throw Error(`duplicate country id ${region.id}`)
     ids.add(region.id)
   }
-  const layer: RegionLayer = {id: 'countries', title: {en: 'Countries (Natural Earth 1:50m)', zh: '国家（Natural Earth 1:50m）'}, frame: 'earth', regions, claims: [NE_CLAIM]}
+  const layer: RegionLayer = {id: 'countries', title: {en: 'Countries (Natural Earth 1:50m with regional 1:10m)', zh: '国家（Natural Earth 1:50m，局部 1:10m）'}, frame: 'earth', regions, claims: [NE_CLAIM, GB_COAST_CLAIM]}
   // world-atlas joins Russia, Fiji and Antarctica across ±180° (Antarctica as a ring round the pole with the coast as
   // its hole): cut them so the partition is one in plain longitude and latitude too, as d3 reads the rings.
   return splitLayerAtAntimeridian(layer, {caps: 'd3', poleSnap: 1e-2})
@@ -94,7 +94,7 @@ export function buildGeo(): {bytes: Uint8Array; countries: RegionLayer; problems
       return {id: group, name: {en, zh: SUBREGION_ZH[en] ?? en}, kind: 'land', claims: [NE_CLAIM]}
     },
   })
-  const both = {...topology, layers: [...topology.layers, {...subregions, id: 'subregions', title: {en: 'UN subregions (dissolved from countries)', zh: '联合国次区域（由国界合并）'}, claims: [NE_CLAIM]}]}
+  const both = {...topology, layers: [...topology.layers, {...subregions, id: 'subregions', title: {en: 'UN subregions (dissolved from countries)', zh: '联合国次区域（由国界合并）'}, claims: [NE_CLAIM, GB_COAST_CLAIM]}]}
   const detail = rankRegionTopology(both, DETAIL_TOLERANCES)
   // What the site will decode must still be a partition, at every level of detail: the encoder's guard decodes the
   // bytes and checks each layer (adjacency notes aside). No repair: a problem fails the build, with its list.

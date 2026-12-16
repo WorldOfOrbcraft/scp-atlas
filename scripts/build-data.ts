@@ -33,7 +33,7 @@ const errors: string[] = [], warnings: string[] = []
 // --- Sources -------------------------------------------------------------------------------------------------------
 const pages = readJson<Record<string, PageSource>>('content/sources.json')
 const sources: SourceRecord[] = [
-  {id: 'natural-earth', title: 'Natural Earth 1:50m Cultural Vectors, Admin 0 – Countries (v4.1.0; Chinese names from v5.1.2)', publisher: 'Natural Earth', url: 'https://www.naturalearthdata.com/', license: 'Public domain'},
+  {id: 'natural-earth', title: 'Natural Earth 1:50m and regional 1:10m Cultural Vectors, Admin 0 – Countries (v4.1.0; Chinese names from v5.1.2)', publisher: 'Natural Earth', url: 'https://www.naturalearthdata.com/', license: 'Public domain'},
 ]
 const usedPages = new Set<string>()
 const sourceOf = (slug: string, where: string) => {
@@ -193,10 +193,10 @@ const checkPlace = (who: string, place: PlaceNote | null | undefined) => {
   if (place.precision === 'sea') return
   let found = regionAt(countriesLayer, place.position)
   if (!found) {
-    // A coastal city can fall just off a 1:50m coastline: accept the nearest country within a quarter degree.
+    // A coastal city can fall just off a generalized coastline: accept the nearest country within a quarter degree.
     search: for (const r of [0.05, 0.1, 0.15, 0.25]) for (let k = 0; k < 16; k++) {
       const a = k * Math.PI / 8, near = regionAt(countriesLayer, [lon + r * Math.cos(a), lat + r * Math.sin(a)])
-      if (near) {found = near; warnings.push(`${who}: ${place.stated} lies ${r}° off the 1:50m coast of ${near.name.en}`); break search}
+      if (near) {found = near; warnings.push(`${who}: ${place.stated} matches at search radius ${r}° near the mapped coast of ${near.name.en}`); break search}
     }
   }
   if (!found) {errors.push(`${who}: ${place.stated} → ${place.position} lies in no country (sea? set precision "sea")`); return}
