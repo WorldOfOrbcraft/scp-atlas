@@ -89,6 +89,15 @@ Country boundaries come from Natural Earth 1:50m Admin 0 (version 4.1.0, public 
 Earth 5.1.2 (public domain). These are measured geographic data and are labelled so on the map, apart from the
 setting's facilities and events, which are fiction taken from the wiki.
 国界取自 Natural Earth 1:50m（公有领域），经 `world-atlas`（ISC）再分发；中文国名取自 Natural Earth 5.1.2 的 NAME_ZH。
+
+The Great Britain mainland and southern coastal islands use the 1:10m Admin 0 geometry from the same
+`world-atlas` release. The 12 southern Britain reference points use the Natural Earth 5.1.2
+[Populated Places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/)
+release. Each point identifies its row by `NE_ID`. Names and representative coordinates are the only
+fields displayed. The layer provides real-world context for the Cornwall records.
+
+大不列颠岛及南部近岸岛屿采用同一 `world-atlas` 版本的 1:10m 几何。新增的 12 个英国南部
+参照点取自 Natural Earth 5.1.2 的地名数据，详情中列出来源记录的 `NE_ID`、双语地名和代表点坐标。
 这些是测量地理数据，地图上与虚构的站点和事件分开标注。
 
 Coordinates of facilities and events are placed by the editors on the real place the wiki page names (a city, a

@@ -23,6 +23,7 @@ import {t, type Language} from '../i18n'
 import {navigate} from '../router'
 import {world} from '../data/world'
 import {loadProjection, projectionChoices, projectionReady, readProjection} from '../map/projections'
+import referencePlaces from '../map/reference-places.json'
 
 export interface Marker {id: string; ref: string; kind: 'facility' | 'anomaly' | 'goi' | 'tale' | 'event'; en: string; zh: string; precision: string; country: string | null; geometry: {type: 'Point'; coordinates: [number, number]}}
 type Kind = Marker['kind']
@@ -57,7 +58,11 @@ function loadMapData(): Promise<MapData> {
   })
 }
 
-type Selection = {type: 'marker'; markers: Marker[]} | {type: 'country'; id: string; name: {en: string; zh: string}} | null
+type ReferencePlace = (typeof referencePlaces)[number]
+const referencePoints = referencePlaces.map(place => ({...place, position: [place.at[0], place.at[1]] as [number, number]}))
+const referenceSource = 'https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/'
+type Selection = {type: 'marker'; markers: Marker[]} | {type: 'country'; id: string; name: {en: string; zh: string}}
+  | {type: 'reference'; place: ReferencePlace} | null
 
 export default function MapPage({language}: {language: Language}) {
   const host = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null)
@@ -68,12 +73,17 @@ export default function MapPage({language}: {language: Language}) {
   const [subregions, setSubregions] = useState(false)
   const [discs, setDiscs] = useState(true)
   const [selection, setSelection] = useState<Selection>(null)
+  const [placeQuery, setPlaceQuery] = useState('')
   const [ready, setReady] = useState(() => projectionReady(projection))
   const state = useRef({projection, shown, subregions, selection, language, discs})
   state.current = {projection, shown, subregions, selection, language, discs}
   const view = useRef<ReturnType<typeof mountMapView> | null>(null)
   const camera = useRef<MapViewFrame['camera'] | null>(null)
-  const drawn = useRef<{groups: ReturnType<typeof groupMapPoints<Marker & {x: number; y: number}>>; projection: GeoProjection} | null>(null)
+  const drawn = useRef<{
+    groups: ReturnType<typeof groupMapPoints<Marker & {x: number; y: number}>>
+    references: ReturnType<typeof groupMapPoints<ReferencePlace & {x: number; y: number}>>
+    projection: GeoProjection
+  } | null>(null)
 
   useEffect(() => {loadMapData().then(setData, e => setError(String(e)))}, [])
   useEffect(() => {
@@ -141,6 +151,10 @@ export default function MapPage({language}: {language: Language}) {
           drawPointBubbles(ctx, ofKind, {fill: KIND_STYLE[kind].fill, stroke: KIND_STYLE[kind].stroke, selected: selectedId, theme: mapTheme})
           groups.push(...ofKind)
         }
+        const selectedPlace = picked?.type === 'reference' ? picked.place.id : null
+        const references = groupMapPoints(projectMapPoints(frame.projection, referencePoints.filter(place =>
+          (frame.camera.zoom >= 5 || place.id === selectedPlace) && inView(place.position))), 0, selectedPlace)
+        drawPointBubbles(ctx, references, {fill: '#8fbab3', stroke: '#e5f3f0', selected: selectedPlace, theme: mapTheme})
         if (frame.camera.zoom >= 4) {
           const style = labelStyle(mapTheme, 'place')
           const labels = createMapLabels()
@@ -152,12 +166,22 @@ export default function MapPage({language}: {language: Language}) {
             labels.point(marker.x, marker.y, ctx.measureText(marker[lang]).width, 14, marker[lang], {id: marker.id, font: style.font, marker: 5, offset: 4,
               priority: marker.id === selectedId ? 10 : marker.kind === 'facility' ? 2 : 1})
           }
+          for (const {point} of references) {
+            const name = point.name[lang]
+            labels.point(point.x, point.y, ctx.measureText(name).width, 14, name, {id: point.id, font: style.font,
+              marker: 5, offset: 10, priority: point.id === selectedPlace ? 10 : 0})
+          }
           for (const label of labels.layout({width, height})) drawMapLabel(ctx, label, style)
         }
-        drawn.current = {groups, projection: frame.projection}
+        drawn.current = {groups, references, projection: frame.projection}
         markDrawn()
       },
       onPick: pixel => {
+        const reference = drawn.current && pickMapPoint(drawn.current.references, pixel, 9)
+        if (reference) {
+          setSelection({type: 'reference', place: reference.point})
+          return
+        }
         const hit = drawn.current && pickMapPoint(drawn.current.groups, pixel, 10)
         if (hit) {
           // The markers the bubble gathers, exactly (Orbcraft 0.25's groupMapPoints members).
@@ -186,6 +210,13 @@ export default function MapPage({language}: {language: Language}) {
   }
   const countryFacilities = selection?.type === 'country' ? markerPoints.filter(m => m.kind === 'facility' && m.country === selection.id) : []
   const name = (m: Marker) => language === 'zh' ? m.zh : m.en
+  const query = placeQuery.trim().toLowerCase()
+  const places = query ? referencePlaces.filter(place => Object.values(place.name).some(value => value.toLowerCase().includes(query))) : []
+  const focusPlace = (place: ReferencePlace) => {
+    view.current?.setCamera({longitude: place.at[0], latitude: place.at[1], zoom: 5.8})
+    setPlaceQuery('')
+    setSelection({type: 'reference', place})
+  }
 
   return (
     <div className="map-page">
@@ -214,10 +245,28 @@ export default function MapPage({language}: {language: Language}) {
           <h2>{t('measured', language)}</h2>
           <Legend items={[{kind: 'fill', color: COLORS.landHeld, label: language === 'zh' ? '有设施的国家' : 'Countries with facilities'}]} />
           <LayerToggles layers={[{id: 'subregions', label: language === 'zh' ? '联合国次区域界线' : 'UN subregion outlines'}]} values={{subregions}} onChange={(_id, on) => setSubregions(on)} />
-          <p className="muted small">Natural Earth 1:50m · {language === 'zh' ? '公有领域' : 'public domain'}</p>
+          <p className="muted small">{language === 'zh'
+            ? 'Natural Earth 1:50m · 大不列颠岛及南部近岸岛屿 1:10m · 公有领域'
+            : 'Natural Earth 1:50m · Great Britain and southern coastal islands 1:10m · public domain'}</p>
+          <Legend items={[{kind: 'point', color: '#8fbab3', label: language === 'zh' ? '现实地名（放大显示）' : 'Reference towns and cities (zoom in)'}]} />
+          <label className="reference-search">
+            {language === 'zh' ? '查找现实地名' : 'Find a reference town or city'}
+            <input type="search" value={placeQuery} onChange={e => setPlaceQuery(e.target.value)} />
+          </label>
+          {query && (places.length ? <ul className="pick-list">{places.map(place => (
+            <li key={place.id}><button type="button" onClick={() => focusPlace(place)}>{place.name[language]}</button></li>
+          ))}</ul> : <p className="muted small">{language === 'zh' ? '没有匹配的地名。' : 'No matching place.'}</p>)}
 
         </section>
         <section className="pick" aria-live="polite">
+          {selection?.type === 'reference' && (
+            <div>
+              <h3>{selection.place.name[language]}</h3>
+              <p>{selection.place.name[language === 'zh' ? 'en' : 'zh']} · {selection.place.at.map(value => value.toFixed(4)).join(', ')}</p>
+              <p className="muted small">{language === 'zh' ? '现实地名参照，坐标为城镇代表点。' : 'Real-world reference. Coordinates are a representative point for the settlement.'}</p>
+              <a href={referenceSource}>Natural Earth 1:10m · NE_ID {selection.place.id.slice(3)}</a>
+            </div>
+          )}
           {selection?.type === 'marker' && (
             <ul className="pick-list">
               {selection.markers.slice(0, 30).map(m => (
