@@ -3,7 +3,8 @@
 // others are fetched when first chosen (one chunk each) and registered.
 import {
   azimuthalEquidistantChoice, equalEarthChoice, equirectangularChoice, interruptedHomolosineChoice, mercatorChoice, mollweideChoice,
-  naturalEarth2Choice, naturalEarthChoice, orthographicChoice, projectionReady, robinsonChoice, winkelTripelChoice, type ProjectionChoice,
+  naturalEarth2Choice, naturalEarthChoice, orthographicChoice, projectionReady, readProjectionChoice, loadProjectionChoice,
+  robinsonChoice, winkelTripelChoice, type ProjectionChoice,
 } from '@dajiaohuang/orbcraft/projections/catalog'
 import type {ProjectionId} from '@dajiaohuang/orbcraft'
 
@@ -16,8 +17,8 @@ export const projectionChoices: readonly ProjectionChoice[] = [
   azimuthalEquidistantChoice,
 ]
 export function loadProjection(id: ProjectionId): Promise<void> {
-  return projectionChoices.find(choice => choice.id === id)?.load() ?? Promise.resolve()
+  return loadProjectionChoice(projectionChoices, id)
 }
 export function readProjection(value: string | null): ProjectionId {
-  return projectionChoices.find(choice => choice.id === value)?.id ?? 'equal-earth'
+  return readProjectionChoice(projectionChoices, value, 'equal-earth').id
 }
