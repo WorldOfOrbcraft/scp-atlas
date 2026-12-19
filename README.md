@@ -2,7 +2,7 @@
 
 An unofficial, non-commercial, bilingual (中文 / English) atlas of the SCP Wiki's fiction on a real-world map:
 Foundation facilities, anomalies, Groups of Interest and dated incidents, placed where the wiki's pages put them, over
-measured country boundaries. Built on [Orbcraft](https://github.com/WorldOfOrbcraft) 0.17.0.
+measured country boundaries. Built on [Orbcraft](https://github.com/WorldOfOrbcraft) (upstream GitHub release tarball; version in `package.json` and `bun.lock`).
 
 非官方、非商业的 SCP Wiki 双语地图集：把基金会设施、异常、相关组织与有年代的事件，按 Wiki 原页所述放到真实地球上。
 
