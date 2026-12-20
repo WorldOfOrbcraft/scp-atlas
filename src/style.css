@@ -40,6 +40,7 @@ h2 { font-size: 1.1rem; margin: 1.6em 0 .5em; color: #c7cfd7; }
 .map-page { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 20rem; min-height: calc(100vh - 7rem); width: 100%; }
 .map-host { position: relative; overflow: hidden; outline: none; touch-action: none; background: #16222c; min-height: 60vh; }
 .map-host canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.map-host:focus-visible { outline: 2px solid var(--oc-focus, #1a62d6); outline-offset: -3px; }
 .map-status { position: absolute; left: 1rem; top: .5rem; margin: 0; color: var(--oc-muted); font-size: .85rem; }
 .map-side { border-left: 1px solid var(--oc-line-subtle); background: var(--oc-surface); padding: .8rem 1rem; overflow: auto; max-height: calc(100vh - 7rem); }
 .map-title { font-size: 1.3rem; margin: 0; }
